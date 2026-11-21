@@ -386,6 +386,7 @@ async function post(req, res) {
 // ======================= entry =======================
 module.exports = async (req, res) => {
 	try {
+		await W.loadMarked();
 		const url = new URL(req.url, "http://x");
 		req.query = req.query || Object.fromEntries(url.searchParams);
 		if (req.method === "POST") return await post(req, res);
