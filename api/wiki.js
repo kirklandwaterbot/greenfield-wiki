@@ -14,7 +14,10 @@ const PASSWORD = process.env.WIKI_PASSWORD || "";
 const MAP_DATA_URL = (process.env.MAP_DATA_URL || config.mapDataUrl || "").replace(/\/+$/, "");
 const LOCAL_DIR = process.env.WIKI_LOCAL_DIR || "";
 const MAP_TTL_MS = 5 * 60 * 1000;
-const SESSION_DAYS = 30;
+// Logins never expire: the cookie says "forever" and is renewed on every page visit. (Browsers cap a single
+// cookie at about 400 days, so renewing keeps it alive as long as you visit at least once a year.)
+// Changing WIKI_PASSWORD in Vercel logs every browser out.
+const COOKIE_MAX_AGE = 400 * 86400;
 
 const store = LOCAL_DIR ? new LocalStore({dir: LOCAL_DIR, canWrite: true})
 	: TOKEN ? new GitHubStore({repo: REPO, branch: BRANCH, token: TOKEN})
@@ -61,15 +64,15 @@ async function getWiki({fresh = false, user = false} = {}) {
 const secret = () => crypto.createHash("sha256").update(`gfw|${PASSWORD}|${TOKEN}|${REPO}`).digest();
 const sign = v => crypto.createHmac("sha256", secret()).update(v).digest("base64url");
 function makeSession() {
-	const exp = Date.now() + SESSION_DAYS * 864e5;
-	return `${exp}.${sign(String(exp))}`;
+	return `forever.${sign("forever")}`;
 }
+const sessionCookie = () => `gfw=${makeSession()}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${COOKIE_MAX_AGE}`;
 function isLoggedIn(req) {
 	if (!CAN_EDIT) return false;
 	const cookie = String(req.headers.cookie || "").split(/;\s*/).find(c => c.startsWith("gfw="));
 	if (!cookie) return false;
 	const [exp, sig] = cookie.slice(4).split(".");
-	if (!exp || !sig || Number(exp) < Date.now()) return false;
+	if (!exp || !sig || (exp !== "forever" && !(Number(exp) > Date.now()))) return false;
 	const expected = sign(exp);
 	return expected.length === sig.length && crypto.timingSafeEqual(Buffer.from(expected), Buffer.from(sig));
 }
@@ -274,7 +277,7 @@ async function special(req, res, wiki, name, user) {
 		if (!CAN_EDIT) return L("Log in", `<div class="mw-warning"><p>Logging in isn't switched on yet. Add <code>GITHUB_TOKEN</code> and <code>WIKI_PASSWORD</code> in Vercel (see <a href="${wiki.urlOf("Help:Setup")}">Help:Setup</a>).</p></div>`);
 		return L("Log in", `<form id="loginform" class="login" data-returnto="${esc(req.query.returnto || "")}" data-returnaction="${esc(req.query.returnaction || "")}">
 <label for="wpPassword">Password</label><input type="password" id="wpPassword" autocomplete="current-password" autofocus>
-<label class="minor"><input type="checkbox" checked disabled> Keep me logged in (for up to ${SESSION_DAYS} days)</label>
+<label class="minor"><input type="checkbox" checked disabled> Keep me logged in (stays logged in on this browser until you log out)</label>
 <button class="primary" type="submit">Log in</button><p id="loginError" class="error"></p></form>`, {scripts: ["/assets/edit.js"]});
 	}
 	if (n === "userlogout") return L("Log out", `<p>Logging out…</p><script>fetch("/api/wiki",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({op:"logout"})}).then(()=>location.replace("/"))</script>`);
@@ -328,7 +331,7 @@ async function post(req, res) {
 		if (!CAN_EDIT) return sendJson(res, 400, {error: "Editing isn't set up yet."});
 		await new Promise(r => setTimeout(r, 400)); // slow down password guessing
 		if (!checkPassword(body.password)) return sendJson(res, 401, {error: "Incorrect password. Please try again."});
-		return sendJson(res, 200, {ok: true}, {"Set-Cookie": `gfw=${makeSession()}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${SESSION_DAYS * 86400}`});
+		return sendJson(res, 200, {ok: true}, {"Set-Cookie": sessionCookie()});
 	}
 	if (op === "logout") return sendJson(res, 200, {ok: true}, {"Set-Cookie": "gfw=; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=0"});
 	if (!user) return sendJson(res, 401, {error: "You need to log in first."});
@@ -406,6 +409,9 @@ module.exports = async (req, res) => {
 			const {wiki} = await getWiki({user});
 			return sendJson(res, 200, wiki.searchIndex(), {"Cache-Control": "public, max-age=10"});
 		}
+
+		// keep the login alive: renew the cookie on every page visit
+		if (user) res.setHeader("Set-Cookie", sessionCookie());
 
 		const title = titleFromQuery(req.query);
 		const action = String(req.query.action || "view");
