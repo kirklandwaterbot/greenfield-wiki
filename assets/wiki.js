@@ -62,7 +62,7 @@
 			out.innerHTML = (hits.length ? `<p>${hits.length} result${hits.length === 1 ? "" : "s"} for <b>${q.replace(/</g, "&lt;")}</b>:</p><ul>` +
 				hits.slice(0, 200).map(p => `<li><a href="${p.u}">${p.t.replace(/</g, "&lt;")}</a> <small style="color:#54595d">${kindLabel[p.k] || ""}</small></li>`).join("") + "</ul>"
 				: `<p>There were no results matching <b>${q.replace(/</g, "&lt;")}</b>.</p>`) +
-				(document.querySelector('a[href*="/new/"]') ? `<p><a href="${document.querySelector('a[href*="/new/"]').href.replace(/filename=[^&]*/, "filename=" + encodeURIComponent(q.trim().replace(/\s+/g, "_") + ".md")).replace(/value=[^&]*/, "value=" + encodeURIComponent("---\ntitle: " + q.trim() + "\ncategories: []\n---\n\n'''" + q.trim() + "''' is ...\n"))}" class="new">${create.replace(/</g, "&lt;")}</a></p>` : "");
+				`<p><a href="/wiki/${encodeURIComponent(q.trim().replace(/\s+/g, "_"))}?action=edit" class="new">${create.replace(/</g, "&lt;")}</a></p>`;
 		});
 	}
 

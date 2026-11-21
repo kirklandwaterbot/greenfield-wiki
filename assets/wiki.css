@@ -123,3 +123,69 @@ body:not(.nav-open) .side { display: block; }
 .body table:not(.infobox):not(.wikitable) { border-collapse: collapse; border: 1px solid var(--border); background: var(--bg-soft); margin: 1em 0; font-size: .875rem; }
 .body table:not(.infobox):not(.wikitable) th, .body table:not(.infobox):not(.wikitable) td { border: 1px solid var(--border); padding: 4px 8px; }
 .body table:not(.infobox):not(.wikitable) th { background: #eaecf0; }
+
+/* personal tools */
+.personal { margin-left: auto; display: flex; gap: 14px; align-items: center; font-size: .875rem; }
+.personal .pt-user { color: var(--muted); }
+
+/* section edit links */
+.mw-editsection { font-family: var(--sans); font-size: .8rem; font-weight: 400; margin-left: .8em; color: var(--muted); white-space: nowrap; }
+.mw-headline { }
+
+/* notices */
+.mw-warning { border: 1px solid #fc3; background: #fef6e7; padding: 8px 14px; margin: 12px 0; }
+.mw-editnotice { border: 1px solid #c8ccd1; background: #eaf3ff; padding: 8px 14px; margin: 12px 0; font-size: .875rem; }
+.mw-saved { border: 1px solid #14866d; background: #d5fdf4; padding: 8px 14px; margin: 12px 0; font-size: .875rem; }
+.mw-revision { border: 1px solid #a2a9b1; background: #f8f9fa; padding: 8px 14px; margin: 12px 0; font-size: .875rem; }
+
+/* editor */
+body.edit .firstHeading { border-bottom: 0; }
+#editform { margin-top: 8px; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; border: 1px solid var(--border-light); border-bottom: 0; background: var(--bg-soft); padding: 4px; }
+.toolbar button { min-width: 30px; height: 28px; border: 1px solid transparent; background: none; border-radius: 2px; cursor: pointer; font: inherit; font-size: .9rem; color: var(--text); }
+.toolbar button:hover { border-color: var(--border); background: #fff; }
+.toolbar .sep { width: 1px; height: 20px; background: var(--border-light); margin: 0 4px; }
+.toolbar .tb-help { margin-left: auto; font-size: .85rem; padding: 0 8px; }
+#wpTextbox1 { display: block; width: 100%; min-height: 420px; border: 1px solid var(--border-light); padding: 6px 8px; font-family: Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace; font-size: .875rem; line-height: 1.5; resize: vertical; }
+#wpTextbox1:focus { outline: none; border-color: var(--link); }
+.editOptions { border: 1px solid var(--border-light); border-top: 0; background: #eaecf0; padding: 10px 12px; font-size: .875rem; }
+.editOptions label[for=wpSummary] { font-weight: 600; display: block; margin-bottom: 4px; }
+#wpSummary { width: 100%; padding: 6px 8px; border: 1px solid var(--border); border-radius: 2px; font: inherit; }
+.editOptions .minor { display: inline-block; margin: 8px 0; }
+.editButtons { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 6px; }
+button, .editButtons button { padding: 6px 12px; border: 1px solid var(--border); border-radius: 2px; background: #f8f9fa; font: inherit; font-weight: 600; font-size: .875rem; color: var(--text); cursor: pointer; }
+button:hover { background: #fff; }
+button.primary { background: #36c; border-color: #36c; color: #fff; }
+button.primary:hover { background: #447ff5; }
+button:disabled { opacity: .6; cursor: default; }
+.editButtons .cancel { margin-left: 4px; }
+.editHelp { color: var(--muted); font-size: .8rem; margin: 8px 0 0; }
+.previewnote { border: 1px solid #fc3; background: #fef6e7; padding: 4px 14px; margin-bottom: 12px; }
+.previewnote h2 { font-family: var(--serif); font-weight: 400; margin: .3em 0; border: 0; }
+.body.preview { border-bottom: 2px dashed var(--border-light); padding-bottom: 16px; margin-bottom: 16px; overflow: hidden; }
+
+/* diffs */
+table.diff { width: 100%; border-collapse: separate; border-spacing: 4px; table-layout: fixed; font-size: .85rem; margin: 8px 0 16px; }
+table.diff col.diff-marker { width: 2%; }
+table.diff col.diff-content { width: 48%; }
+table.diff th { text-align: center; font-weight: 400; vertical-align: top; padding: 4px; }
+.diff-lineno { font-weight: 700; padding-top: 6px; }
+.diff-marker { text-align: right; font-weight: 700; color: var(--muted); }
+.diff-addedline, .diff-deletedline, .diff-context { font-family: Menlo, Consolas, monospace; font-size: .8rem; border: 1px solid; border-left-width: 4px; border-radius: 3px; padding: 2px 6px; word-wrap: break-word; white-space: pre-wrap; vertical-align: top; }
+.diff-addedline { border-color: #a3d3ff; background: #eaf3ff; }
+.diff-deletedline { border-color: #ffe49c; background: #fef6e7; }
+.diff-context { border-color: #eaecf0; background: #f8f9fa; color: #404244; }
+.diff-empty { color: var(--muted); }
+
+/* history + recent changes */
+ul.history { list-style: none; padding-left: 0; font-size: .875rem; }
+ul.history li { padding: 3px 0; border-bottom: 1px solid #f0f1f2; }
+.history-user { font-weight: 600; }
+.comment { color: var(--muted); font-style: italic; }
+.minoredit { font-weight: 700; text-decoration: none; border: 0; }
+
+/* forms */
+.login, .upload { max-width: 420px; display: flex; flex-direction: column; gap: 8px; }
+.login input[type=password], input.wide, .upload input { padding: 6px 8px; border: 1px solid var(--border); border-radius: 2px; font: inherit; }
+input.wide { width: 100%; max-width: 420px; }
+.error { color: #d33; }
