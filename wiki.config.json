@@ -7,6 +7,6 @@
 	"mainPage": "Main Page",
 	"repo": "kirklandwaterbot/greenfield-wiki",
 	"branch": "main",
-	"mapDataUrl": "https://greenfield-map.vercel.app/mtr-data",
-	"mapUrl": "https://greenfield-map.vercel.app"
+	"mapDataUrl": "https://greenfield-map-nm-projects.vercel.app/mtr-data",
+	"mapUrl": "https://greenfield-map-nm-projects.vercel.app"
 }
