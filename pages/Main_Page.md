@@ -1,0 +1,32 @@
+---
+title: Main Page
+---
+
+<div class="mp-box">
+
+## Welcome to Greenfield Wiki
+
+The encyclopedia of **[[Greenfield]]**, a Minecraft world built around one of the largest railway systems ever laid in blocks.
+
+{{network-stats}}
+
+</div>
+
+<div class="mp-box">
+
+## The network
+
+The [[Greenfield Railway Network]] is the backbone of the city. Browse the [[List of lines]] or the [[List of stations]], or jump straight to a line:
+
+{{line-list}}
+
+</div>
+
+<div class="mp-box">
+
+## Did you know…
+
+- …that every station and line article on this wiki is written automatically from the in-game railway map, and updated whenever the map is republished?
+- …that you can add history, photos and trivia to any station by clicking **Edit** on its page?
+
+</div>

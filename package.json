@@ -1,0 +1,14 @@
+{
+	"name": "greenfield-wiki",
+	"private": true,
+	"description": "Greenfield Wiki - a Wikipedia-style wiki for the Greenfield Minecraft world",
+	"scripts": {
+		"build": "node build.js"
+	},
+	"engines": {
+		"node": ">=18"
+	},
+	"dependencies": {
+		"marked": "^18.2.1"
+	}
+}

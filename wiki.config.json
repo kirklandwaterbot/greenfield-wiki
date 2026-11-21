@@ -1,0 +1,12 @@
+{
+	"siteName": "Greenfield Wiki",
+	"tagline": "the Greenfield encyclopedia",
+	"worldName": "Greenfield",
+	"networkName": "Greenfield Railway Network",
+	"networkPage": "Greenfield Railway Network",
+	"mainPage": "Main Page",
+	"repo": "kirklandwaterbot/greenfield-wiki",
+	"branch": "main",
+	"mapDataUrl": "https://greenfield-map.vercel.app/mtr-data",
+	"mapUrl": "https://greenfield-map.vercel.app"
+}
