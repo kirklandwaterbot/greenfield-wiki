@@ -1,0 +1,688 @@
+// Greenfield Wiki track map: the physical track layout of the world, uploaded by the game every time the world closes.
+// Pan by dragging, zoom with the wheel / pinch / buttons. Tracks are drawn in the colours of the lines that run on them
+// (side by side where lines share a track); grey tracks have no line, dashed ones are sidings, outlined ones are platforms.
+"use strict";
+(() => {
+	const $ = s => document.querySelector(s);
+	const canvas = $(".tm-map canvas");
+	const ctx = canvas.getContext("2d");
+	const tip = $(".tm-tip");
+	const status = $(".tm-status");
+	const dimSelect = $(".tm-dim");
+	const coords = $(".tm-coords");
+	const searchInput = $(".tm-search input");
+	const suggest = $(".tm-suggest");
+	const opts = {unused: true, sidings: true, labels: true};
+	const links = new Map((window.GF_LINKS || []).map(([d, n, u]) => [`${d}|${n}`, u]));
+
+	let data = null; // whole upload
+	let dim = null; // current dimension, decoded
+	let view = {x: 0, z: 0, s: 0.05}; // centre in blocks, pixels per block
+	let dpr = 1, W = 0, H = 0;
+	let highlight = null; // line index to emphasise
+	let hover = null;
+	let pending = false;
+
+	const hex = c => "#" + (c & 0xffffff).toString(16).padStart(6, "0");
+	const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;"}[c]));
+	const mainName = s => String(s).split("|")[0].trim() || String(s);
+	const otherNames = s => String(s).split("|").slice(1).map(x => x.trim()).filter(Boolean);
+
+	// ------------------------------------------------------------------ data
+	function decode(d) {
+		const lines = d.lines.map(([name, color], i) => ({i, name, color: hex(color), bbox: [Infinity, Infinity, -Infinity, -Infinity], tracks: 0}));
+		const tracks = [];
+		const CELL = 64;
+		const grid = new Map();
+		const all = [Infinity, Infinity, -Infinity, -Infinity];
+		for (const [flags, y, lineIdx, c] of d.tracks) {
+			const n = c.length / 2;
+			if (n < 2) continue;
+			const pts = new Float32Array(c.length);
+			let x = 0, z = 0;
+			let minX = Infinity, minZ = Infinity, maxX = -Infinity, maxZ = -Infinity;
+			for (let i = 0; i < c.length; i += 2) {
+				x += c[i];
+				z += c[i + 1];
+				const X = x / 2, Z = z / 2;
+				pts[i] = X;
+				pts[i + 1] = Z;
+				if (X < minX) minX = X;
+				if (X > maxX) maxX = X;
+				if (Z < minZ) minZ = Z;
+				if (Z > maxZ) maxZ = Z;
+			}
+			// unit normals per vertex (average of neighbouring segments) for drawing lines side by side
+			const nrm = new Float32Array(c.length);
+			for (let i = 0; i < n; i++) {
+				const a = Math.max(0, i - 1), b = Math.min(n - 1, i + 1);
+				let dx = pts[b * 2] - pts[a * 2], dz = pts[b * 2 + 1] - pts[a * 2 + 1];
+				const l = Math.hypot(dx, dz) || 1;
+				nrm[i * 2] = -dz / l;
+				nrm[i * 2 + 1] = dx / l;
+			}
+			const t = {id: tracks.length, platform: !!(flags & 1), siding: !!(flags & 2), y, lines: lineIdx, pts, nrm, bbox: [minX, minZ, maxX, maxZ], len: 0};
+			for (let i = 2; i < pts.length; i += 2) t.len += Math.hypot(pts[i] - pts[i - 2], pts[i + 1] - pts[i - 1]);
+			tracks.push(t);
+			all[0] = Math.min(all[0], minX);
+			all[1] = Math.min(all[1], minZ);
+			all[2] = Math.max(all[2], maxX);
+			all[3] = Math.max(all[3], maxZ);
+			for (const li of lineIdx) {
+				const L = lines[li];
+				if (!L) continue;
+				L.tracks++;
+				L.bbox = [Math.min(L.bbox[0], minX), Math.min(L.bbox[1], minZ), Math.max(L.bbox[2], maxX), Math.max(L.bbox[3], maxZ)];
+			}
+			for (let gx = Math.floor(minX / CELL); gx <= Math.floor(maxX / CELL); gx++) {
+				for (let gz = Math.floor(minZ / CELL); gz <= Math.floor(maxZ / CELL); gz++) {
+					const k = gx + "," + gz;
+					if (!grid.has(k)) grid.set(k, []);
+					grid.get(k).push(t.id);
+				}
+			}
+		}
+		const stations = d.stations.map(([name, x0, z0, x1, z1, color]) => ({name, x0, z0, x1, z1, cx: (x0 + x1) / 2, cz: (z0 + z1) / 2, color: hex(color), size: (x1 - x0) * (z1 - z0)}))
+			.filter(s => s.x1 > s.x0 && s.z1 > s.z0 && (s.x1 - s.x0) < 5000 && (s.z1 - s.z0) < 5000);
+		// how many lines stop at each station (for label priority)
+		for (const s of stations) {
+			const set = new Set();
+			for (const id of near(grid, CELL, s.x0, s.z0, s.x1, s.z1)) {
+				const t = tracks[id];
+				if (t.platform && t.bbox[2] >= s.x0 && t.bbox[0] <= s.x1 && t.bbox[3] >= s.z0 && t.bbox[1] <= s.z1) t.lines.forEach(l => set.add(l));
+			}
+			s.lines = [...set];
+		}
+		stations.sort((a, b) => b.lines.length - a.lines.length || b.size - a.size);
+		// colour order per track: draw lines in a stable order so shared tracks look the same everywhere
+		return {index: d.index, name: d.dimension, lines, tracks, grid, CELL, stations, bbox: all};
+	}
+
+	function near(grid, CELL, x0, z0, x1, z1) {
+		const out = new Set();
+		for (let gx = Math.floor(x0 / CELL); gx <= Math.floor(x1 / CELL); gx++) {
+			for (let gz = Math.floor(z0 / CELL); gz <= Math.floor(z1 / CELL); gz++) {
+				const list = grid.get(gx + "," + gz);
+				if (list) for (const id of list) out.add(id);
+			}
+		}
+		return out;
+	}
+
+	// ------------------------------------------------------------------ view
+	function resize() {
+		dpr = window.devicePixelRatio || 1;
+		const r = canvas.parentElement.getBoundingClientRect();
+		W = r.width;
+		H = r.height;
+		canvas.width = Math.round(W * dpr);
+		canvas.height = Math.round(H * dpr);
+		canvas.style.width = W + "px";
+		canvas.style.height = H + "px";
+		draw();
+	}
+	const toScreen = (x, z) => [(x - view.x) * view.s + W / 2, (z - view.z) * view.s + H / 2];
+	const toWorld = (px, py) => [(px - W / 2) / view.s + view.x, (py - H / 2) / view.s + view.z];
+	const clampScale = s => Math.min(24, Math.max(0.004, s));
+
+	function fit(b, pad = 40) {
+		if (!b || !(b[2] > b[0])) return;
+		view.x = (b[0] + b[2]) / 2;
+		view.z = (b[1] + b[3]) / 2;
+		view.s = clampScale(Math.min((W - pad * 2) / Math.max(10, b[2] - b[0]), (H - pad * 2) / Math.max(10, b[3] - b[1])));
+		draw();
+	}
+
+	function zoomAt(px, py, factor) {
+		const [wx, wz] = toWorld(px, py);
+		view.s = clampScale(view.s * factor);
+		view.x = wx - (px - W / 2) / view.s;
+		view.z = wz - (py - H / 2) / view.s;
+		draw();
+	}
+
+	let hashTimer = 0;
+	function saveHash() {
+		clearTimeout(hashTimer);
+		hashTimer = setTimeout(() => {
+			if (!dim) return;
+			const h = `#${dim.index}/${Math.round(view.x)}/${Math.round(view.z)}/${+view.s.toPrecision(3)}${highlight != null ? "/" + encodeURIComponent(dim.lines[highlight].name) : ""}`;
+			history.replaceState(null, "", h);
+		}, 250);
+	}
+
+	// ------------------------------------------------------------------ drawing
+	function draw() {
+		if (pending) return;
+		pending = true;
+		requestAnimationFrame(render);
+	}
+
+	function trackPath(path, t, offset) {
+		const p = t.pts, nr = t.nrm, s = view.s, ox = W / 2 - view.x * s, oz = H / 2 - view.z * s;
+		const step = s < 0.03 && p.length > 4 ? Math.max(2, Math.floor(0.6 / (s * 8)) * 2) : 2; // fewer points when far out
+		for (let i = 0; i < p.length; i += step) {
+			const j = i + step >= p.length ? p.length - 2 : i;
+			const x = p[j] * s + ox + nr[j] * offset, y = p[j + 1] * s + oz + nr[j + 1] * offset;
+			if (i === 0) path.moveTo(x, y);
+			else path.lineTo(x, y);
+			if (j === p.length - 2) break;
+		}
+		if (step > 2) path.lineTo(p[p.length - 2] * s + ox + nr[p.length - 2] * offset, p[p.length - 1] * s + oz + nr[p.length - 1] * offset);
+	}
+
+	function render() {
+		pending = false;
+		ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+		ctx.fillStyle = "#f7f7f4";
+		ctx.fillRect(0, 0, W, H);
+		if (!dim) return;
+		const s = view.s;
+		const [vx0, vz0] = toWorld(-20, -20), [vx1, vz1] = toWorld(W + 20, H + 20);
+		drawGrid(vx0, vz0, vx1, vz1);
+
+		const w = Math.min(12, Math.max(1.6, s * 1.5)); // width of one line on a track, in pixels
+		const visible = [];
+		for (const t of dim.tracks) {
+			const b = t.bbox;
+			if (b[2] < vx0 || b[0] > vx1 || b[3] < vz0 || b[1] > vz1) continue;
+			visible.push(t);
+		}
+
+		// station areas
+		if (s > 0.12) {
+			ctx.lineWidth = 1;
+			for (const st of dim.stations) {
+				if (st.x1 < vx0 || st.x0 > vx1 || st.z1 < vz0 || st.z0 > vz1) continue;
+				const [x0, y0] = toScreen(st.x0, st.z0), [x1, y1] = toScreen(st.x1, st.z1);
+				ctx.fillStyle = st === hover ? "rgba(51,102,204,.14)" : "rgba(0,0,0,.045)";
+				ctx.strokeStyle = st === hover ? "rgba(51,102,204,.6)" : "rgba(0,0,0,.14)";
+				roundRect(x0, y0, x1 - x0, y1 - y0, Math.min(8, (x1 - x0) / 4));
+				ctx.fill();
+				ctx.stroke();
+			}
+		}
+
+		ctx.lineCap = "round";
+		ctx.lineJoin = "round";
+		const dimmed = highlight != null;
+		// tracks without a line, and sidings
+		const grey = new Path2D(), sidings = new Path2D();
+		let nGrey = 0, nSide = 0;
+		for (const t of visible) {
+			if (t.lines.length) continue;
+			if (t.siding) {
+				if (!opts.sidings) continue;
+				trackPath(sidings, t, 0);
+				nSide++;
+			} else {
+				if (!opts.unused && !t.platform) continue;
+				trackPath(grey, t, 0);
+				nGrey++;
+			}
+		}
+		ctx.globalAlpha = dimmed ? 0.35 : 1;
+		if (nGrey) {
+			ctx.strokeStyle = "#b9bcc0";
+			ctx.lineWidth = Math.max(1, w * 0.8);
+			ctx.stroke(grey);
+		}
+		if (nSide) {
+			ctx.strokeStyle = "#9ea3a8";
+			ctx.lineWidth = Math.max(1, w * 0.8);
+			ctx.setLineDash([Math.max(3, w * 2), Math.max(2, w * 1.5)]);
+			ctx.stroke(sidings);
+			ctx.setLineDash([]);
+		}
+
+		// platform casings (drawn under the colours)
+		const casing = new Path2D();
+		let nCase = 0;
+		for (const t of visible) {
+			if (!t.platform || s < 0.25) continue;
+			const n = Math.max(1, t.lines.length);
+			if (n === 1) trackPath(casing, t, 0);
+			else for (let k = 0; k < n; k++) trackPath(casing, t, (k - (n - 1) / 2) * w);
+			nCase++;
+		}
+		if (nCase) {
+			ctx.globalAlpha = dimmed ? 0.35 : 1;
+			ctx.strokeStyle = "#222";
+			ctx.lineWidth = w + Math.max(3, w * 0.8);
+			ctx.lineCap = "butt";
+			ctx.stroke(casing);
+			ctx.lineCap = "round";
+		}
+
+		// lines, batched by colour
+		const byColor = new Map();
+		for (const t of visible) {
+			const n = t.lines.length;
+			for (let k = 0; k < n; k++) {
+				const L = dim.lines[t.lines[k]];
+				const key = (dimmed && L.i !== highlight ? "d" : "") + L.color;
+				if (!byColor.has(key)) byColor.set(key, new Path2D());
+				trackPath(byColor.get(key), t, (k - (n - 1) / 2) * w);
+			}
+		}
+		ctx.lineWidth = w;
+		for (const [key, path] of byColor) {
+			const dimPath = key[0] === "d";
+			ctx.globalAlpha = dimPath ? 0.18 : 1;
+			ctx.strokeStyle = dimPath ? key.slice(1) : key;
+			ctx.stroke(path);
+		}
+		ctx.globalAlpha = 1;
+		if (dimmed) { // draw the highlighted line again on top
+			const path = new Path2D();
+			for (const t of visible) {
+				const k = t.lines.indexOf(highlight);
+				if (k >= 0) trackPath(path, t, (k - (t.lines.length - 1) / 2) * w);
+			}
+			ctx.strokeStyle = dim.lines[highlight].color;
+			ctx.stroke(path);
+		}
+
+		// hovered track
+		if (hover && hover.pts) {
+			const path = new Path2D();
+			trackPath(path, hover, 0);
+			ctx.strokeStyle = "rgba(255,255,255,.85)";
+			ctx.lineWidth = Math.max(2, w * 0.45);
+			ctx.stroke(path);
+		}
+
+		for (const st of dim.stations) st.label = null;
+		if (opts.labels) drawLabels(vx0, vz0, vx1, vz1);
+	}
+
+	function roundRect(x, y, w, h, r) {
+		ctx.beginPath();
+		ctx.moveTo(x + r, y);
+		ctx.arcTo(x + w, y, x + w, y + h, r);
+		ctx.arcTo(x + w, y + h, x, y + h, r);
+		ctx.arcTo(x, y + h, x, y, r);
+		ctx.arcTo(x, y, x + w, y, r);
+		ctx.closePath();
+	}
+
+	function drawGrid(vx0, vz0, vx1, vz1) {
+		const s = view.s;
+		let step = 10;
+		for (const c of [10, 50, 100, 500, 1000, 5000, 10000, 50000]) {
+			step = c;
+			if (c * s >= 90) break;
+		}
+		ctx.strokeStyle = "rgba(0,0,0,.055)";
+		ctx.lineWidth = 1;
+		ctx.beginPath();
+		for (let x = Math.ceil(vx0 / step) * step; x <= vx1; x += step) {
+			const [px] = toScreen(x, 0);
+			ctx.moveTo(Math.round(px) + 0.5, 0);
+			ctx.lineTo(Math.round(px) + 0.5, H);
+		}
+		for (let z = Math.ceil(vz0 / step) * step; z <= vz1; z += step) {
+			const [, py] = toScreen(0, z);
+			ctx.moveTo(0, Math.round(py) + 0.5);
+			ctx.lineTo(W, Math.round(py) + 0.5);
+		}
+		ctx.stroke();
+		ctx.fillStyle = "rgba(0,0,0,.35)";
+		ctx.font = "10px system-ui, sans-serif";
+		ctx.textAlign = "left";
+		ctx.textBaseline = "top";
+		for (let x = Math.ceil(vx0 / step) * step; x <= vx1; x += step) ctx.fillText(String(x), toScreen(x, 0)[0] + 3, 4);
+		ctx.textBaseline = "bottom";
+		for (let z = Math.ceil(vz0 / step) * step; z <= vz1; z += step) ctx.fillText(String(z), 4, toScreen(0, z)[1] - 2);
+	}
+
+	function drawLabels(vx0, vz0, vx1, vz1) {
+		const s = view.s;
+		const placed = [];
+		const minLines = s < 0.02 ? 4 : s < 0.04 ? 3 : s < 0.08 ? 2 : s < 0.15 ? 1 : 0;
+		ctx.textAlign = "center";
+		ctx.textBaseline = "middle";
+		let count = 0;
+		for (const st of dim.stations) {
+			if (st.lines.length < minLines) continue;
+			if (st.x1 < vx0 || st.x0 > vx1 || st.z1 < vz0 || st.z0 > vz1) continue;
+			const [cx, cy] = toScreen(st.cx, st.cz);
+			const big = st.lines.length >= 3;
+			ctx.font = `${big ? 600 : 500} ${big ? 13 : 12}px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif`;
+			const text = mainName(st.name);
+			const tw = ctx.measureText(text).width;
+			const boxH = 16;
+			const halfH = Math.max(0, (st.z1 - st.z0) * s / 2);
+			const dot = s <= 0.3; // a station dot when zoomed out, the name above it
+			const y = dot ? cy - 12 : cy - halfH - 10;
+			const box = [cx - tw / 2 - 4, y - boxH / 2, cx + tw / 2 + 4, y + boxH / 2];
+			if (placed.some(b => b[0] < box[2] && b[2] > box[0] && b[1] < box[3] && b[3] > box[1])) continue;
+			placed.push(box);
+			if (dot) {
+				ctx.fillStyle = "#fff";
+				ctx.strokeStyle = "#222";
+				ctx.lineWidth = 1.5;
+				ctx.beginPath();
+				ctx.arc(cx, cy, big ? 4 : 3, 0, Math.PI * 2);
+				ctx.fill();
+				ctx.stroke();
+			}
+			ctx.lineWidth = 3.5;
+			ctx.strokeStyle = "rgba(255,255,255,.92)";
+			ctx.strokeText(text, cx, y);
+			ctx.fillStyle = "#111";
+			ctx.fillText(text, cx, y);
+			st.label = box;
+			if (++count > 400) break;
+		}
+	}
+
+	// ------------------------------------------------------------------ hit testing
+	function pick(px, py) {
+		if (!dim) return null;
+		// station labels first
+		for (const st of dim.stations) {
+			const b = st.label;
+			if (b && px >= b[0] && px <= b[2] && py >= b[1] && py <= b[3]) return st;
+		}
+		const [wx, wz] = toWorld(px, py);
+		const r = 7 / view.s;
+		let best = null, bestD = r;
+		for (const id of near(dim.grid, dim.CELL, wx - r, wz - r, wx + r, wz + r)) {
+			const t = dim.tracks[id];
+			if (t.lines.length === 0 && ((t.siding && !opts.sidings) || (!t.siding && !t.platform && !opts.unused))) continue;
+			const p = t.pts;
+			for (let i = 2; i < p.length; i += 2) {
+				const d = segDist(wx, wz, p[i - 2], p[i - 1], p[i], p[i + 1]);
+				if (d < bestD) {
+					bestD = d;
+					best = t;
+				}
+			}
+		}
+		if (best) return best;
+		if (view.s > 0.12) {
+			for (const st of dim.stations) if (wx >= st.x0 && wx <= st.x1 && wz >= st.z0 && wz <= st.z1) return st;
+		}
+		return null;
+	}
+	function segDist(px, pz, x1, z1, x2, z2) {
+		const dx = x2 - x1, dz = z2 - z1;
+		const l = dx * dx + dz * dz;
+		let t = l ? ((px - x1) * dx + (pz - z1) * dz) / l : 0;
+		t = Math.max(0, Math.min(1, t));
+		return Math.hypot(px - (x1 + t * dx), pz - (z1 + t * dz));
+	}
+
+	function lineChip(L) {
+		return `<span class="chip" style="background:${L.color}"></span>${esc(mainName(L.name))}`;
+	}
+	function showTip(obj, px, py) {
+		if (!obj) {
+			tip.hidden = true;
+			return;
+		}
+		let html;
+		if (obj.pts) {
+			const kind = obj.platform ? "Platform track" : obj.siding ? "Siding" : "Track";
+			html = `<b>${kind}</b> <small>Y ${obj.y} · ${Math.round(obj.len)} blocks</small>` +
+				(obj.lines.length ? `<div class="tip-lines">${obj.lines.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : `<div class="muted">No line runs here</div>`);
+		} else {
+			const other = otherNames(obj.name);
+			html = `<b>${esc(mainName(obj.name))}</b>${other.length ? `<div class="muted">${other.map(esc).join(" / ")}</div>` : ""}` +
+				(obj.lines.length ? `<div class="tip-lines">${obj.lines.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
+				(links.has(`${dim.index}|${obj.name}`) ? `<div class="muted">${matchMedia("(hover: none)").matches ? "Tap again" : "Click"} to open the article</div>` : "");
+		}
+		tip.innerHTML = html;
+		tip.hidden = false;
+		const r = tip.getBoundingClientRect();
+		tip.style.left = Math.min(W - r.width - 8, px + 14) + "px";
+		tip.style.top = Math.min(H - r.height - 8, py + 14) + "px";
+	}
+
+	// ------------------------------------------------------------------ input
+	const pointers = new Map();
+	let dragged = false, pinch = null;
+	canvas.addEventListener("pointerdown", e => {
+		canvas.setPointerCapture(e.pointerId);
+		pointers.set(e.pointerId, {x: e.offsetX, y: e.offsetY});
+		dragged = false;
+		if (pointers.size === 2) {
+			const [a, b] = [...pointers.values()];
+			pinch = {d: Math.hypot(a.x - b.x, a.y - b.y), s: view.s, mx: (a.x + b.x) / 2, my: (a.y + b.y) / 2};
+		}
+	});
+	canvas.addEventListener("pointermove", e => {
+		const prev = pointers.get(e.pointerId);
+		if (!prev) {
+			const obj = pick(e.offsetX, e.offsetY);
+			if (obj !== hover) {
+				hover = obj;
+				draw();
+			}
+			canvas.style.cursor = obj && !obj.pts && links.has(`${dim.index}|${obj.name}`) ? "pointer" : "grab";
+			showTip(obj, e.offsetX, e.offsetY);
+			const [wx, wz] = toWorld(e.offsetX, e.offsetY);
+			coords.textContent = `X ${Math.floor(wx)}, Z ${Math.floor(wz)}`;
+			return;
+		}
+		const cur = {x: e.offsetX, y: e.offsetY};
+		if (pointers.size === 2 && pinch) {
+			pointers.set(e.pointerId, cur);
+			const [a, b] = [...pointers.values()];
+			const d = Math.hypot(a.x - b.x, a.y - b.y);
+			const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+			const [wx, wz] = toWorld(pinch.mx, pinch.my);
+			view.s = clampScale(pinch.s * d / Math.max(1, pinch.d));
+			view.x = wx - (mx - W / 2) / view.s;
+			view.z = wz - (my - H / 2) / view.s;
+			pinch.mx = mx;
+			pinch.my = my;
+			pinch.s = view.s;
+			pinch.d = d;
+			dragged = true;
+			draw();
+			saveHash();
+			return;
+		}
+		const dx = cur.x - prev.x, dy = cur.y - prev.y;
+		if (Math.abs(dx) + Math.abs(dy) > 2) dragged = true;
+		view.x -= dx / view.s;
+		view.z -= dy / view.s;
+		pointers.set(e.pointerId, cur);
+		tip.hidden = true;
+		canvas.style.cursor = "grabbing";
+		draw();
+		saveHash();
+	});
+	const up = e => {
+		const was = pointers.has(e.pointerId);
+		pointers.delete(e.pointerId);
+		if (pointers.size < 2) pinch = null;
+		canvas.style.cursor = "grab";
+		if (was && !dragged && e.type === "pointerup") click(e.offsetX, e.offsetY, e.pointerType);
+	};
+	canvas.addEventListener("pointerup", up);
+	canvas.addEventListener("pointercancel", up);
+	canvas.addEventListener("pointerleave", () => {
+		if (!pointers.size) {
+			tip.hidden = true;
+			if (hover) {
+				hover = null;
+				draw();
+			}
+		}
+	});
+	canvas.addEventListener("wheel", e => {
+		e.preventDefault();
+		zoomAt(e.offsetX, e.offsetY, Math.exp(-e.deltaY * (e.deltaMode ? 0.05 : 0.0018)));
+		saveHash();
+	}, {passive: false});
+	canvas.addEventListener("dblclick", e => {
+		zoomAt(e.offsetX, e.offsetY, 2.5);
+		saveHash();
+	});
+
+	function click(px, py, type) {
+		const obj = pick(px, py);
+		if (!obj) {
+			if (highlight != null) setHighlight(null);
+			tip.hidden = true;
+			return;
+		}
+		if (!obj.pts) {
+			const url = links.get(`${dim.index}|${obj.name}`);
+			if (url && (type === "mouse" || !tip.hidden && hover === obj)) {
+				location.href = url;
+				return;
+			}
+		} else if (obj.lines.length === 1) {
+			setHighlight(highlight === obj.lines[0] ? null : obj.lines[0]);
+		}
+		hover = obj;
+		showTip(obj, px, py);
+		draw();
+	}
+
+	function setHighlight(i) {
+		highlight = i;
+		document.body.classList.toggle("has-highlight", i != null);
+		const chip = $(".tm-highlight");
+		if (chip) chip.remove();
+		if (i != null) {
+			const L = dim.lines[i];
+			const div = document.createElement("div");
+			div.className = "tm-highlight";
+			const url = links.get(`${dim.index}|\u0001${L.name}`);
+			div.innerHTML = `${lineChip(L)}${url ? ` <a href="${url}">article</a>` : ""} <button aria-label="Show all lines">×</button>`;
+			div.querySelector("button").onclick = () => setHighlight(null);
+			$(".tm-map").appendChild(div);
+		}
+		draw();
+		saveHash();
+	}
+
+	document.querySelectorAll(".tm-controls button").forEach(b => b.addEventListener("click", () => {
+		if (b.dataset.fit !== undefined) fit(dim && dim.bbox);
+		else zoomAt(W / 2, H / 2, b.dataset.zoom === "1" ? 2 : 0.5);
+		saveHash();
+	}));
+	document.querySelectorAll(".tm-legend input").forEach(i => i.addEventListener("change", () => {
+		opts[i.dataset.opt] = i.checked;
+		draw();
+	}));
+	window.addEventListener("keydown", e => {
+		if (e.target.tagName === "INPUT") return;
+		if (e.key === "+" || e.key === "=") zoomAt(W / 2, H / 2, 1.6);
+		else if (e.key === "-") zoomAt(W / 2, H / 2, 1 / 1.6);
+		else if (e.key === "Escape") setHighlight(null);
+		else return;
+		saveHash();
+	});
+	window.addEventListener("resize", resize);
+
+	// ------------------------------------------------------------------ search
+	function searchItems(q) {
+		q = q.trim().toLowerCase();
+		if (!q || !dim) return [];
+		const out = [];
+		for (const L of dim.lines) if (L.tracks && L.name.toLowerCase().includes(q)) out.push({kind: "line", L, score: L.name.toLowerCase().startsWith(q) ? 0 : 1});
+		for (const st of dim.stations) if (st.name.toLowerCase().includes(q)) out.push({kind: "station", st, score: mainName(st.name).toLowerCase().startsWith(q) ? 0 : 2});
+		return out.sort((a, b) => a.score - b.score).slice(0, 12);
+	}
+	let items = [];
+	searchInput.addEventListener("input", () => {
+		items = searchItems(searchInput.value);
+		suggest.innerHTML = items.map((it, i) => `<li><a href="#" data-i="${i}">${it.kind === "line" ? lineChip(it.L) : `<span class="dot"></span>${esc(mainName(it.st.name))}`}<small>${it.kind}</small></a></li>`).join("");
+		suggest.classList.toggle("open", items.length > 0);
+	});
+	suggest.addEventListener("click", e => {
+		const a = e.target.closest("a");
+		if (!a) return;
+		e.preventDefault();
+		choose(items[+a.dataset.i]);
+	});
+	$(".tm-search").addEventListener("submit", e => {
+		e.preventDefault();
+		if (items[0]) choose(items[0]);
+	});
+	searchInput.addEventListener("blur", () => setTimeout(() => suggest.classList.remove("open"), 200));
+	function choose(it) {
+		suggest.classList.remove("open");
+		searchInput.blur();
+		if (it.kind === "line") {
+			setHighlight(it.L.i);
+			fit(it.L.bbox);
+		} else {
+			view.x = it.st.cx;
+			view.z = it.st.cz;
+			view.s = Math.max(view.s, 1.5);
+			hover = it.st;
+			draw();
+			const [px, py] = toScreen(it.st.cx, it.st.cz);
+			showTip(it.st, px, py);
+		}
+		saveHash();
+	}
+
+	// ------------------------------------------------------------------ start
+	function useDim(i) {
+		const d = data.dims.find(x => x.index === i) || data.dims[0];
+		dim = decode(d);
+		highlight = null;
+		hover = null;
+	}
+
+	function fromHash() {
+		const m = location.hash.slice(1).split("/");
+		if (m.length < 4) return false;
+		const [di, x, z, s, line] = m;
+		if (+di !== dim.index && data.dims.some(d => d.index === +di)) {
+			useDim(+di);
+			dimSelect.value = di;
+		}
+		view = {x: +x || 0, z: +z || 0, s: clampScale(+s || 1)};
+		if (line) {
+			const name = decodeURIComponent(line);
+			const L = dim.lines.find(l => l.name === name);
+			if (L) setHighlight(L.i);
+		}
+		draw();
+		return true;
+	}
+
+	function ago(ms) {
+		const m = Math.round((Date.now() - ms) / 60000);
+		if (m < 1) return "just now";
+		if (m < 60) return `${m} min ago`;
+		const h = Math.round(m / 60);
+		if (h < 48) return `${h} hour${h === 1 ? "" : "s"} ago`;
+		return new Date(ms).toLocaleDateString(undefined, {year: "numeric", month: "short", day: "numeric"});
+	}
+
+	resize();
+	fetch("/track-map.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : r.json().then(j => Promise.reject(new Error(j.error || r.status)))).then(json => {
+		data = json;
+		data.dims = data.dims.filter(d => d.tracks && d.tracks.length);
+		if (!data.dims.length) throw new Error("The world has no tracks yet.");
+		if (data.dims.length > 1) {
+			dimSelect.innerHTML = data.dims.map(d => `<option value="${d.index}">${esc(String(d.dimension).replace(/^minecraft[\/:]/, "").replace(/_/g, " "))}</option>`).join("");
+			dimSelect.hidden = false;
+			dimSelect.addEventListener("change", () => {
+				useDim(+dimSelect.value);
+				fit(dim.bbox);
+				saveHash();
+			});
+		}
+		useDim(data.dims[0].index);
+		const when = $(".tm-updated");
+		when.textContent = `Updated ${ago(data.generated)}`;
+		when.title = `Uploaded by the game when the world was closed: ${new Date(data.generated).toLocaleString()}`;
+		status.remove();
+		if (!fromHash()) fit(dim.bbox);
+		window.addEventListener("hashchange", fromHash);
+	}).catch(e => {
+		status.textContent = e.message === "Failed to fetch" ? "Couldn't load the track map." : e.message;
+		status.classList.add("error");
+	});
+})();

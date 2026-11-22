@@ -2,6 +2,7 @@
 "use strict";
 const crypto = require("crypto");
 const path = require("path");
+const zlib = require("zlib");
 const {GitHubStore, LocalStore} = require("../lib/store");
 const W = require("../lib/wiki");
 const {diffTable} = require("../lib/diff");
@@ -25,8 +26,35 @@ const store = LOCAL_DIR ? new LocalStore({dir: LOCAL_DIR, canWrite: true})
 const CAN_EDIT = store.canWrite && !!PASSWORD;
 
 // ======================= caches =======================
+// The railway data comes from the game itself: every time the world closes, the Greenfield mod uploads the track
+// layout + MTR's stations-and-routes data (signed), and it's stored in the repo as pages/data/track-map.json.gz.
+const TRACK_FILE = "pages/data/track-map.json.gz";
+const TRACK_MAX_BYTES = 4 * 1024 * 1024;
+let trackCache = {sha: null, gz: null, data: null};
+function getTrackData(snapshot) {
+	const gz = snapshot.files.get(TRACK_FILE);
+	if (!gz) return {gz: null, data: null};
+	if (trackCache.gz !== gz) {
+		let data = null;
+		try {
+			data = JSON.parse(zlib.gunzipSync(gz).toString("utf8"));
+		} catch (e) {
+			console.error("track map data unreadable", e);
+		}
+		trackCache = {gz, data};
+	}
+	return trackCache;
+}
+
 let mapCache = {at: 0, dims: [], key: "none"};
-async function getMapData() {
+async function getMapData(snapshot) {
+	const track = getTrackData(snapshot);
+	if (track.data && Array.isArray(track.data.dims) && track.data.dims.some(d => d.stationsAndRoutes)) {
+		if (mapCache.key !== "game:" + track.data.hash) {
+			mapCache = {at: Date.now(), key: "game:" + track.data.hash, dims: track.data.dims.filter(d => d.stationsAndRoutes).map(d => ({index: d.index, data: d.stationsAndRoutes}))};
+		}
+		return mapCache;
+	}
 	if (!MAP_DATA_URL) return mapCache;
 	if (Date.now() - mapCache.at < MAP_TTL_MS) return mapCache;
 	const dims = [];
@@ -52,7 +80,7 @@ async function getMapData() {
 let wikiCache = {key: null, wiki: null, snapshot: null};
 async function getWiki({fresh = false, user = false} = {}) {
 	const snapshot = await store.getSnapshot(fresh);
-	const map = await getMapData();
+	const map = await getMapData(snapshot);
 	const key = `${snapshot.sha}|${map.key}|${user ? 1 : 0}|${CAN_EDIT}`;
 	if (wikiCache.key !== key || snapshot.sha === "local") {
 		wikiCache = {key, wiki: W.createWiki({files: snapshot.files, dims: map.dims, user, canEdit: CAN_EDIT}), snapshot};
@@ -386,12 +414,73 @@ async function post(req, res) {
 	return sendJson(res, 400, {error: "Unknown request."});
 }
 
+// ======================= track map upload (from the game) =======================
+async function readRaw(req) {
+	let body;
+	try {
+		body = req.body;
+	} catch (e) { /* not parsed */ }
+	if (Buffer.isBuffer(body)) return body;
+	if (typeof body === "string") return Buffer.from(body, "binary");
+	const chunks = [];
+	let size = 0;
+	for await (const c of req) {
+		size += c.length;
+		if (size > TRACK_MAX_BYTES) throw Object.assign(new Error("too large"), {status: 413});
+		chunks.push(c);
+	}
+	return Buffer.concat(chunks);
+}
+
+async function uploadTrackMap(req, res) {
+	if (!config.trackMapPublicKey) return sendJson(res, 400, {error: "No upload key is set up."});
+	if (!store.canWrite) return sendJson(res, 503, {error: "The wiki can't save files (no GitHub token)."});
+	let gz;
+	try {
+		gz = await readRaw(req);
+	} catch (e) {
+		return sendJson(res, e.status || 400, {error: e.message});
+	}
+	if (!gz.length || gz.length > TRACK_MAX_BYTES) return sendJson(res, 413, {error: "The map data is empty or too large."});
+	const signature = Buffer.from(String(req.headers["x-greenfield-signature"] || ""), "base64");
+	let valid = false;
+	try {
+		const key = crypto.createPublicKey({key: Buffer.from(config.trackMapPublicKey, "base64"), format: "der", type: "spki"});
+		valid = signature.length === 64 && crypto.verify(null, gz, key, signature);
+	} catch (e) {
+		valid = false;
+	}
+	if (!valid) return sendJson(res, 401, {error: "Bad signature."});
+	let data;
+	try {
+		data = JSON.parse(zlib.gunzipSync(gz).toString("utf8"));
+	} catch (e) {
+		return sendJson(res, 400, {error: "The map data isn't readable."});
+	}
+	if (!data || data.v !== 1 || !Array.isArray(data.dims) || !data.dims.length || !Number(data.generated)) return sendJson(res, 400, {error: "Unexpected map data."});
+	const snapshot = await store.getSnapshot(true);
+	const current = getTrackData(snapshot).data;
+	if (current && Number(current.generated) >= Number(data.generated)) return sendJson(res, 200, {ok: true, unchanged: true, reason: "older"});
+	if (current && current.hash && current.hash === data.hash) return sendJson(res, 200, {ok: true, unchanged: true});
+	const existing = await store.getFile(TRACK_FILE).catch(() => null);
+	const tracks = data.dims.reduce((n, d) => n + (d.tracks ? d.tracks.length : 0), 0);
+	const message = `Track map updated from the game (${tracks.toLocaleString("en-US")} tracks)`;
+	let result = await store.putFile(TRACK_FILE, gz, message, existing ? existing.sha : undefined);
+	if (!result.ok && result.conflict) {
+		const again = await store.getFile(TRACK_FILE).catch(() => null);
+		result = await store.putFile(TRACK_FILE, gz, message, again ? again.sha : undefined);
+	}
+	if (!result.ok) return sendJson(res, 409, {error: "Couldn't save the map, please try again."});
+	return sendJson(res, 200, {ok: true, tracks});
+}
+
 // ======================= entry =======================
 module.exports = async (req, res) => {
 	try {
 		await W.loadMarked();
 		const url = new URL(req.url, "http://x");
 		req.query = req.query || Object.fromEntries(url.searchParams);
+		if (req.method === "POST" && req.query.upload === "trackmap") return await uploadTrackMap(req, res);
 		if (req.method === "POST") return await post(req, res);
 		const user = isLoggedIn(req);
 
@@ -404,6 +493,26 @@ module.exports = async (req, res) => {
 			res.setHeader("Content-Type", MIME[path.extname(name).toLowerCase()] || "application/octet-stream");
 			res.setHeader("Cache-Control", "public, max-age=300");
 			return res.end(file);
+		}
+		if (req.query.special === "trackmap") {
+			const snapshot = await store.getSnapshot();
+			const {gz} = getTrackData(snapshot);
+			if (!gz) return sendJson(res, 404, {error: "No track map yet. Close the world in Minecraft to publish it."});
+			const etag = `"${crypto.createHash("sha1").update(gz).digest("hex")}"`;
+			if (req.headers["if-none-match"] === etag) {
+				res.statusCode = 304;
+				return res.end();
+			}
+			res.statusCode = 200;
+			res.setHeader("Content-Type", "application/json; charset=utf-8");
+			res.setHeader("Content-Encoding", "gzip");
+			res.setHeader("Cache-Control", "public, max-age=0, must-revalidate");
+			res.setHeader("ETag", etag);
+			return res.end(gz);
+		}
+		if (req.query.special === "map") {
+			const {wiki} = await getWiki({user});
+			return send(res, 200, wiki.trackMapPage(), {"Cache-Control": "no-store"});
 		}
 		if (req.query.special === "index") {
 			const {wiki} = await getWiki({user});

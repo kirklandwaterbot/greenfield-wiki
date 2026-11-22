@@ -9,10 +9,33 @@
 		}
 	},
 	"rewrites": [
-		{ "source": "/", "destination": "/api/wiki?title=Main_Page" },
-		{ "source": "/wiki", "destination": "/api/wiki?title=Main_Page" },
-		{ "source": "/wiki/:title*", "destination": "/api/wiki?title=:title*" },
-		{ "source": "/images/:name", "destination": "/api/wiki?image=:name" },
-		{ "source": "/search-index.json", "destination": "/api/wiki?special=index" }
+		{
+			"source": "/",
+			"destination": "/api/wiki?title=Main_Page"
+		},
+		{
+			"source": "/map",
+			"destination": "/api/wiki?special=map"
+		},
+		{
+			"source": "/wiki",
+			"destination": "/api/wiki?title=Main_Page"
+		},
+		{
+			"source": "/wiki/:title*",
+			"destination": "/api/wiki?title=:title*"
+		},
+		{
+			"source": "/images/:name",
+			"destination": "/api/wiki?image=:name"
+		},
+		{
+			"source": "/search-index.json",
+			"destination": "/api/wiki?special=index"
+		},
+		{
+			"source": "/track-map.json",
+			"destination": "/api/wiki?special=trackmap"
+		}
 	]
 }
