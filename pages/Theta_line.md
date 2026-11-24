@@ -7,6 +7,7 @@ infobox:
   image: "Transitica_JR_East_E233_8500_Series.jpg"
   caption: "Ideal rolling stock: JR East E233-8500 Series"
   Route profile name: "SKMRC Theta Line"
+  Color: "#CD35DF"
   Bullet: "θ"
   Operator: "[[Sayama, Kyokei and Matsuhama Railway Company]]"
   Mode: "Commuter rail"

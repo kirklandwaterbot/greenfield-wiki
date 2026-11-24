@@ -1,5 +1,6 @@
 ---
 infobox:
+  Bullet color: "#FF9900"
   Operator: "[[Greenfield Transit Authority]]"
   Division: "GTA Subway"
   Yard (route profile): "Northern"

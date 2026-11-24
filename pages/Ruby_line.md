@@ -5,6 +5,7 @@ infobox:
   color: "#c35214"
   logo: "bullet-ruby.png"
   Route profile name: "CTA Ruby Line"
+  Color: "#C35214"
   Bullet: "RB"
   Operator: "[[Chicago Transit Authority]]"
   Mode: "Subway"

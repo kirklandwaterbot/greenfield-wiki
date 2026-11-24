@@ -7,6 +7,7 @@ infobox:
   image: "Transitica_MTA_R142A.jpg"
   caption: "Ideal rolling stock: MTA R142A"
   Route profile name: "GTA Lavender Line"
+  Color: "#633C8D"
   Bullet: "LV"
   Operator: "[[Greenfield Transit Authority]]"
   Division: "GTA Subway"

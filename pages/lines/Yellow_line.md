@@ -1,5 +1,6 @@
 ---
 infobox:
+  Bullet color: "#FFCE36"
   Operator: "[[Greenfield Transit Authority]]"
   Division: "GTA Subway"
   Yard (route profile): "East and West Palma"

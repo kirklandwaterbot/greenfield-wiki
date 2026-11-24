@@ -7,6 +7,7 @@ infobox:
   image: "Transitica_MTA_R142.jpg"
   caption: "Ideal rolling stock: MTA R142"
   Route profile name: "GTA Turquoise Line"
+  Color: "#40E0D0"
   Bullet: "TQ"
   Operator: "[[Greenfield Transit Authority]]"
   Division: "GTA Subway"

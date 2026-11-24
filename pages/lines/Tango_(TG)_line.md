@@ -1,5 +1,6 @@
 ---
 infobox:
+  Bullet color: "#3472D5"
   Operator: "[[Metropolitan Atlanta Rapid Transit Authority]]"
   Yard (route profile): "Avondale"
   Ideal rolling stock: "LA Metro (CRRC) HR4000"

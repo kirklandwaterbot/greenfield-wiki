@@ -214,3 +214,4 @@ input.wide { width: 100%; max-width: 420px; }
 .route .airport { font-size: .75em; }
 
 img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
+.swatch { display: inline-block; width: 1em; height: 1em; border: 1px solid #a2a9b1; border-radius: 2px; vertical-align: -.15em; }
