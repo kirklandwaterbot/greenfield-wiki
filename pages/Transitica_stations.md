@@ -2,9 +2,9 @@
 categories: [Transitica, Lists]
 ---
 
-<div class="mw-editnotice" style="overflow:hidden">This list comes from <b>[[Transitica]]</b>'s "Transitica Stations" spreadsheet and is <b>out of date</b>: stations have been added, renamed, merged and removed since. The <b>Today</b> column links each station to its article as it is in the world now (or says it is gone).</div>
+<div class="mw-editnotice" style="overflow:hidden">This list comes from <b>[[Transitica]]</b>'s "Transitica Stations" spreadsheet and is <b>out of date</b>: stations have been added, renamed, merged and removed since. The <b>Today</b> column links each station to its article as it is in the world now, or says it no longer exists.</div>
 
-The '''Transitica stations''' spreadsheet listed the coordinates of every station in the [[Transitica]] plan, grouped by area. It had '''521''' stations, '''47''' of them marked accessible (♿), which is 9.02%.
+The '''Transitica stations''' spreadsheet listed the coordinates of every station in the [[Transitica]] plan, grouped by area. It had '''521''' stations, '''47''' of them marked accessible (♿), which is 9.02%. Misspelled real-life station names from the spreadsheet (such as "Byrant Park" and "Hersesy") are corrected here.
 
 Click a column heading to sort, pick or type in the boxes under the headings to filter, or search the whole table. In the X and Z boxes you can also type a range like <code>-500..500</code> or a comparison like <code>&gt;1000</code>. ''Download CSV'' saves the rows you are looking at.
 
@@ -50,7 +50,7 @@ Note from the spreadsheet: the Y coordinate does not matter as much for a Minecr
 <tr><td>Greenfield Courthouse</td><td>Greenfield</td><td>-20</td><td>50</td><td>No</td><td>[[Hall Street - Greenfield Courthouse|Hall Street - Greenfield Courthouse]]</td></tr>
 <tr><td>Greenfield East</td><td>Greenfield</td><td>6419</td><td>1624</td><td>No</td><td>[[Greenfield East|Greenfield East]]</td></tr>
 <tr><td>Greenfield Eastern University</td><td>Greenfield</td><td>2256</td><td>-789</td><td>No</td><td>[[Greenfield Eastern University|Greenfield Eastern University]]</td></tr>
-<tr><td>Greenfield International Airport</td><td>Greenfield</td><td>3246</td><td>-2053</td><td>No</td><td>Not in the world today</td></tr>
+<tr><td>Greenfield International Airport</td><td>Greenfield</td><td>3246</td><td>-2053</td><td>No</td><td>No longer exists</td></tr>
 <tr><td>Greenfield Union Terminal</td><td>Greenfield</td><td>342</td><td>-275</td><td>No</td><td>[[Greenfield Union Terminal|Greenfield Union Terminal]]</td></tr>
 <tr><td>Greenfield West</td><td>Greenfield</td><td>-2750</td><td>321</td><td>No</td><td>[[Greenfield West|Greenfield West]]</td></tr>
 <tr><td>Hall Street</td><td>Greenfield</td><td>53</td><td>50</td><td>No</td><td>[[Hall Street - Greenfield Courthouse|Hall Street - Greenfield Courthouse]]</td></tr>
@@ -138,12 +138,12 @@ Note from the spreadsheet: the Y coordinate does not matter as much for a Minecr
 <tr><td>Bellinghampton</td><td>Mattupolis</td><td>9930</td><td>-1959</td><td>No</td><td>[[Bellinghampton|Bellinghampton]]</td></tr>
 <tr><td>Burnaby</td><td>Mattupolis</td><td>8846</td><td>-716</td><td>No</td><td>[[Burnaby|Burnaby]]</td></tr>
 <tr><td>Clear Falls</td><td>Mattupolis</td><td>9578</td><td>-197</td><td>No</td><td>[[Clear Falls|Clear Falls]]</td></tr>
-<tr><td>Commerical - Highland</td><td>Mattupolis</td><td>9195</td><td>-1247</td><td>No</td><td>[[Commerical - Highland|Commerical - Highland]]</td></tr>
+<tr><td>Commercial - Highland</td><td>Mattupolis</td><td>9195</td><td>-1247</td><td>No</td><td>[[Commerical - Highland|Commerical - Highland]]</td></tr>
 <tr><td>Denver St</td><td>Mattupolis</td><td>8214</td><td>-1089</td><td>No</td><td>[[Denver St|Denver St]]</td></tr>
 <tr><td>Downtown Mattupolis</td><td>Mattupolis</td><td>8826</td><td>-1709</td><td>No</td><td>[[Downtown Mattupolis|Downtown Mattupolis]]</td></tr>
 <tr><td>East Mattupolis</td><td>Mattupolis</td><td>9636</td><td>-1597</td><td>No</td><td>[[East Mattupolis|East Mattupolis]]</td></tr>
 <tr><td>Granby</td><td>Mattupolis</td><td>7873</td><td>364</td><td>♿ Yes</td><td>[[Granby|Granby]]</td></tr>
-<tr><td>Habourville Park</td><td>Mattupolis</td><td>9304</td><td>-2361</td><td>No</td><td>[[Harbourville Park|Harbourville Park]]</td></tr>
+<tr><td>Harbourville Park</td><td>Mattupolis</td><td>9304</td><td>-2361</td><td>No</td><td>[[Harbourville Park|Harbourville Park]]</td></tr>
 <tr><td>Hastings</td><td>Mattupolis</td><td>12049</td><td>-2911</td><td>No</td><td>[[Hastings|Hastings]]</td></tr>
 <tr><td>Hastings East</td><td>Mattupolis</td><td>13414</td><td>-2892</td><td>No</td><td>[[Hastings West|Hastings West]]</td></tr>
 <tr><td>Hastings Junction</td><td>Mattupolis</td><td>11784</td><td>-2258</td><td>No</td><td>[[Hastings Junction|Hastings Junction]]</td></tr>
@@ -170,10 +170,10 @@ Note from the spreadsheet: the Y coordinate does not matter as much for a Minecr
 <tr><td>Windermere</td><td>Mattupolis</td><td>8073</td><td>-3012</td><td>No</td><td>[[Windermere|Windermere]]</td></tr>
 <tr><td>YMR Airport</td><td>Mattupolis</td><td>11613</td><td>-1853</td><td>No</td><td>[[YMR Airport|YMR Airport]]</td></tr>
 <tr><td>34 Street - Penn Station</td><td>Midtown Manhattan</td><td>-5287</td><td>-12</td><td>No</td><td>[[34 St - Penn Station|34 St - Penn Station]]</td></tr>
-<tr><td>42 Street - Byrant Park</td><td>Midtown Manhattan</td><td>-4752</td><td>189</td><td>No</td><td>[[42 St - Bryant Park|42 St - Bryant Park]]</td></tr>
+<tr><td>42 Street - Bryant Park</td><td>Midtown Manhattan</td><td>-4752</td><td>189</td><td>No</td><td>[[42 St - Bryant Park|42 St - Bryant Park]]</td></tr>
 <tr><td>42 Street - Port Authority Bus Terminal</td><td>Midtown Manhattan</td><td>-4670</td><td>-220</td><td>No</td><td>[[42nd Street - PABT|42nd Street - PABT]]</td></tr>
-<tr><td>47-50 Streets - Rockerfeller Center</td><td>Midtown Manhattan</td><td>-4227</td><td>200</td><td>No</td><td>[[47-50 Sts - Rockefeller Center|47-50 Sts - Rockefeller Center]]</td></tr>
-<tr><td>5 Avenue - 42 Street</td><td>Midtown Manhattan</td><td>-4749</td><td>313</td><td>No</td><td>Not in the world today</td></tr>
+<tr><td>47-50 Streets - Rockefeller Center</td><td>Midtown Manhattan</td><td>-4227</td><td>200</td><td>No</td><td>[[47-50 Sts - Rockefeller Center|47-50 Sts - Rockefeller Center]]</td></tr>
+<tr><td>5 Avenue - 42 Street</td><td>Midtown Manhattan</td><td>-4749</td><td>313</td><td>No</td><td>No longer exists</td></tr>
 <tr><td>5 Avenue - 53 Street</td><td>Midtown Manhattan</td><td>-4000</td><td>523</td><td>No</td><td>[[5 Av - 53rd St|5 Av - 53rd St]]</td></tr>
 <tr><td>7 Avenue - 49 Street</td><td>Midtown Manhattan</td><td>-4311</td><td>0</td><td>No</td><td>[[7 Av - 49 St|7 Av - 49 St]]</td></tr>
 <tr><td>8 Avenue - 50 Street</td><td>Midtown Manhattan</td><td>-4177</td><td>-216</td><td>No</td><td>[[8 Av - 50th Street|8 Av - 50th Street]]</td></tr>
@@ -237,7 +237,7 @@ Note from the spreadsheet: the Y coordinate does not matter as much for a Minecr
 <tr><td>Carville</td><td>Mineopolis + Carville</td><td>-11756</td><td>-3901</td><td>No</td><td>[[Carville|Carville]]</td></tr>
 <tr><td>Central Road</td><td>Mineopolis + Carville</td><td>-12646</td><td>-8053</td><td>No</td><td>[[Central Road|Central Road]]</td></tr>
 <tr><td>Consort</td><td>Mineopolis + Carville</td><td>-11556</td><td>-7766</td><td>♿ Yes</td><td>[[Consort|Consort]]</td></tr>
-<tr><td>Eaglepoint Island</td><td>Mineopolis + Carville</td><td>-9685</td><td>-8447</td><td>No</td><td>Not in the world today</td></tr>
+<tr><td>Eaglepoint Island</td><td>Mineopolis + Carville</td><td>-9685</td><td>-8447</td><td>No</td><td>No longer exists</td></tr>
 <tr><td>East End</td><td>Mineopolis + Carville</td><td>-11906</td><td>-7208</td><td>No</td><td>[[East End|East End]]</td></tr>
 <tr><td>Epsilon Docks</td><td>Mineopolis + Carville</td><td>-9272</td><td>-9353</td><td>No</td><td>[[Epsilon Docks|Epsilon Docks]]</td></tr>
 <tr><td>Farncombe</td><td>Mineopolis + Carville</td><td>-8075</td><td>-6530</td><td>No</td><td>[[Farncombe|Farncombe]]</td></tr>
@@ -256,7 +256,7 @@ Note from the spreadsheet: the Y coordinate does not matter as much for a Minecr
 <tr><td>MIA Terminal 2</td><td>Mineopolis + Carville</td><td>-14089</td><td>-11360</td><td>No</td><td>[[MIA Terminal 2|MIA Terminal 2]]</td></tr>
 <tr><td>MIA Terminal 3</td><td>Mineopolis + Carville</td><td>-14727</td><td>-12942</td><td>No</td><td>[[MIA Terminal 3|MIA Terminal 3]]</td></tr>
 <tr><td>Mineo Bay</td><td>Mineopolis + Carville</td><td>-9041</td><td>-10247</td><td>No</td><td>[[Mineo Bay|Mineo Bay]]</td></tr>
-<tr><td>Mineopolis Crown Court</td><td>Mineopolis + Carville</td><td>-12176</td><td>-7339</td><td>No</td><td>Not in the world today</td></tr>
+<tr><td>Mineopolis Crown Court</td><td>Mineopolis + Carville</td><td>-12176</td><td>-7339</td><td>No</td><td>No longer exists</td></tr>
 <tr><td>Mineopolis Grand Central</td><td>Mineopolis + Carville</td><td>-10141</td><td>-7684</td><td>No</td><td>[[Mineopolis Grand Central|Mineopolis Grand Central]]</td></tr>
 <tr><td>Mount Street</td><td>Mineopolis + Carville</td><td>-9521</td><td>-7550</td><td>No</td><td>[[Mount Street - Astoria|Mount Street - Astoria]]</td></tr>
 <tr><td>Northern Mineopolis</td><td>Mineopolis + Carville</td><td>-8661</td><td>-13920</td><td>♿ Yes</td><td>[[Northern Mineopolis|Northern Mineopolis]]</td></tr>
@@ -329,7 +329,7 @@ Note from the spreadsheet: the Y coordinate does not matter as much for a Minecr
 <tr><td>Maison de Claude Monet</td><td>19CT</td><td>2957</td><td>9454</td><td>No</td><td>[[Manison de Claude Monet|Manison de Claude Monet]]</td></tr>
 <tr><td>Moument aux quetes</td><td>19CT</td><td>1173</td><td>9334</td><td>No</td><td>[[Moument aux quetes|Moument aux quetes]]</td></tr>
 <tr><td>Palais de l’Élysée</td><td>19CT</td><td>550</td><td>10356</td><td>No</td><td>[[Palais de l'Elysee|Palais de l'Elysee]]</td></tr>
-<tr><td>Parc Montmarte</td><td>19CT</td><td>775</td><td>10168</td><td>No</td><td>[[Pare Montmartre|Pare Montmartre]]</td></tr>
+<tr><td>Parc Montmartre</td><td>19CT</td><td>775</td><td>10168</td><td>No</td><td>[[Pare Montmartre|Pare Montmartre]]</td></tr>
 <tr><td>Pariser Platz</td><td>19CT</td><td>-283</td><td>10413</td><td>No</td><td>[[Pariser Platz|Pariser Platz]]</td></tr>
 <tr><td>Place de l’Opéra</td><td>19CT</td><td>554</td><td>11005</td><td>No</td><td>[[Place de l'Opera|Place de l'Opera]]</td></tr>
 <tr><td>Place de la mairie</td><td>19CT</td><td>834</td><td>9864</td><td>No</td><td>[[Place de la mairie|Place de la mairie]]</td></tr>
@@ -371,7 +371,7 @@ Note from the spreadsheet: the Y coordinate does not matter as much for a Minecr
 <tr><td>Government Center</td><td>MBTA + Machesterford + Portville</td><td>7192</td><td>19137</td><td>No</td><td>[[Government Center|Government Center]]</td></tr>
 <tr><td>Green Street</td><td>MBTA + Machesterford + Portville</td><td>6247</td><td>26108</td><td>No</td><td>[[Green Street|Green Street]]</td></tr>
 <tr><td>Haymarket</td><td>MBTA + Machesterford + Portville</td><td>7332</td><td>18813</td><td>No</td><td>[[Haymarket|Haymarket]]</td></tr>
-<tr><td>Hersesy</td><td>MBTA + Machesterford + Portville</td><td>30676</td><td>18308</td><td>No</td><td>[[Hersey|Hersey]]</td></tr>
+<tr><td>Hersey</td><td>MBTA + Machesterford + Portville</td><td>30676</td><td>18308</td><td>No</td><td>[[Hersey|Hersey]]</td></tr>
 <tr><td>Highland</td><td>MBTA + Machesterford + Portville</td><td>32046</td><td>18399</td><td>No</td><td>[[Highland|Highland]]</td></tr>
 <tr><td>Hyde Park</td><td>MBTA + Machesterford + Portville</td><td>21768</td><td>11435</td><td>No</td><td>[[Hyde Park|Hyde Park]]</td></tr>
 <tr><td>Jackson Square</td><td>MBTA + Machesterford + Portville</td><td>6258</td><td>24531</td><td>No</td><td>[[Jackson Square|Jackson Square]]</td></tr>
@@ -417,9 +417,9 @@ Note from the spreadsheet: the Y coordinate does not matter as much for a Minecr
 <tr><td>Tufts Medical Center</td><td>MBTA + Machesterford + Portville</td><td>7303</td><td>20954</td><td>No</td><td>[[Tufts Medical Center|Tufts Medical Center]]</td></tr>
 <tr><td>Uphams Corner</td><td>MBTA + Machesterford + Portville</td><td>35789</td><td>18409</td><td>No</td><td>[[Uphams Corner|Uphams Corner]]</td></tr>
 <tr><td>Wellington</td><td>MBTA + Machesterford + Portville</td><td>7284</td><td>13949</td><td>No</td><td>[[Wellington|Wellington]]</td></tr>
-<tr><td>Wellsley Farms</td><td>MBTA + Machesterford + Portville</td><td>29494</td><td>11783</td><td>No</td><td>[[Wellsley Farms|Wellsley Farms]]</td></tr>
-<tr><td>Wellsley Hills</td><td>MBTA + Machesterford + Portville</td><td>28589</td><td>11777</td><td>No</td><td>[[Wellsley Hills|Wellsley Hills]]</td></tr>
-<tr><td>Wellsley Square</td><td>MBTA + Machesterford + Portville</td><td>27577</td><td>11783</td><td>No</td><td>[[Wellsley Square|Wellsley Square]]</td></tr>
+<tr><td>Wellesley Farms</td><td>MBTA + Machesterford + Portville</td><td>29494</td><td>11783</td><td>No</td><td>[[Wellsley Farms|Wellsley Farms]]</td></tr>
+<tr><td>Wellesley Hills</td><td>MBTA + Machesterford + Portville</td><td>28589</td><td>11777</td><td>No</td><td>[[Wellsley Hills|Wellsley Hills]]</td></tr>
+<tr><td>Wellesley Square</td><td>MBTA + Machesterford + Portville</td><td>27577</td><td>11783</td><td>No</td><td>[[Wellsley Square|Wellsley Square]]</td></tr>
 <tr><td>West Natick</td><td>MBTA + Machesterford + Portville</td><td>25592</td><td>11618</td><td>No</td><td>[[West Natick|West Natick]]</td></tr>
 <tr><td>West Newton</td><td>MBTA + Machesterford + Portville</td><td>30097</td><td>12984</td><td>No</td><td>[[West Newton|West Newton]]</td></tr>
 <tr><td>West Roxbury</td><td>MBTA + Machesterford + Portville</td><td>31516</td><td>18401</td><td>No</td><td>[[West Roxbury|West Roxbury]]</td></tr>
@@ -460,7 +460,7 @@ Note from the spreadsheet: the Y coordinate does not matter as much for a Minecr
 <tr><td>Ashby</td><td>WMATA + MARTA</td><td>-27396</td><td>13626</td><td>No</td><td>[[Ashby|Ashby]]</td></tr>
 <tr><td>Avondale</td><td>WMATA + MARTA</td><td>-14116</td><td>10954</td><td>No</td><td>[[Avondale|Avondale]]</td></tr>
 <tr><td>Bankhead</td><td>WMATA + MARTA</td><td>-28505</td><td>11922</td><td>No</td><td>[[Bankhead|Bankhead]]</td></tr>
-<tr><td>Brookhaven/Oglethrope</td><td>WMATA + MARTA</td><td>-21476</td><td>1528</td><td>No</td><td>[[Brookhaven/Oglethorpe|Brookhaven/Oglethorpe]]</td></tr>
+<tr><td>Brookhaven/Oglethorpe</td><td>WMATA + MARTA</td><td>-21476</td><td>1528</td><td>No</td><td>[[Brookhaven/Oglethorpe|Brookhaven/Oglethorpe]]</td></tr>
 <tr><td>Brookland - CUA</td><td>WMATA + MARTA</td><td>-13100</td><td>16745</td><td>No</td><td>[[Brookland - CUA|Brookland - CUA]]</td></tr>
 <tr><td>Buckhead</td><td>WMATA + MARTA</td><td>-24276</td><td>1418</td><td>No</td><td>[[Buckhead|Buckhead]]</td></tr>
 <tr><td>Chamblee</td><td>WMATA + MARTA</td><td>-17041</td><td>359</td><td>No</td><td>[[Chamblee|Chamblee]]</td></tr>
@@ -488,7 +488,7 @@ Note from the spreadsheet: the Y coordinate does not matter as much for a Minecr
 <tr><td>Lakewood/Ft. McPherson</td><td>WMATA + MARTA</td><td>-26679</td><td>19848</td><td>No</td><td>[[Lakewood / Ft. McPherson|Lakewood / Ft. McPherson]]</td></tr>
 <tr><td>Lenox</td><td>WMATA + MARTA</td><td>-23943</td><td>2222</td><td>No</td><td>[[Lenox|Lenox]]</td></tr>
 <tr><td>Lindbergh Center</td><td>WMATA + MARTA</td><td>-24429</td><td>4682</td><td>No</td><td>[[Lindbergh Center|Lindbergh Center]]</td></tr>
-<tr><td>Medicial Center</td><td>WMATA + MARTA</td><td>-23794</td><td>-5588</td><td>No</td><td>[[Medical Center|Medical Center]]</td></tr>
+<tr><td>Medical Center</td><td>WMATA + MARTA</td><td>-23794</td><td>-5588</td><td>No</td><td>[[Medical Center|Medical Center]]</td></tr>
 <tr><td>Metro Center</td><td>WMATA + MARTA</td><td>-14501</td><td>21741</td><td>No</td><td>[[Metro Center|Metro Center]]</td></tr>
 <tr><td>Midtown</td><td>WMATA + MARTA</td><td>-24876</td><td>9939</td><td>No</td><td>[[Midtown station|Midtown]]</td></tr>
 <tr><td>NoMa - Gallaudet U</td><td>WMATA + MARTA</td><td>-13125</td><td>19844</td><td>No</td><td>[[NoMa - Gallaudet U|NoMa - Gallaudet U]]</td></tr>

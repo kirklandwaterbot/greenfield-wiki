@@ -9,13 +9,13 @@ infobox:
   Operator: "[[Mattupolis Metro]]"
   Mode: "Subway"
   Stations: "9"
-  Northern end: "Northwest Mauttpolis"
+  Northern end: "Northwest Mattupolis"
   Southern end: "Pacific Heights"
   Status today: "Runs as the [[M3 line]]"
 ---
 <div class="mw-editnotice" style="overflow:hidden">This page comes from <b>[[Transitica]]</b>, an older route-profile document for this world. It is <b>out of date</b>: some lines and stations have since been removed, renamed or merged (the Theta line, for example, no longer exists). The line and station articles show the network as it is today.</div>
 
-The '''MTM Mattupolis 3 Line''' (<span class="chip" style="background:#800100;color:#fff;border-radius:.8em;min-width:1.6em">M3</span>) was a subway line of the [[Mattupolis Metro]] in the [[Transitica]] plan, running between Northwest Mauttpolis and Pacific Heights, with 9 stations. It still runs today as the [[M3 line]], though its route may have changed since.
+The '''MTM Mattupolis 3 Line''' (<span class="chip" style="background:#800100;color:#fff;border-radius:.8em;min-width:1.6em">M3</span>) was a subway line of the [[Mattupolis Metro]] in the [[Transitica]] plan, running between Northwest Mattupolis and Pacific Heights, with 9 stations. It still runs today as the [[M3 line]], though its route may have changed since.
 
 ## Stations
 

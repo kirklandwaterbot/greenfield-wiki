@@ -44,9 +44,9 @@ Stations as listed in the Transitica route profile, in order. Transfers starting
 <tr><td>[[Framingham|Framingham]]</td><td></td><td>✓</td></tr>
 <tr><td>[[West Natick|West Natick]]</td><td></td><td>✓</td></tr>
 <tr><td>[[Natick Center|Natick Center]]</td><td></td><td>✓</td></tr>
-<tr><td>Wellsey Square<br><small>now [[Wellsley Square]]</small></td><td></td><td>✓</td></tr>
-<tr><td>[[Wellsley Hills|Wellsley Hills]]</td><td></td><td>✓</td></tr>
-<tr><td>[[Wellsley Farms|Wellsley Farms]]</td><td></td><td>✓</td></tr>
+<tr><td>Wellesley Square<br><small>now [[Wellsley Square]]</small></td><td></td><td>✓</td></tr>
+<tr><td>Wellesley Hills<br><small>now [[Wellsley Hills]]</small></td><td></td><td>✓</td></tr>
+<tr><td>Wellesley Farms<br><small>now [[Wellsley Farms]]</small></td><td></td><td>✓</td></tr>
 <tr><td>[[Auburndale|Auburndale]]</td><td></td><td>✓</td></tr>
 <tr><td>[[West Newton|West Newton]]</td><td></td><td>✓</td></tr>
 <tr><td>[[Newtonville|Newtonville]]</td><td></td><td>✓</td></tr>
