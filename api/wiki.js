@@ -76,6 +76,9 @@ async function systemMapApi(req, res) {
 			return sendJson(res, 200, wrap(sim ? simulate.departures(dim, now) : {departures: [], cachedResponseTime: now}));
 		case "clients":
 			return sendJson(res, 200, wrap({clients: []}));
+		case "timetable":
+			// for the moving train bullets, worked out in the browser (assets/system-map/gf-sim-trains.js)
+			return sendJson(res, 200, wrap(dim && dim.timetable || null), {"Cache-Control": "public, max-age=60"});
 		case "directions":
 			return sendJson(res, 200, wrap(sim ? simulate.directions(dim, body, now) : {connections: []}));
 		default:
