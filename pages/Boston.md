@@ -17,8 +17,8 @@ South of Sayama Prefecture. Similar to real life counterpart.
 As listed in the [[Transitica route profiles]]:
 
 - Total Services (5): 
-- Subway Services (2):  <a href="/wiki/Hydrogen_line_%28route_profile%29" class="chip-link" title="Hydrogen line"><span class="chip" style="background:#ff3434;color:#fff;border-radius:.8em;min-width:1.6em">HY</span></a> <a href="/wiki/Beryllium_line_%28route_profile%29" class="chip-link" title="Beryllium line"><span class="chip" style="background:#5fcbff;color:#fff;border-radius:.8em;min-width:1.6em">BE</span></a>
-- Commuter Rail Services (3):  <a href="/wiki/Helium_line_%28route_profile%29" class="chip-link" title="Helium line"><span class="chip" style="background:#a94eff;color:#fff;border-radius:.8em;min-width:1.6em">HE</span></a> <a href="/wiki/Lithium_line_%28route_profile%29" class="chip-link" title="Lithium line"><span class="chip" style="background:#6eff3c;color:#fff;border-radius:.8em;min-width:1.6em">LI</span></a> <a href="/wiki/Phi_line_%28route_profile%29" class="chip-link" title="Phi line"><span class="chip" style="background:#7d00ff;color:#fff;border-radius:.8em;min-width:1.6em">Φ</span></a>
+- Subway Services (2):  <a href="/wiki/Hydrogen_%28HY%29_line" class="chip-link" title="Hydrogen (HY) line"><img class="chip-img" src="/images/bullet-hydrogen.png" alt="HY" loading="lazy"></a> <a href="/wiki/Beryllium_%28BE%29_line" class="chip-link" title="Beryllium (BE) line"><img class="chip-img" src="/images/bullet-beryllium.png" alt="BE" loading="lazy"></a>
+- Commuter Rail Services (3):  <a href="/wiki/Helium_%28HE%29_line" class="chip-link" title="Helium (HE) line"><img class="chip-img" src="/images/bullet-helium.png" alt="HE" loading="lazy"></a> <a href="/wiki/Lithium_%28LI%29_line" class="chip-link" title="Lithium (LI) line"><img class="chip-img" src="/images/bullet-lithium.png" alt="LI" loading="lazy"></a> <a href="/wiki/Phi_%28%CE%A6%29_line" class="chip-link" title="Phi (Φ) line"><img class="chip-img" src="/images/bullet-phi.png" alt="Φ" loading="lazy"></a>
 
 ## See also
 

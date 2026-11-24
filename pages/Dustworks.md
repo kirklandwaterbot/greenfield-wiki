@@ -16,7 +16,7 @@ Northeast of Greenfield. A small city on an island where most of its residents a
 
 As listed in the [[Transitica route profiles]]:
 
-- Subway Services (4):  <a href="/wiki/Red_line_%28route_profile%29" class="chip-link" title="Red line"><span class="chip" style="background:#fa2c2d;color:#fff;border-radius:.8em;min-width:1.6em">RD</span></a> <a href="/wiki/Pink_line_%28route_profile%29" class="chip-link" title="Pink line"><span class="chip" style="background:#ff00ff;color:#fff;border-radius:.8em;min-width:1.6em">PK</span></a> <a href="/wiki/Yellow_line_%28route_profile%29" class="chip-link" title="Yellow line"><span class="chip" style="background:#ffce36;color:#000;border-radius:.8em;min-width:1.6em">YL</span></a> <a href="/wiki/Lime_line_%28route_profile%29" class="chip-link" title="Lime line"><span class="chip" style="background:#7eff00;color:#fff;border-radius:.8em;min-width:1.6em">LM</span></a>
+- Subway Services (4):  <a href="/wiki/Red_line" class="chip-link" title="Red line"><img class="chip-img" src="/images/bullet-red.png" alt="RD" loading="lazy"></a> <a href="/wiki/Pink_line" class="chip-link" title="Pink line"><img class="chip-img" src="/images/bullet-pink.png" alt="PK" loading="lazy"></a> <a href="/wiki/Yellow_line" class="chip-link" title="Yellow line"><img class="chip-img" src="/images/bullet-yellow.png" alt="YL" loading="lazy"></a> <a href="/wiki/Lime_line" class="chip-link" title="Lime line"><img class="chip-img" src="/images/bullet-lime.png" alt="LM" loading="lazy"></a>
 
 ## See also
 

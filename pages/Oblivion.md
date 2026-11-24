@@ -16,8 +16,8 @@ Southeast of Sayama Prefecture. A Portuguese city loosely based on Porto, built 
 As listed in the [[Transitica route profiles]]:
 
 - Total Services (2)
-- Commuter Rail Service (1):  <a href="/wiki/Cyan_line_%28route_profile%29" class="chip-link" title="Cyan line"><span class="chip" style="background:#00ffff;color:#fff;border-radius:.8em;min-width:1.6em">CY</span></a>
-- Subway Service (1):  <a href="/wiki/Eta_line_%28route_profile%29" class="chip-link" title="Eta line"><span class="chip" style="background:#8d9294;color:#fff;border-radius:.8em;min-width:1.6em">η</span></a>
+- Commuter Rail Service (1):  <a href="/wiki/Cyan_line" class="chip-link" title="Cyan line"><img class="chip-img" src="/images/bullet-cyan.png" alt="CY" loading="lazy"></a>
+- Subway Service (1):  <a href="/wiki/Eta_line" class="chip-link" title="Eta line"><img class="chip-img" src="/images/bullet-eta.png" alt="η" loading="lazy"></a>
 
 ## See also
 

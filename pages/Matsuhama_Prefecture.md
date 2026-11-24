@@ -15,7 +15,7 @@ West of Sayama Prefecture. It is a Japanese coastal town that is loosely based o
 
 As listed in the [[Transitica route profiles]]:
 
-- Commuter Rail Services (2):  <a href="/wiki/Tau_line_%28route_profile%29" class="chip-link" title="Tau line"><span class="chip" style="background:#61ed1a;color:#fff;border-radius:.8em;min-width:1.6em">τ</span></a> <a href="/wiki/Chi_line_%28route_profile%29" class="chip-link" title="Chi line"><span class="chip" style="background:#009cff;color:#fff;border-radius:.8em;min-width:1.6em">χ</span></a>
+- Commuter Rail Services (2):  <a href="/wiki/Tau_%28%CF%84%29_line" class="chip-link" title="Tau (τ) line"><img class="chip-img" src="/images/bullet-tau.png" alt="τ" loading="lazy"></a> <a href="/wiki/Chi_%28%CF%87%29_line" class="chip-link" title="Chi (χ) line"><img class="chip-img" src="/images/bullet-chi.png" alt="χ" loading="lazy"></a>
 
 ## See also
 

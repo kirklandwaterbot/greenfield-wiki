@@ -15,7 +15,7 @@ West of Matsuhama Prefecture. A semi-rural small town where there are many field
 
 As listed in the [[Transitica route profiles]]:
 
-- Commuter Rail Service (1):  <a href="/wiki/Chi_line_%28route_profile%29" class="chip-link" title="Chi line"><span class="chip" style="background:#009cff;color:#fff;border-radius:.8em;min-width:1.6em">χ</span></a>
+- Commuter Rail Service (1):  <a href="/wiki/Chi_%28%CF%87%29_line" class="chip-link" title="Chi (χ) line"><img class="chip-img" src="/images/bullet-chi.png" alt="χ" loading="lazy"></a>
 
 ## See also
 

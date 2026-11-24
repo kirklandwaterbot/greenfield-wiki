@@ -1,30 +1,32 @@
 ---
-categories: [Transitica, Transit operators, Transitica route profiles]
+categories: [Transitica, Transit agencies]
 infobox:
   title: "TBDC Railways"
   Abbreviation: "TBDCR"
   Area: "[[TheBuildingDuck City]]"
-  Lines: "4"
+  Divisions: "2"
+  Lines today: "4"
 ---
-<div class="mw-editnotice" style="overflow:hidden">This page comes from the <b>[[Transitica route profiles]]</b>, an older planning document for Transitica. It is <b>out of date</b>: some lines and stations have since been removed, renamed or merged (the Theta line, for example, no longer exists). The line and station articles show the network as it is today.</div>
+The '''TBDC Railways''' ('''TBDCR''') is a transit agency in [[Transitica]], serving [[TheBuildingDuck City]]. It runs 4 lines today (commuter rail, subway).
 
-The '''TBDC Railways''' ('''TBDCR''') is a transit operator in [[Transitica]], serving [[TheBuildingDuck City]]. In the [[Transitica route profiles]] it ran 4 lines (commuter rail, subway).
+The game itself does not record which agency runs a line: the agencies and their divisions come from the [[Transitica route profiles]]. Stations and termini below are the lines as they are today. See [[Transit agencies]] for every agency.
 
 ## TBDCR Division A (subway)
 
-<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations</th><th>Route</th><th>Today</th></tr>
-<tr><td><a href="/wiki/Omicron_line_%28route_profile%29" class="chip-link" title="Omicron line"><span class="chip" style="background:#b240a9;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">ο</span></a></td><td>[[Omicron line (route profile)|TBDCR Omicron Line]]</td><td>Subway</td><td>5</td><td>Duckville – TBDC Aquatics</td><td>[[Omicron (ο) line]]</td></tr>
-<tr><td><a href="/wiki/Pi_line_%28route_profile%29" class="chip-link" title="Pi line"><span class="chip" style="background:#72ca5a;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">π</span></a></td><td>[[Pi line (route profile)|TBDCR Pi Line]]</td><td>Subway</td><td>5</td><td>MIA Terminal 3 – Independence Square</td><td>[[Pi (π) line]]</td></tr>
-<tr><td><a href="/wiki/Rho_line_%28route_profile%29" class="chip-link" title="Rho line"><span class="chip" style="background:#814dd0;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">ρ</span></a></td><td>[[Rho line (route profile)|TBDCR Rho Line]]</td><td>Subway</td><td>2</td><td>TBDC - Industry – TBDC Cruise Terminal</td><td>[[Rho (ρ) line]]</td></tr>
+<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations today</th><th>Route today</th><th>Route profile</th></tr>
+<tr><td><a href="/wiki/Omicron_%28%CE%BF%29_line" class="chip-link" title="Omicron (ο) line"><img class="chip-img big" src="/images/bullet-omicron.png" alt="ο" loading="lazy"></a></td><td>[[Omicron (ο) line]]</td><td>Subway</td><td>5</td><td>[[Duckville]] – [[Aquatics]]</td><td>TBDCR Omicron Line: 5 stations, Duckville – TBDC Aquatics (matches today)</td></tr>
+<tr><td><a href="/wiki/Pi_%28%CF%80%29_line" class="chip-link" title="Pi (π) line"><img class="chip-img big" src="/images/bullet-pi.png" alt="π" loading="lazy"></a></td><td>[[Pi (π) line]]</td><td>Subway</td><td>5</td><td>[[Independence Square]] – [[MIA Terminal 3]]</td><td>TBDCR Pi Line: 5 stations, MIA Terminal 3 – Independence Square (matches today)</td></tr>
+<tr><td><a href="/wiki/Rho_%28%CF%81%29_line" class="chip-link" title="Rho (ρ) line"><img class="chip-img big" src="/images/bullet-rho.png" alt="ρ" loading="lazy"></a></td><td>[[Rho (ρ) line]]</td><td>Subway</td><td>2</td><td>[[Industry]] – [[TBDC Cruise Terminal]]</td><td>TBDCR Rho Line: 2 stations, TBDC - Industry – TBDC Cruise Terminal (matches today)</td></tr>
 </table>
 
 ## TBDCR Division B (commuter rail)
 
-<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations</th><th>Route</th><th>Today</th></tr>
-<tr><td><a href="/wiki/Sigma_line_%28route_profile%29" class="chip-link" title="Sigma line"><span class="chip" style="background:#f00a30;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">Σ</span></a></td><td>[[Sigma line (route profile)|TBDCR Sigma Line]]</td><td>Commuter rail</td><td>5</td><td>MIA Terminal 3 – TBDC Union Station</td><td>[[Sigma (Σ) line]]</td></tr>
+<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations today</th><th>Route today</th><th>Route profile</th></tr>
+<tr><td><a href="/wiki/Sigma_%28%CE%A3%29_line" class="chip-link" title="Sigma (Σ) line"><img class="chip-img big" src="/images/bullet-sigma.png" alt="Σ" loading="lazy"></a></td><td>[[Sigma (Σ) line]]</td><td>Commuter rail</td><td>5</td><td>[[MIA Terminal 3]] – [[TBDC Union Station]]</td><td>TBDCR Sigma Line: 5 stations, MIA Terminal 3 – TBDC Union Station 🚆 (matches today)</td></tr>
 </table>
 
 ## See also
 
-- [[Transitica]]
+- [[Transit agencies]]
+- [[TheBuildingDuck City]]
 - [[Transitica route profiles]]

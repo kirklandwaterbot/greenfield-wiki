@@ -1,5 +1,27 @@
+---
+infobox:
+  Operator: "[[Seogyeong Mass Rapid Transit]]"
+  Ideal rolling stock: "Seoul Metro 3000 series (second generation, second batch) (Dawonsys)"
+---
+{{route}}
+
 ## History
 
-In the [[Transitica route profiles]], an older planning document that is now out of date, this line was the '''SMRT Titanium Line''' (<span class="chip" style="background:#42bf30;color:#fff;border-radius:.8em;min-width:1.6em">TI</span>), a subway line of the [[Seogyeong Mass Rapid Transit]] with 3 stations between 지초 (Jicho) and 서경공항 (Seogyeong City Airport). Its ideal rolling stock was the Seoul Metro 3000 series (second generation, second batch) (Dawonsys) (3 cars).
+In the [[Transitica route profiles]], an older planning document, this line was the '''SMRT Titanium Line''' (<img class="chip-img" src="/images/bullet-titanium.png" alt="TI" loading="lazy">), a subway line of the [[Seogyeong Mass Rapid Transit]] with 3 stations between 지초 (Jicho) and 서경공항 (Seogyeong City Airport).
 
-The full old route profile is at [[Titanium line (route profile)]].
+## Route profile
+
+The route profile still matches the line today: the same 3 stations, between the same termini.
+
+## Ideal rolling stock
+
+The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
+
+### Seoul Metro 3000 series (second generation, second batch) (Dawonsys)
+
+![Seoul Metro 3000 series (second generation, second batch) (Dawonsys)](/images/Transitica_Seoul_Metro_3000_series_second_generation_second_batch_Dawon.jpg)
+
+- Cars: 3
+- Car Length: 19.5 m
+- Platform Length: 60 m
+

@@ -1,5 +1,33 @@
+---
+infobox:
+  Operator: "[[Mineopolis Transport]]"
+  Division: "MINEOT Overground (commuter rail)"
+  Yard (route profile): "Mineopolis Central Lower, Industry"
+  Ideal rolling stock: "E231-3000 Series"
+---
+{{route}}
+
 ## History
 
-In the [[Transitica route profiles]], an older planning document that is now out of date, this line was the '''MINEOT Lambda Line''' (<span class="chip" style="background:#45b2fb;color:#fff;border-radius:.8em;min-width:1.6em">λ</span>), a commuter rail line of the [[Mineopolis Transport]] with 11 stations between TBDC Union Station and Carville. Its ideal rolling stock was the E231-3000 Series (6 cars). It was based at the Mineopolis Central Lower and Industry yards.
+In the [[Transitica route profiles]], an older planning document, this line was the '''MINEOT Lambda Line''' (<img class="chip-img" src="/images/bullet-lambda.png" alt="λ" loading="lazy">), a commuter rail line of the [[Mineopolis Transport]] (MINEOT Overground (commuter rail)) with 11 stations between TBDC Union Station 🚆 and Carville.
 
-The full old route profile is at [[Lambda line (route profile)]].
+## Route profile
+
+The route profile still matches the line today: the same 11 stations, between the same termini. Some stations have been renamed since: TBDC - Industry → [[Industry]]; Marlborough Place → [[Marlborough Place - Zetafield]].
+
+### Operations in the route profile
+
+- '''Yards:''' Mineopolis Central Lower, Industry (see [[Yards and depots]]).
+
+## Ideal rolling stock
+
+The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
+
+### E231-3000 Series
+
+![E231-3000 Series](/images/Transitica_E231_3000_Series.jpg)
+
+- Cars: 6
+- Car Length: 20 m (65.6 ft)
+- Platform Length: 121 m (397 ft)
+

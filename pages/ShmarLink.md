@@ -1,28 +1,30 @@
 ---
-categories: [Transitica, Transit operators, Transitica route profiles]
+categories: [Transitica, Transit agencies]
 infobox:
   title: "ShmarLink"
   Abbreviation: "SML"
   Area: "[[Shmar City]]"
-  Lines: "2"
+  Divisions: "2"
+  Lines today: "2"
 ---
-<div class="mw-editnotice" style="overflow:hidden">This page comes from the <b>[[Transitica route profiles]]</b>, an older planning document for Transitica. It is <b>out of date</b>: some lines and stations have since been removed, renamed or merged (the Theta line, for example, no longer exists). The line and station articles show the network as it is today.</div>
+The '''ShmarLink''' ('''SML''') is a transit agency in [[Transitica]], serving [[Shmar City]]. It runs 2 lines today (commuter rail, light rail).
 
-The '''ShmarLink''' ('''SML''') is a transit operator in [[Transitica]], serving [[Shmar City]]. In the [[Transitica route profiles]] it ran 2 lines (commuter rail, light rail).
+The game itself does not record which agency runs a line: the agencies and their divisions come from the [[Transitica route profiles]]. Stations and termini below are the lines as they are today. See [[Transit agencies]] for every agency.
 
 ## Shmar Outer (commuter rail)
 
-<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations</th><th>Route</th><th>Today</th></tr>
-<tr><td><a href="/wiki/Zulu_line_%28route_profile%29" class="chip-link" title="Zulu line"><span class="chip" style="background:#ff80d9;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">ZU</span></a></td><td>[[Zulu line (route profile)|SML Zulu Line]]</td><td>Commuter rail</td><td>16</td><td>Shmar Union Station – 서경 (Seogyeong)</td><td>[[Zulu (ZU) line]]</td></tr>
+<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations today</th><th>Route today</th><th>Route profile</th></tr>
+<tr><td><a href="/wiki/Zulu_%28ZU%29_line" class="chip-link" title="Zulu (ZU) line"><img class="chip-img big" src="/images/bullet-zulu.png" alt="ZU" loading="lazy"></a></td><td>[[Zulu (ZU) line]]</td><td>Commuter rail</td><td>16</td><td>[[Shmar Union Station]] – [[Seogyeong]]</td><td>SML Zulu Line: 16 stations, Shmar Union Station 🚆 – 서경 (Seogyeong) 🚆 (matches today)</td></tr>
 </table>
 
 ## Shmar Inner (light rail)
 
-<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations</th><th>Route</th><th>Today</th></tr>
-<tr><td><a href="/wiki/Echo_line_%28route_profile%29" class="chip-link" title="Echo line"><span class="chip" style="background:#6d27c6;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">EC</span></a></td><td>[[Echo line (route profile)|SML Echo Line]]</td><td>Light rail</td><td>4</td><td>Shmar Hills – Rowan &amp; Davis</td><td>[[Echo (EC) line]]</td></tr>
+<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations today</th><th>Route today</th><th>Route profile</th></tr>
+<tr><td><a href="/wiki/Echo_%28EC%29_line" class="chip-link" title="Echo (EC) line"><img class="chip-img big" src="/images/bullet-echo.png" alt="EC" loading="lazy"></a></td><td>[[Echo (EC) line]]</td><td>Light rail</td><td>4</td><td>[[Rowan & Davis]] – [[Shmar Hills]]</td><td>SML Echo Line: 4 stations, Shmar Hills – Rowan &amp; Davis (matches today)</td></tr>
 </table>
 
 ## See also
 
-- [[Transitica]]
+- [[Transit agencies]]
+- [[Shmar City]]
 - [[Transitica route profiles]]

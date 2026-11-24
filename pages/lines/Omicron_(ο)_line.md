@@ -1,5 +1,28 @@
+---
+infobox:
+  Operator: "[[TBDC Railways]]"
+  Division: "TBDCR Division A (subway)"
+  Ideal rolling stock: "WMATA (Kawasaki) 7000 Series"
+---
+{{route}}
+
 ## History
 
-In the [[Transitica route profiles]], an older planning document that is now out of date, this line was the '''TBDCR Omicron Line''' (<span class="chip" style="background:#b240a9;color:#fff;border-radius:.8em;min-width:1.6em">ο</span>), a subway line of the [[TBDC Railways]] with 5 stations between Duckville and TBDC Aquatics. Its ideal rolling stock was the WMATA (Kawasaki) 7000 Series (2 cars).
+In the [[Transitica route profiles]], an older planning document, this line was the '''TBDCR Omicron Line''' (<img class="chip-img" src="/images/bullet-omicron.png" alt="ο" loading="lazy">), a subway line of the [[TBDC Railways]] (TBDCR Division A (subway)) with 5 stations between Duckville and TBDC Aquatics.
 
-The full old route profile is at [[Omicron line (route profile)]].
+## Route profile
+
+The route profile still matches the line today: the same 5 stations, between the same termini.
+
+## Ideal rolling stock
+
+The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
+
+### WMATA (Kawasaki) 7000 Series
+
+![WMATA (Kawasaki) 7000 Series](/images/Transitica_WMATA_Kawasaki_7000_Series.jpg)
+
+- Cars: 2
+- Car Length: 22.86 m (75 ft)
+- Platform Length: 60 m (197 ft)
+

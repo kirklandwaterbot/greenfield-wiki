@@ -18,8 +18,8 @@ West of Airtrsk. Russian city in modern style. Here you can see skyscrapers, fac
 As listed in the [[Transitica route profiles]]:
 
 - Total Service (2)
-- Light Metro Service (1):  <a href="/wiki/Sulfur_line_%28route_profile%29" class="chip-link" title="Sulfur line"><span class="chip" style="background:#fff25e;color:#000;border-radius:.8em;min-width:1.6em">SU</span></a>
-- Commuter Rail Service (1):  <a href="/wiki/Nu_line_%28route_profile%29" class="chip-link" title="Nu line"><span class="chip" style="background:#88885e;color:#fff;border-radius:.8em;min-width:1.6em">ν</span></a>
+- Light Metro Service (1):  <a href="/wiki/Sulfur_line" class="chip-link" title="Sulfur line"><img class="chip-img" src="/images/bullet-sulfur.png" alt="SU" loading="lazy"></a>
+- Commuter Rail Service (1):  <a href="/wiki/Nu_%28%CE%BD%29_line" class="chip-link" title="Nu (ν) line"><img class="chip-img" src="/images/bullet-nu.png" alt="ν" loading="lazy"></a>
 
 ## See also
 

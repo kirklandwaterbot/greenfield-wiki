@@ -62,8 +62,8 @@ The [[Transitica Railway Network]] is run by these operators:
 - [[Manisyk Light Rail]] (MLR)
 - [[Seogyeong Mass Rapid Transit]] (SMRT)
 
-See the [[List of lines]], the [[List of stations]], the <a href="/map">track map</a> and the <a href="/system-map">system map</a>.
+See the [[Transit agencies]], the [[List of lines]], the [[List of stations]], the <a href="/map">track map</a> and the <a href="/system-map">system map</a>. More about the world: [[World information]], [[Yards and depots]], [[Express and local sections]], [[Interlined lines]] and [[Transitica airports]].
 
 ## History
 
-The world's rail lines were first planned in the [[Transitica route profiles]], a Google Doc with a route profile for every line, kept alongside a spreadsheet of station coordinates (now the [[Transitica stations]] list). The document is now out of date: some of its lines, such as the [[Theta line (route profile)|Theta line]], no longer exist, and many stations have been renamed or merged. It also listed the ideal [[Transitica rolling stock|rolling stock]] for each line and the world's [[Transitica airports|airports]].
+The world's rail lines were first planned in the [[Transitica route profiles]], a Google Doc with a route profile for every line, kept alongside a spreadsheet of station coordinates (now the [[Transitica stations]] list). The document is now out of date: some of its lines, such as the [[Theta line|Theta line]], no longer exist, and many stations have been renamed or merged. It also listed the ideal [[Transitica rolling stock|rolling stock]] for each line and the world's [[Transitica airports|airports]].

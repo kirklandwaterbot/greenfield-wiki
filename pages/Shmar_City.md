@@ -17,9 +17,9 @@ West of New Insta City. A city based on Chicago and similar Midwestern cities. T
 As listed in the [[Transitica route profiles]]:
 
 - Total Services (5)
-- Subway Services (4):  <a href="/wiki/Foxtrot_line_%28route_profile%29" class="chip-link" title="Foxtrot line"><span class="chip" style="background:#fbff2f;color:#000;border-radius:.8em;min-width:1.6em">FX</span></a> <a href="/wiki/Green_line_%28route_profile%29" class="chip-link" title="Green line"><span class="chip" style="background:#00ff00;color:#fff;border-radius:.8em;min-width:1.6em">GR</span></a> <a href="/wiki/Emerald_line_%28route_profile%29" class="chip-link" title="Emerald line"><span class="chip" style="background:#50c878;color:#fff;border-radius:.8em;min-width:1.6em">EM</span></a>
-- Commuter Rail Service (1):  <a href="/wiki/Zulu_line_%28route_profile%29" class="chip-link" title="Zulu line"><span class="chip" style="background:#ff80d9;color:#fff;border-radius:.8em;min-width:1.6em">ZU</span></a>
-- Light Rail Service (1):  <a href="/wiki/Echo_line_%28route_profile%29" class="chip-link" title="Echo line"><span class="chip" style="background:#6d27c6;color:#fff;border-radius:.8em;min-width:1.6em">EC</span></a>
+- Subway Services (4):  <a href="/wiki/Foxtrot_%28FX%29_line" class="chip-link" title="Foxtrot (FX) line"><img class="chip-img" src="/images/bullet-foxtrot.png" alt="FX" loading="lazy"></a> <a href="/wiki/Green_line" class="chip-link" title="Green line"><img class="chip-img" src="/images/bullet-green.png" alt="GR" loading="lazy"></a> <a href="/wiki/Emerald_line" class="chip-link" title="Emerald line"><img class="chip-img" src="/images/bullet-emerald.png" alt="EM" loading="lazy"></a>
+- Commuter Rail Service (1):  <a href="/wiki/Zulu_%28ZU%29_line" class="chip-link" title="Zulu (ZU) line"><img class="chip-img" src="/images/bullet-zulu.png" alt="ZU" loading="lazy"></a>
+- Light Rail Service (1):  <a href="/wiki/Echo_%28EC%29_line" class="chip-link" title="Echo (EC) line"><img class="chip-img" src="/images/bullet-echo.png" alt="EC" loading="lazy"></a>
 
 ## See also
 

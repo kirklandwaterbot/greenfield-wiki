@@ -1,5 +1,32 @@
+---
+infobox:
+  Operator: "[[Mineopolis Transport]]"
+  Division: "MINEOT Underground (subway)"
+  Ideal rolling stock: "CTA (Boeing-Vertol) 2400 Series"
+---
+{{route}}
+
 ## History
 
-In the [[Transitica route profiles]], an older planning document that is now out of date, this line was the '''MINEOT Epsilon Line''' (<span class="chip" style="background:#7f00ff;color:#fff;border-radius:.8em;min-width:1.6em">ε</span>), a subway line of the [[Mineopolis Transport]] with 4 stations between Omega Stadium and Farncombe. Its ideal rolling stock was the CTA (Boeing-Vertol) 2400 Series (4 cars). It shared track with the Delta line between Highbrook Green and Omega Stadium.
+In the [[Transitica route profiles]], an older planning document, this line was the '''MINEOT Epsilon Line''' (<img class="chip-img" src="/images/bullet-epsilon.png" alt="ε" loading="lazy">), a subway line of the [[Mineopolis Transport]] (MINEOT Underground (subway)) with 4 stations between Omega Stadium 🚆 and Farncombe 🚆.
 
-The full old route profile is at [[Epsilon line (route profile)]].
+## Route profile
+
+The route profile still matches the line today: the same 4 stations, between the same termini.
+
+### Operations in the route profile
+
+- '''Shared track''' with <a href="/wiki/Delta_%28%CE%B4%29_line" class="chip-link" title="Delta (δ) line"><img class="chip-img" src="/images/bullet-delta.png" alt="δ" loading="lazy"></a> [[Delta (δ) line]] between Highbrook Green and Omega Stadium (see [[Interlined lines]]).
+
+## Ideal rolling stock
+
+The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
+
+### CTA (Boeing-Vertol) 2400 Series
+
+![CTA (Boeing-Vertol) 2400 Series](/images/Transitica_CTA_Boeing_Vertol_2400_Series.jpg)
+
+- Cars: 4
+- Car Length: 14.6 m (48 ft)
+- Platform Length: 60 m (197 ft)
+

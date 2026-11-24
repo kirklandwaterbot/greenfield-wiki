@@ -14,7 +14,7 @@ West of Midtown Manhattan. There are a some buildings from shows and games like:
 
 As listed in the [[Transitica route profiles]]:
 
-- Subway Services (2):  <a href="/wiki/Green_line_%28route_profile%29" class="chip-link" title="Green line"><span class="chip" style="background:#00ff00;color:#fff;border-radius:.8em;min-width:1.6em">GR</span></a> <a href="/wiki/Emerald_line_%28route_profile%29" class="chip-link" title="Emerald line"><span class="chip" style="background:#50c878;color:#fff;border-radius:.8em;min-width:1.6em">EM</span></a>
+- Subway Services (2):  <a href="/wiki/Green_line" class="chip-link" title="Green line"><img class="chip-img" src="/images/bullet-green.png" alt="GR" loading="lazy"></a> <a href="/wiki/Emerald_line" class="chip-link" title="Emerald line"><img class="chip-img" src="/images/bullet-emerald.png" alt="EM" loading="lazy"></a>
 
 ## See also
 

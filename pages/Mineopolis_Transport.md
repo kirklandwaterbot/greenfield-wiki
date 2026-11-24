@@ -1,36 +1,41 @@
 ---
-categories: [Transitica, Transit operators, Transitica route profiles]
+categories: [Transitica, Transit agencies]
 infobox:
   title: "Mineopolis Transport"
   Abbreviation: "MINEOT"
   Area: "[[Mineopolis]]"
-  Lines: "10"
+  Divisions: "2"
+  Lines today: "11"
 ---
-<div class="mw-editnotice" style="overflow:hidden">This page comes from the <b>[[Transitica route profiles]]</b>, an older planning document for Transitica. It is <b>out of date</b>: some lines and stations have since been removed, renamed or merged (the Theta line, for example, no longer exists). The line and station articles show the network as it is today.</div>
+The '''Mineopolis Transport''' ('''MINEOT''') is a transit agency in [[Transitica]], serving [[Mineopolis]]. It runs 11 lines today (commuter rail, subway).
 
-The '''Mineopolis Transport''' ('''MINEOT''') is a transit operator in [[Transitica]], serving [[Mineopolis]]. In the [[Transitica route profiles]] it ran 10 lines (commuter rail, subway).
+The game itself does not record which agency runs a line: the agencies and their divisions come from the [[Transitica route profiles]]. Stations and termini below are the lines as they are today. See [[Transit agencies]] for every agency.
 
 ## MINEOT Underground (subway)
 
-<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations</th><th>Route</th><th>Today</th></tr>
-<tr><td><a href="/wiki/Beta_line_%28route_profile%29" class="chip-link" title="Beta line"><span class="chip" style="background:#967bb6;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">β</span></a></td><td>[[Beta line (route profile)|MINEOT Beta Line]]</td><td>Subway</td><td>5</td><td>Marina – Farncombe</td><td>[[Beta (β) line]]</td></tr>
-<tr><td><a href="/wiki/Gamma_line_%28route_profile%29" class="chip-link" title="Gamma line"><span class="chip" style="background:#ffd700;color:#000;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">Γ</span></a></td><td>[[Gamma line (route profile)|MINEOT Gamma Line]]</td><td>Subway</td><td>11</td><td>Marina – Southern Mineopolis</td><td>[[Gamma (Γ) line]]</td></tr>
-<tr><td><a href="/wiki/Delta_line_%28route_profile%29" class="chip-link" title="Delta line"><span class="chip" style="background:#e0115f;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">δ</span></a></td><td>[[Delta line (route profile)|MINEOT Delta Line]]</td><td>Subway</td><td>8</td><td>Western Mineopolis – Omega Stadium</td><td>[[Delta (δ) line]]</td></tr>
-<tr><td><a href="/wiki/Epsilon_line_%28route_profile%29" class="chip-link" title="Epsilon line"><span class="chip" style="background:#7f00ff;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">ε</span></a></td><td>[[Epsilon line (route profile)|MINEOT Epsilon Line]]</td><td>Subway</td><td>4</td><td>Omega Stadium – Farncombe</td><td>[[Epsilon (ε) line]]</td></tr>
-<tr><td><a href="/wiki/Zeta_line_%28route_profile%29" class="chip-link" title="Zeta line"><span class="chip" style="background:#591f03;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">ζ</span></a></td><td>[[Zeta line (route profile)|MINEOT Zeta Line]]</td><td>Subway</td><td>7</td><td>TBDC - Downtown – Western Mineopolis</td><td>[[Zeta (ζ) line]]</td></tr>
+<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations today</th><th>Route today</th><th>Route profile</th></tr>
+<tr><td><a href="/wiki/Beta_%28%CE%B2%29_line" class="chip-link" title="Beta (β) line"><img class="chip-img big" src="/images/bullet-beta.png" alt="β" loading="lazy"></a></td><td>[[Beta (β) line]]</td><td>Subway</td><td>5</td><td>[[Farncombe]] – [[Marina]]</td><td>MINEOT Beta Line: 5 stations, Marina – Farncombe (matches today)</td></tr>
+<tr><td><a href="/wiki/Gamma_%28%CE%93%29_line" class="chip-link" title="Gamma (Γ) line"><img class="chip-img big" src="/images/bullet-gamma.png" alt="Γ" loading="lazy"></a></td><td>[[Gamma (Γ) line]]</td><td>Subway</td><td>10</td><td>[[Southern Mineopolis]] – [[Marina]]</td><td>MINEOT Gamma Line: 11 stations, Marina – Southern Mineopolis (out of date)</td></tr>
+<tr><td><a href="/wiki/Delta_%28%CE%B4%29_line" class="chip-link" title="Delta (δ) line"><img class="chip-img big" src="/images/bullet-delta.png" alt="δ" loading="lazy"></a></td><td>[[Delta (δ) line]]</td><td>Subway</td><td>8</td><td>[[Omega Stadium]] – [[Western Mineopolis]]</td><td>MINEOT Delta Line: 8 stations, Western Mineopolis – Omega Stadium 🚆 (matches today)</td></tr>
+<tr><td><a href="/wiki/Epsilon_%28%CE%B5%29_line" class="chip-link" title="Epsilon (ε) line"><img class="chip-img big" src="/images/bullet-epsilon.png" alt="ε" loading="lazy"></a></td><td>[[Epsilon (ε) line]]</td><td>Subway</td><td>4</td><td>[[Farncombe]] – [[Omega Stadium]]</td><td>MINEOT Epsilon Line: 4 stations, Omega Stadium 🚆 – Farncombe 🚆 (matches today)</td></tr>
+<tr><td><a href="/wiki/Zeta_%28%CE%B6%29_line" class="chip-link" title="Zeta (ζ) line"><img class="chip-img big" src="/images/bullet-zeta.png" alt="ζ" loading="lazy"></a></td><td>[[Zeta (ζ) line]]</td><td>Subway</td><td>7</td><td>[[Western Mineopolis]] – [[Downtown station (2)]]</td><td>MINEOT Zeta Line: 7 stations, TBDC - Downtown – Western Mineopolis (matches today)</td></tr>
 </table>
 
 ## MINEOT Overground (commuter rail)
 
-<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations</th><th>Route</th><th>Today</th></tr>
-<tr><td><a href="/wiki/Kappa_line_%28route_profile%29" class="chip-link" title="Kappa line"><span class="chip" style="background:#4932f6;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">κ</span></a></td><td>[[Kappa line (route profile)|MINEOT Kappa Line]]</td><td>Commuter rail</td><td>3</td><td>Mineopolis Grand Central – East End</td><td>[[Kappa (κ) line]]</td></tr>
-<tr><td><a href="/wiki/Lambda_line_%28route_profile%29" class="chip-link" title="Lambda line"><span class="chip" style="background:#45b2fb;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">λ</span></a></td><td>[[Lambda line (route profile)|MINEOT Lambda Line]]</td><td>Commuter rail</td><td>11</td><td>TBDC Union Station – Carville</td><td>[[Lambda (λ) line]]</td></tr>
-<tr><td><a href="/wiki/Mu_line_%28route_profile%29" class="chip-link" title="Mu line"><span class="chip" style="background:#fe7ce2;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">μ</span></a></td><td>[[Mu line (route profile)|MINEOT Mu Line]]</td><td>Commuter rail</td><td>9</td><td>Ravenstone – Farncombe</td><td>[[Mu (μ) line]]</td></tr>
-<tr><td><a href="/wiki/Nu_line_%28route_profile%29" class="chip-link" title="Nu line"><span class="chip" style="background:#88885e;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">ν</span></a></td><td>[[Nu line (route profile)|MINEOT Nu Line]]</td><td>Commuter rail</td><td>13</td><td>Rizhevka (Рижевка) – Farncombe</td><td>[[Nu (ν) line]]</td></tr>
-<tr><td><a href="/wiki/Xi_line_%28route_profile%29" class="chip-link" title="Xi line"><span class="chip" style="background:#825024;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">Ξ</span></a></td><td>[[Xi line (route profile)|MINEOT Xi Line]]</td><td>Commuter rail</td><td>5</td><td>MIA Terminal 3 – Farncombe</td><td>[[Xi (Ξ) line]]</td></tr>
+<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations today</th><th>Route today</th><th>Route profile</th></tr>
+<tr><td><a href="/wiki/Kappa_%28%CE%BA%29_line" class="chip-link" title="Kappa (κ) line"><img class="chip-img big" src="/images/bullet-kappa.png" alt="κ" loading="lazy"></a></td><td>[[Kappa (κ) line]]</td><td>Commuter rail</td><td>3</td><td>[[Mineopolis Grand Central]] – [[East End]]</td><td>MINEOT Kappa Line: 3 stations, Mineopolis Grand Central 🚆 – East End (matches today)</td></tr>
+<tr><td><a href="/wiki/Lambda_%28%CE%BB%29_line" class="chip-link" title="Lambda (λ) line"><img class="chip-img big" src="/images/bullet-lambda.png" alt="λ" loading="lazy"></a></td><td>[[Lambda (λ) line]]</td><td>Commuter rail</td><td>11</td><td>[[Carville]] – [[TBDC Union Station]]</td><td>MINEOT Lambda Line: 11 stations, TBDC Union Station 🚆 – Carville (matches today)</td></tr>
+<tr><td><a href="/wiki/Mu_%28%CE%BC%29_line" class="chip-link" title="Mu (μ) line"><img class="chip-img big" src="/images/bullet-mu.png" alt="μ" loading="lazy"></a></td><td>[[Mu (μ) line]]</td><td>Commuter rail</td><td>9</td><td>[[Farncombe]] – [[Ravenstone]]</td><td>MINEOT Mu Line: 9 stations, Ravenstone – Farncombe 🚆 (matches today)</td></tr>
+<tr><td><a href="/wiki/Nu_%28%CE%BD%29_line" class="chip-link" title="Nu (ν) line"><img class="chip-img big" src="/images/bullet-nu.png" alt="ν" loading="lazy"></a></td><td>[[Nu (ν) line]]</td><td>Commuter rail</td><td>13</td><td>[[Farncombe]] – [[Rizhevka]]</td><td>MINEOT Nu Line: 13 stations, Rizhevka (Рижевка) – Farncombe 🚆 (matches today)</td></tr>
+<tr><td><a href="/wiki/Xi_%28%CE%9E%29_line" class="chip-link" title="Xi (Ξ) line"><img class="chip-img big" src="/images/bullet-xi.png" alt="Ξ" loading="lazy"></a></td><td>[[Xi (Ξ) line]]</td><td>Commuter rail</td><td>5</td><td>[[Farncombe]] – [[MIA Terminal 3]]</td><td>MINEOT Xi Line: 5 stations, MIA Terminal 3 ✈ – Farncombe 🚆 (matches today)</td></tr>
+<tr><td><a href="/wiki/Iota_%28%CE%B9%29_line" class="chip-link" title="Iota (ι) line"><img class="chip-img big" src="/images/bullet-iota.png" alt="ι" loading="lazy"></a></td><td>[[Iota (ι) line]]</td><td>Commuter rail</td><td>9</td><td>[[Sayama]] – [[Asahidake]]</td><td>In the route profiles&#x27; list of Mineopolis commuter rail services, with no route profile of its own</td></tr>
 </table>
+
+The route profiles' list of Mineopolis services also has the <span class="chip" style="background:#61ed1a;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">α</span> '''Alpha''' line (subway, also listed for [[Tranton]]) and Mineopolis commuter rail versions of <span class="chip" style="background:#8b125b;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">η</span> Eta and <span class="chip" style="background:#0b9f85;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">θ</span> Theta. None of these has a route profile, and none runs today.
 
 ## See also
 
-- [[Transitica]]
+- [[Transit agencies]]
+- [[Mineopolis]]
 - [[Transitica route profiles]]

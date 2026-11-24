@@ -1,23 +1,26 @@
 ---
-categories: [Transitica, Transit operators, Transitica route profiles]
+categories: [Transitica, Transit agencies]
 infobox:
   title: "Chicago Transit Authority"
   Abbreviation: "CTA"
   Area: "[[Chicago Loop]]"
-  Lines: "2"
+  Divisions: "1"
+  Lines today: "1"
+  Former lines: "1"
 ---
-<div class="mw-editnotice" style="overflow:hidden">This page comes from the <b>[[Transitica route profiles]]</b>, an older planning document for Transitica. It is <b>out of date</b>: some lines and stations have since been removed, renamed or merged (the Theta line, for example, no longer exists). The line and station articles show the network as it is today.</div>
+The '''Chicago Transit Authority''' ('''CTA''') is a transit agency in [[Transitica]], serving [[Chicago Loop]]. It runs 1 line today (subway); 1 more line from the [[Transitica route profiles]] no longer exists.
 
-The '''Chicago Transit Authority''' ('''CTA''') is a transit operator in [[Transitica]], serving [[Chicago Loop]]. In the [[Transitica route profiles]] it ran 2 lines (subway).
+The game itself does not record which agency runs a line: the agencies and their divisions come from the [[Transitica route profiles]]. Stations and termini below are the lines as they are today. See [[Transit agencies]] for every agency.
 
 ## Lines
 
-<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations</th><th>Route</th><th>Today</th></tr>
-<tr><td><a href="/wiki/Ruby_line_%28route_profile%29" class="chip-link" title="Ruby line"><span class="chip" style="background:#c35214;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">RB</span></a></td><td>[[Ruby line (route profile)|CTA Ruby Line]]</td><td>Subway</td><td>8</td><td>anticlockwise around the Chicago Loop</td><td>No longer exists</td></tr>
-<tr><td><a href="/wiki/Sapphire_line_%28route_profile%29" class="chip-link" title="Sapphire line"><span class="chip" style="background:#0f52ba;color:#fff;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">SA</span></a></td><td>[[Sapphire line (route profile)|CTA Sapphire Line]]</td><td>Subway</td><td>8</td><td>clockwise around the Chicago Loop</td><td>[[Sapphire line]]</td></tr>
+<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations today</th><th>Route today</th><th>Route profile</th></tr>
+<tr><td><a href="/wiki/Ruby_line" class="chip-link" title="Ruby line"><img class="chip-img big" src="/images/bullet-ruby.png" alt="RB" loading="lazy"></a></td><td>[[Ruby line]]</td><td>Subway</td><td>—</td><td>No longer exists</td><td>CTA Ruby Line: 8 stations, anticlockwise around the Chicago Loop</td></tr>
+<tr><td><a href="/wiki/Sapphire_line" class="chip-link" title="Sapphire line"><img class="chip-img big" src="/images/bullet-sapphire.png" alt="SA" loading="lazy"></a></td><td>[[Sapphire line]]</td><td>Subway</td><td>8</td><td>Loop via [[Washington & Wells]]</td><td>CTA Sapphire Line: 8 stations, clockwise around the Chicago Loop (matches today)</td></tr>
 </table>
 
 ## See also
 
-- [[Transitica]]
+- [[Transit agencies]]
+- [[Chicago Loop]]
 - [[Transitica route profiles]]

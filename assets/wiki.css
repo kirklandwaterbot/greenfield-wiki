@@ -212,3 +212,5 @@ input.wide { width: 100%; max-width: 420px; }
 /* airport stations */
 .airport { display: inline-block; font-size: .85em; line-height: 1; padding: .12em .28em; border-radius: .3em; background: #263238; color: #fff; vertical-align: .08em; cursor: help; font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", system-ui, sans-serif; }
 .route .airport { font-size: .75em; }
+
+img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }

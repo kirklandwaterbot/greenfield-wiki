@@ -15,8 +15,8 @@ South of Shmar. Similar to real life counterpart.
 As listed in the [[Transitica route profiles]]:
 
 - Services (3)
-- Commuter Rail Service (1):  <a href="/wiki/Zulu_line_%28route_profile%29" class="chip-link" title="Zulu line"><span class="chip" style="background:#ff80d9;color:#fff;border-radius:.8em;min-width:1.6em">ZU</span></a>
-- Subway Services (2):  <a href="/wiki/Tango_line_%28route_profile%29" class="chip-link" title="Tango line"><span class="chip" style="background:#3472d5;color:#fff;border-radius:.8em;min-width:1.6em">TG</span></a> <a href="/wiki/Yankee_line_%28route_profile%29" class="chip-link" title="Yankee line"><span class="chip" style="background:#54ff8a;color:#fff;border-radius:.8em;min-width:1.6em">YK</span></a>
+- Commuter Rail Service (1):  <a href="/wiki/Zulu_%28ZU%29_line" class="chip-link" title="Zulu (ZU) line"><img class="chip-img" src="/images/bullet-zulu.png" alt="ZU" loading="lazy"></a>
+- Subway Services (2):  <a href="/wiki/Tango_%28TG%29_line" class="chip-link" title="Tango (TG) line"><img class="chip-img" src="/images/bullet-tango.png" alt="TG" loading="lazy"></a> <a href="/wiki/Yankee_%28YK%29_line" class="chip-link" title="Yankee (YK) line"><img class="chip-img" src="/images/bullet-yankee.png" alt="YK" loading="lazy"></a>
 
 ## See also
 

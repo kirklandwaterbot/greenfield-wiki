@@ -15,7 +15,7 @@ Northeast of Weston. Aitrsk is a mixture of a Soviet, Russian city of the 90s an
 
 As listed in the [[Transitica route profiles]]:
 
-- Commuter Rail Service (1):  <a href="/wiki/Nu_line_%28route_profile%29" class="chip-link" title="Nu line"><span class="chip" style="background:#88885e;color:#fff;border-radius:.8em;min-width:1.6em">ν</span></a>
+- Commuter Rail Service (1):  <a href="/wiki/Nu_%28%CE%BD%29_line" class="chip-link" title="Nu (ν) line"><img class="chip-img" src="/images/bullet-nu.png" alt="ν" loading="lazy"></a>
 
 ## See also
 

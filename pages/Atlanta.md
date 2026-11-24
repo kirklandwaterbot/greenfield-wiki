@@ -15,7 +15,7 @@ West of Shmar. Similar to real life counterpart.
 
 As listed in the [[Transitica route profiles]]:
 
-- Subway Services (4):  <a href="/wiki/Foxtrot_line_%28route_profile%29" class="chip-link" title="Foxtrot line"><span class="chip" style="background:#fbff2f;color:#000;border-radius:.8em;min-width:1.6em">FX</span></a> <a href="/wiki/Sierra_line_%28route_profile%29" class="chip-link" title="Sierra line"><span class="chip" style="background:#fb3e0e;color:#fff;border-radius:.8em;min-width:1.6em">SR</span></a> <a href="/wiki/Tango_line_%28route_profile%29" class="chip-link" title="Tango line"><span class="chip" style="background:#3472d5;color:#fff;border-radius:.8em;min-width:1.6em">TG</span></a> <a href="/wiki/Yankee_line_%28route_profile%29" class="chip-link" title="Yankee line"><span class="chip" style="background:#54ff8a;color:#fff;border-radius:.8em;min-width:1.6em">YK</span></a>
+- Subway Services (4):  <a href="/wiki/Foxtrot_%28FX%29_line" class="chip-link" title="Foxtrot (FX) line"><img class="chip-img" src="/images/bullet-foxtrot.png" alt="FX" loading="lazy"></a> <a href="/wiki/Sierra_%28SR%29_line" class="chip-link" title="Sierra (SR) line"><img class="chip-img" src="/images/bullet-sierra.png" alt="SR" loading="lazy"></a> <a href="/wiki/Tango_%28TG%29_line" class="chip-link" title="Tango (TG) line"><img class="chip-img" src="/images/bullet-tango.png" alt="TG" loading="lazy"></a> <a href="/wiki/Yankee_%28YK%29_line" class="chip-link" title="Yankee (YK) line"><img class="chip-img" src="/images/bullet-yankee.png" alt="YK" loading="lazy"></a>
 
 ## See also
 

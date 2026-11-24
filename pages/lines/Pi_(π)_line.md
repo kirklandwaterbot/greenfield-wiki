@@ -1,5 +1,28 @@
+---
+infobox:
+  Operator: "[[TBDC Railways]]"
+  Division: "TBDCR Division A (subway)"
+  Ideal rolling stock: "WMATA (CAF) 5000 Series"
+---
+{{route}}
+
 ## History
 
-In the [[Transitica route profiles]], an older planning document that is now out of date, this line was the '''TBDCR Pi Line''' (<span class="chip" style="background:#72ca5a;color:#fff;border-radius:.8em;min-width:1.6em">π</span>), a subway line of the [[TBDC Railways]] with 5 stations between MIA Terminal 3 and Independence Square. Its ideal rolling stock was the WMATA (CAF) 5000 Series (2 cars).
+In the [[Transitica route profiles]], an older planning document, this line was the '''TBDCR Pi Line''' (<img class="chip-img" src="/images/bullet-pi.png" alt="π" loading="lazy">), a subway line of the [[TBDC Railways]] (TBDCR Division A (subway)) with 5 stations between MIA Terminal 3 and Independence Square.
 
-The full old route profile is at [[Pi line (route profile)]].
+## Route profile
+
+The route profile still matches the line today: the same 5 stations, between the same termini.
+
+## Ideal rolling stock
+
+The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
+
+### WMATA (CAF) 5000 Series
+
+![WMATA (CAF) 5000 Series](/images/Transitica_WMATA_CAF_5000_Series.jpg)
+
+- Cars: 2
+- Car Length: 22.86 m (75 ft)
+- Platform Length: 60 m (197 ft)
+

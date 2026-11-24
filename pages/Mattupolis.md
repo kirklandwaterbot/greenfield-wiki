@@ -17,8 +17,8 @@ East of Greenfield and Dustworks. Mattupolis is a Pacific Northwest -themed city
 As listed in the [[Transitica route profiles]]:
 
 - Total Services (5)
-- Subway Services (4):  <a href="/wiki/M1_line_%28route_profile%29" class="chip-link" title="M1 line"><span class="chip" style="background:#5ca40a;color:#fff;border-radius:.8em;min-width:1.6em">M1</span></a> <a href="/wiki/M2_line_%28route_profile%29" class="chip-link" title="M2 line"><span class="chip" style="background:#f5c729;color:#000;border-radius:.8em;min-width:1.6em">M2</span></a> <a href="/wiki/M3_line_%28route_profile%29" class="chip-link" title="M3 line"><span class="chip" style="background:#800100;color:#fff;border-radius:.8em;min-width:1.6em">M3</span></a> <a href="/wiki/M4_line_%28route_profile%29" class="chip-link" title="M4 line"><span class="chip" style="background:#8833de;color:#fff;border-radius:.8em;min-width:1.6em">M4</span></a>
-- Commuter Rail Service (1):  <a href="/wiki/Maroon_line_%28route_profile%29" class="chip-link" title="Maroon line"><span class="chip" style="background:#800000;color:#fff;border-radius:.8em;min-width:1.6em">MR</span></a>
+- Subway Services (4):  <a href="/wiki/M1_line" class="chip-link" title="M1 line"><img class="chip-img" src="/images/bullet-m1.png" alt="M1" loading="lazy"></a> <a href="/wiki/M2_line" class="chip-link" title="M2 line"><img class="chip-img" src="/images/bullet-m2.png" alt="M2" loading="lazy"></a> <a href="/wiki/M3_line" class="chip-link" title="M3 line"><img class="chip-img" src="/images/bullet-m3.png" alt="M3" loading="lazy"></a> <a href="/wiki/M4_line" class="chip-link" title="M4 line"><img class="chip-img" src="/images/bullet-m4.png" alt="M4" loading="lazy"></a>
+- Commuter Rail Service (1):  <a href="/wiki/Maroon_line" class="chip-link" title="Maroon line"><img class="chip-img" src="/images/bullet-maroon.png" alt="MR" loading="lazy"></a>
 
 ## See also
 

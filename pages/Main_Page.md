@@ -16,7 +16,7 @@ The encyclopedia of **[[Transitica]]**, a Minecraft world built around one of th
 
 ## The network
 
-The [[Transitica Railway Network]] links the world's cities, from [[Greenfield]] and [[Mineopolis]] to [[Boston]] and [[Atlanta]]. Browse the [[List of lines]] or the [[List of stations]], or jump straight to a line:
+The [[Transitica Railway Network]] links the world's cities, from [[Greenfield]] and [[Mineopolis]] to [[Boston]] and [[Atlanta]]. Browse the [[Transit agencies]], the [[List of lines]] or the [[List of stations]], or jump straight to a line:
 
 {{line-list}}
 
@@ -27,7 +27,7 @@ The [[Transitica Railway Network]] links the world's cities, from [[Greenfield]]
 ## Did you know…
 
 - …that every station and line article on this wiki is written automatically from the in-game railway map, and updated whenever the map is republished?
-- …that the network was first planned in the [[Transitica route profiles]], where it was split between fourteen operators?
+- …that the network was first planned in the [[Transitica route profiles]], where it was split between fourteen [[Transit agencies|transit agencies]]?
 - …that you can add history, photos and trivia to any station by clicking **Edit** on its page?
 
 </div>

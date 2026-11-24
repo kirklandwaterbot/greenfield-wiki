@@ -1,22 +1,24 @@
 ---
-categories: [Transitica, Transit operators, Transitica route profiles]
+categories: [Transitica, Transit agencies]
 infobox:
   title: "Manisyk Light Rail"
   Abbreviation: "MLR"
   Area: "[[Manisyk]]"
-  Lines: "1"
+  Divisions: "1"
+  Lines today: "1"
 ---
-<div class="mw-editnotice" style="overflow:hidden">This page comes from the <b>[[Transitica route profiles]]</b>, an older planning document for Transitica. It is <b>out of date</b>: some lines and stations have since been removed, renamed or merged (the Theta line, for example, no longer exists). The line and station articles show the network as it is today.</div>
+The '''Manisyk Light Rail''' ('''MLR''') is a transit agency in [[Transitica]], serving [[Manisyk]]. It runs 1 line today (light rail).
 
-The '''Manisyk Light Rail''' ('''MLR''') is a transit operator in [[Transitica]], serving [[Manisyk]]. In the [[Transitica route profiles]] it ran 1 line (light rail).
+The game itself does not record which agency runs a line: the agencies and their divisions come from the [[Transitica route profiles]]. Stations and termini below are the lines as they are today. See [[Transit agencies]] for every agency.
 
 ## Lines
 
-<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations</th><th>Route</th><th>Today</th></tr>
-<tr><td><a href="/wiki/Sulfur_line_%28route_profile%29" class="chip-link" title="Sulfur line"><span class="chip" style="background:#fff25e;color:#000;font-size:.95rem;min-width:2.2em;line-height:2.2;border-radius:1.1em">SU</span></a></td><td>[[Sulfur line (route profile)|MLR Sulfur Line]]</td><td>Light rail</td><td>4</td><td>Vaniyskaya (Ванийская) – Rizhevka (Рижевка)</td><td>[[Sulfur line]]</td></tr>
+<table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations today</th><th>Route today</th><th>Route profile</th></tr>
+<tr><td><a href="/wiki/Sulfur_line" class="chip-link" title="Sulfur line"><img class="chip-img big" src="/images/bullet-sulfur.png" alt="SU" loading="lazy"></a></td><td>[[Sulfur line]]</td><td>Light rail</td><td>4</td><td>[[Vaniyskaya]] – [[Rizhevka]]</td><td>MLR Sulfur Line: 4 stations, Vaniyskaya (Ванийская) – Rizhevka (Рижевка) (matches today)</td></tr>
 </table>
 
 ## See also
 
-- [[Transitica]]
+- [[Transit agencies]]
+- [[Manisyk]]
 - [[Transitica route profiles]]

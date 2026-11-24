@@ -37,8 +37,8 @@ Tranton is a dynamic and exciting city that has something for everyone. With its
 As listed in the [[Transitica route profiles]]:
 
 - Total Services (6)
-- Subway Services (2):  <a href="/wiki/Orange_line_%28route_profile%29" class="chip-link" title="Orange line"><span class="chip" style="background:#ff9900;color:#fff;border-radius:.8em;min-width:1.6em">OR</span></a> <span class="chip" style="background:#61ed1a;color:#fff;border-radius:.8em;min-width:1.6em">α</span>
-- Commuter Rail Services (4):  <a href="/wiki/Cyan_line_%28route_profile%29" class="chip-link" title="Cyan line"><span class="chip" style="background:#00ffff;color:#fff;border-radius:.8em;min-width:1.6em">CY</span></a> <a href="/wiki/Teal_line_%28route_profile%29" class="chip-link" title="Teal line"><span class="chip" style="background:#008080;color:#fff;border-radius:.8em;min-width:1.6em">TL</span></a> <a href="/wiki/Silver_line_%28route_profile%29" class="chip-link" title="Silver line"><span class="chip" style="background:#c0c0c0;color:#fff;border-radius:.8em;min-width:1.6em">SL</span></a> <a href="/wiki/Azure_line_%28route_profile%29" class="chip-link" title="Azure line"><span class="chip" style="background:#0080ff;color:#fff;border-radius:.8em;min-width:1.6em">AZ</span></a>
+- Subway Services (2):  <a href="/wiki/Orange_line" class="chip-link" title="Orange line"><img class="chip-img" src="/images/bullet-orange.png" alt="OR" loading="lazy"></a> <span class="chip" style="background:#61ed1a;color:#fff;border-radius:.8em;min-width:1.6em">α</span>
+- Commuter Rail Services (4):  <a href="/wiki/Cyan_line" class="chip-link" title="Cyan line"><img class="chip-img" src="/images/bullet-cyan.png" alt="CY" loading="lazy"></a> <a href="/wiki/Teal_line" class="chip-link" title="Teal line"><img class="chip-img" src="/images/bullet-teal.png" alt="TL" loading="lazy"></a> <a href="/wiki/Silver_line" class="chip-link" title="Silver line"><img class="chip-img" src="/images/bullet-silver.png" alt="SL" loading="lazy"></a> <a href="/wiki/Azure_line" class="chip-link" title="Azure line"><img class="chip-img" src="/images/bullet-azure.png" alt="AZ" loading="lazy"></a>
 
 ## See also
 
