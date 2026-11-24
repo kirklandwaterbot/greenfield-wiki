@@ -3,6 +3,9 @@
 (() => {
 	"use strict";
 	const POLL_MS = 1000;
+	const HELD_MS = 4000; // stopped between stations this long counts as held up
+	const LATE_MS = 60000; // this far behind the timetable counts as delayed
+	const CONGESTED = "#ff1744";
 	const RADIUS = 11;
 	const STORE_KEY = "gf_tracker_visible";
 	let visible = true;
@@ -101,8 +104,28 @@
 					t.displayFraction = v.fraction;
 				}
 				trains.set(v.id, t);
+				// stopped between stations (a red signal or the train in front)
+				t.stoppedSince = !v.atStation && !(v.speed > 1e-6) && v.station2 ? (old && old.stoppedSince || received) : null;
+				const late = Number(v.deviation) || 0;
+				t.congestion = t.stoppedSince && received - t.stoppedSince >= HELD_MS ? "Held between stations" :
+					late >= LATE_MS ? `Running ${Math.round(late / 60000)} min late` : null;
 			});
 			[...trains.keys()].forEach(id => seen.has(id) || trains.delete(id));
+			// simulated trains keep to the timetable, so the only congestion is trains queueing: more than one train on
+			// the same stretch between two stations at once - all but the front one are held up
+			if (options.source) {
+				const legs = new Map();
+				trains.forEach(t => {
+					if (!t.atStation && t.station2) {
+						const list = legs.get(t.legKey) || [];
+						list.push(t);
+						legs.set(t.legKey, list);
+					}
+				});
+				legs.forEach(list => list.sort((a, b) => b.fraction - a.fraction).forEach((t, i) => {
+					if (i > 0) t.congestion = "Queued behind another train";
+				}));
+			}
 		}
 	};
 
@@ -274,6 +297,7 @@
 			`<b>${esc(line)}</b></div>` +
 			(dest ? `<div>to <b>${esc(dest)}</b></div>` : "") +
 			(where ? `<div>${where}</div>` : "") +
+			(t.congestion ? `<div style="color:#ff8a80;font-weight:600">⚠ ${esc(t.congestion)}</div>` : "") +
 			`<div style="opacity:.75">${t.atStation ? "Stopped" : kmh + " km/h"} · ${t.cars} car${t.cars === 1 ? "" : "s"}</div>`;
 		tooltip.style.display = "block";
 		const w = tooltip.offsetWidth, h = tooltip.offsetHeight;
@@ -389,7 +413,8 @@
 			ctx.stroke();
 			const label = bulletText(t);
 			if (label) {
-				ctx.fillStyle = textColor(t.color);
+				// congested: the letters blink red
+				ctx.fillStyle = t.congestion && Math.floor(now / 500) % 2 === 0 ? CONGESTED : textColor(t.color);
 				ctx.font = `700 ${label.length > 2 ? 8 : label.length > 1 ? 10 : 12}px 'Noto Sans', Arial, sans-serif`;
 				ctx.textAlign = "center";
 				ctx.textBaseline = "middle";
