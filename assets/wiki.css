@@ -223,3 +223,12 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .route-loop .loop-label .name { white-space: nowrap; }
 .route-loop .loop-label.left { text-align: right; }
 .route-loop .loop-label .tr { display: inline; }
+/* express lines: the stations skipped between two stops, folded away behind a dashed line */
+.route li.skip-group { display: block; min-height: 0; padding: 0 0 0 34px; }
+.route li.skip-group::before { background: repeating-linear-gradient(to bottom, var(--line) 0 6px, transparent 6px 11px); }
+.route li.skip-group summary { cursor: pointer; color: var(--muted); font-size: .85rem; font-style: italic; padding: 4px 0; }
+.route.skipped { margin: 0 0 0 -34px; }
+.route.skipped li::before { background: repeating-linear-gradient(to bottom, var(--line) 0 6px, transparent 6px 11px); top: 0; bottom: 0; }
+.route.skipped li .stop { width: 10px; height: 10px; left: 9px; border-width: 2px; border-color: #a2a9b1; }
+.route.skipped li .name { font-size: .9rem; }
+.route.skipped li .name a { color: var(--muted); }
