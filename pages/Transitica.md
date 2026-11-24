@@ -11,7 +11,7 @@ infobox:
 ---
 <div class="mw-editnotice" style="overflow:hidden">The Transitica document is <b>out of date</b>. Lines and stations have been removed, renamed or merged since it was written (the Theta line, for example, no longer exists). Where this wiki's line and station articles disagree with it, the articles are right: they are made from the world itself.</div>
 
-'''Transitica''' ("Minecraft Train World") is the name used for this world in an older planning document: a set of route profiles for every rail line, kept in a Google Doc alongside a spreadsheet of station coordinates. The document describes the world as looking like a Minecraft version of the contiguous United States, but with much more public transit built. It lists 14 operators, 70 lines and 514 stations, with [[Greenfield Metropolitan Area|Greenfield]] as its capital and largest city.
+'''Transitica''' ("Minecraft Train World") is the name used for this world in an older planning document: a set of route profiles for every rail line, kept in a Google Doc alongside a spreadsheet of station coordinates (now the [[Transitica stations]] list). The document describes the world as looking like a Minecraft version of the contiguous United States, but with much more public transit built. It lists 14 operators, 70 lines and 514 stations, with [[Greenfield Metropolitan Area|Greenfield]] as its capital and largest city.
 
 Everything in the document has been copied into this wiki: each line has a page with its old route profile (linked below), each operator and each place described has its own page, and the ideal rolling stock and airports have their own lists. Each old line page compares its stations with the world as it is today.
 
@@ -19,7 +19,7 @@ Everything in the document has been copied into this wiki: each line has a page 
 
 - '''Planet:''' Overworld
 - '''Content:''' Transitica (looks like a Minecraft version of the contiguous United States but with public transit more built)
-- '''Station coordinates:''' [Transitica Stations](https://docs.google.com/spreadsheets/d/1QQJH8HDD1kPI9sIkykAnCmIMUJEqYT9y2-srtsatXtY/edit?gid=0#gid=0) (Google Sheets)
+- '''Station coordinates:''' [[Transitica stations]] (the old "Transitica Stations" spreadsheet: coordinates and accessibility of all 521 stations, sortable and filterable)
 
 ## Operators and line bullets
 

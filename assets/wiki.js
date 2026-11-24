@@ -1,4 +1,4 @@
-// Greenfield Wiki: search suggestions, search results, random page, sortable tables
+// Greenfield Wiki: search suggestions, search results, random page, sortable and filterable tables
 (function () {
 	let indexPromise = null;
 	const getIndex = () => indexPromise || (indexPromise = fetch("/search-index.json").then(r => r.json()).catch(() => []));
@@ -74,22 +74,101 @@
 		});
 	}
 
-	// Sortable tables
+	// Sortable tables: click a heading to sort (again to reverse)
+	const cellText = (r, col) => (r.cells[col] && r.cells[col].innerText.trim()) || "";
+	const isNum = x => /^-?[\d,.]+$/.test(x);
+	const compare = (x, y) => isNum(x) && isNum(y) ? parseFloat(x.replace(/,/g, "")) - parseFloat(y.replace(/,/g, "")) : x.localeCompare(y, undefined, {numeric: true, sensitivity: "base"});
 	document.querySelectorAll("table.sortable").forEach(table => {
-		table.querySelectorAll("th").forEach((th, col) => {
+		const head = table.tHead ? table.tHead.rows[0] : table.rows[0];
+		[...head.cells].forEach((th, col) => {
 			let asc = true;
-			th.addEventListener("click", () => {
+			th.addEventListener("click", e => {
+				if (e.target.closest("input,select,button")) return;
 				const body = table.tBodies[0];
-				const rows = [...body.rows];
-				const val = r => (r.cells[col] && r.cells[col].innerText.trim()) || "";
-				rows.sort((a, b) => {
-					const x = val(a), y = val(b), nx = parseFloat(x), ny = parseFloat(y);
-					const c = !isNaN(nx) && !isNaN(ny) && /^-?[\d.]+$/.test(x) && /^-?[\d.]+$/.test(y) ? nx - ny : x.localeCompare(y, undefined, {numeric: true});
-					return asc ? c : -c;
-				});
+				const rows = [...body.rows].filter(r => r !== head);
+				rows.sort((a, b) => (asc ? 1 : -1) * compare(cellText(a, col), cellText(b, col)));
+				[...head.cells].forEach(c => c.removeAttribute("aria-sort"));
+				th.setAttribute("aria-sort", asc ? "ascending" : "descending");
 				asc = !asc;
 				rows.forEach(r => body.appendChild(r));
 			});
 		});
+	});
+
+	// Filterable tables (class "filterable"): a search box, a filter under every heading
+	// (a drop-down when a column has few values; text otherwise, where numbers also take >10, <-5, 10..50), and CSV download
+	document.querySelectorAll("table.filterable").forEach((table, n) => {
+		const head = table.tHead ? table.tHead.rows[0] : table.rows[0];
+		const body = table.tBodies[0];
+		const rows = [...body.rows].filter(r => r !== head);
+		const cols = head.cells.length;
+		const filterRow = document.createElement("tr");
+		filterRow.className = "filters";
+		const tests = [];
+		for (let c = 0; c < cols; c++) {
+			const td = document.createElement("th");
+			const values = [...new Set(rows.map(r => cellText(r, c)))].sort(compare);
+			let input;
+			if (values.length <= 40 && values.length < rows.length / 2) {
+				input = document.createElement("select");
+				input.innerHTML = `<option value="">(all)</option>` + values.map(v => `<option>${v.replace(/&/g, "&amp;").replace(/</g, "&lt;") || "(blank)"}</option>`).join("");
+				tests[c] = (text, v) => !v || (v === "(blank)" ? text === "" : text === v);
+			} else {
+				input = document.createElement("input");
+				input.type = "search";
+				input.placeholder = "Filter";
+				tests[c] = (text, v) => {
+					if (!v) return true;
+					const range = v.match(/^\s*(-?[\d.]+)\s*\.\.\s*(-?[\d.]+)\s*$/);
+					const cmp = v.match(/^\s*([<>]=?)\s*(-?[\d.]+)\s*$/);
+					const num = parseFloat(text.replace(/,/g, ""));
+					if (range) return num >= parseFloat(range[1]) && num <= parseFloat(range[2]);
+					if (cmp) {
+						const k = parseFloat(cmp[2]);
+						return cmp[1] === ">" ? num > k : cmp[1] === ">=" ? num >= k : cmp[1] === "<" ? num < k : num <= k;
+					}
+					return text.toLowerCase().includes(v.toLowerCase());
+				};
+			}
+			input.setAttribute("aria-label", "Filter " + head.cells[c].innerText.trim());
+			input.addEventListener("input", apply);
+			td.appendChild(input);
+			filterRow.appendChild(td);
+		}
+		head.parentNode.insertBefore(filterRow, head.nextSibling);
+		const bar = document.createElement("div");
+		bar.className = "table-tools";
+		bar.innerHTML = `<input type="search" placeholder="Search this table" aria-label="Search this table"><span class="count"></span><button type="button" class="clear">Clear filters</button><button type="button" class="csv">Download CSV</button>`;
+		const anchor = table.parentNode.classList.contains("table-scroll") ? table.parentNode : table;
+		anchor.parentNode.insertBefore(bar, anchor);
+		filterRow.querySelectorAll("th").forEach(th => th.style.top = head.offsetHeight + "px");
+		const search = bar.querySelector("input"), count = bar.querySelector(".count");
+		search.addEventListener("input", apply);
+		bar.querySelector(".clear").addEventListener("click", () => {
+			search.value = "";
+			filterRow.querySelectorAll("input,select").forEach(i => i.value = "");
+			apply();
+		});
+		bar.querySelector(".csv").addEventListener("click", () => {
+			const q = s => /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+			const shown = [...body.rows].filter(r => r !== head && rows.includes(r) && r.style.display !== "none");
+			const csv = [[...head.cells].map(c => q(c.innerText.trim())).join(","), ...shown.map(r => [...r.cells].map(c => q(c.innerText.trim())).join(","))].join("\r\n");
+			const a = document.createElement("a");
+			a.href = URL.createObjectURL(new Blob(["\ufeff" + csv], {type: "text/csv"}));
+			a.download = (document.title.split(" - ")[0] || "table").replace(/[^\w-]+/g, "_") + ".csv";
+			a.click();
+		});
+		function apply() {
+			const inputs = [...filterRow.querySelectorAll("input,select")].map(i => i.value);
+			const q = search.value.trim().toLowerCase();
+			let shown = 0;
+			rows.forEach(r => {
+				const ok = inputs.every((v, c) => tests[c](cellText(r, c), v)) && (!q || r.innerText.toLowerCase().includes(q));
+				r.style.display = ok ? "" : "none";
+				if (ok) shown++;
+			});
+			count.textContent = shown === rows.length ? `${rows.length} rows` : `${shown} of ${rows.length} rows`;
+		}
+		apply();
 	});
 })();

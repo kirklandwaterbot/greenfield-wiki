@@ -85,6 +85,19 @@ body:not(.nav-open) .side { display: block; }
 .wikitable th { background: #eaecf0; text-align: center; }
 .wikitable.sortable th { cursor: pointer; }
 .wikitable.sortable th::after { content: " ⇅"; color: #888; font-size: .8em; }
+.wikitable.sortable th[aria-sort="ascending"]::after { content: " ▲"; color: #36c; }
+.wikitable.sortable th[aria-sort="descending"]::after { content: " ▼"; color: #36c; }
+.wikitable.sortable tr.filters th { cursor: default; background: #f8f9fa; padding: 3px 4px; }
+.wikitable.sortable tr.filters th::after { content: none; }
+.wikitable tr.filters input, .wikitable tr.filters select { width: 100%; min-width: 5em; box-sizing: border-box; font: inherit; font-size: .8rem; padding: 2px 4px; border: 1px solid var(--border); border-radius: 2px; background: #fff; }
+.table-scroll { max-height: 75vh; overflow: auto; margin: .5em 0 1em; border: 1px solid var(--border); }
+.table-scroll .wikitable { margin: 0; border: 0; border-collapse: separate; border-spacing: 0; }
+.table-scroll thead th { position: sticky; top: 0; z-index: 1; }
+.table-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 1em 0 .4em; font-size: .875rem; }
+.table-tools input { flex: 1 1 220px; max-width: 320px; padding: 4px 8px; border: 1px solid var(--border); border-radius: 2px; font: inherit; }
+.table-tools .count { color: var(--muted); }
+.table-tools button { padding: 4px 10px; border: 1px solid var(--border); border-radius: 2px; background: #f8f9fa; font: inherit; cursor: pointer; }
+.table-tools button:hover { background: #eaecf0; }
 .succession td { text-align: center; }
 .succession td.svc-line { background: #fff; white-space: nowrap; }
 
