@@ -79,6 +79,9 @@ async function systemMapApi(req, res) {
 		case "timetable":
 			// for the moving train bullets, worked out in the browser (assets/system-map/gf-sim-trains.js)
 			return sendJson(res, 200, wrap(dim && dim.timetable || null), {"Cache-Control": "public, max-age=60"});
+		case "accessible":
+			// stations with a lift (step-free), shown with a wheelchair badge
+			return sendJson(res, 200, wrap(dim && Array.isArray(dim.accessible) ? dim.accessible : []), {"Cache-Control": "public, max-age=60"});
 		case "directions":
 			return sendJson(res, 200, wrap(sim ? simulate.directions(dim, body, now) : {connections: []}));
 		default:

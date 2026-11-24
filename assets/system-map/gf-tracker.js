@@ -26,6 +26,12 @@
 	let fetching = false;
 	let overlay, ctx, tooltip, button;
 	let stationCache = {list: null, byId: new Map()};
+	// stations with a lift (step-free access): a wheelchair badge beside the station, whether or not trains are shown
+	const ACCESSIBLE_MS = 60000;
+	const BADGE = 15;
+	let accessible = new Set();
+	let accessibleAt = 0;
+	let badges = []; // {station, x, y} on screen, for hovering
 
 	const map = () => window.gfMap;
 
@@ -64,6 +70,76 @@
 	};
 
 	// ---------------------------------------------------------------- data
+	const loadAccessible = () => {
+		const m = map();
+		const now = Date.now();
+		if (!m || now - accessibleAt < ACCESSIBLE_MS) {
+			return;
+		}
+		accessibleAt = now;
+		let request;
+		if (options.accessible) {
+			request = Promise.resolve().then(() => options.accessible());
+		} else {
+			let url;
+			try {
+				url = m.clientsService.getUrl("gf-accessible");
+			} catch (e) {
+				url = `${document.location.origin}${document.location.pathname}mtr/api/map/gf-accessible?dimension=0`;
+			}
+			request = fetch(url).then(r => r.json()).then(json => (json && json.data ? json.data : json || {}).accessible);
+		}
+		request.then(list => Array.isArray(list) && (accessible = new Set(list))).catch(() => {
+		});
+	};
+
+	// the International Symbol of Access: white wheelchair user on a blue square
+	const drawAccessible = (x, y, size, focused) => {
+		const u = size / 2;
+		ctx.save();
+		ctx.translate(x, y);
+		ctx.shadowColor = "rgba(0,0,0,.35)";
+		ctx.shadowBlur = focused ? 5 : 3;
+		ctx.fillStyle = "#1565c0";
+		ctx.beginPath();
+		if (ctx.roundRect) {
+			ctx.roundRect(-u, -u, size, size, size * 0.2);
+		} else {
+			ctx.rect(-u, -u, size, size);
+		}
+		ctx.fill();
+		ctx.shadowBlur = 0;
+		ctx.lineWidth = Math.max(1, size * 0.08);
+		ctx.strokeStyle = "#fff";
+		ctx.stroke();
+		ctx.fillStyle = "#fff";
+		ctx.strokeStyle = "#fff";
+		ctx.lineCap = "round";
+		ctx.lineJoin = "round";
+		ctx.lineWidth = Math.max(1.2, size * 0.11);
+		// head
+		ctx.beginPath();
+		ctx.arc(-0.12 * u, -0.6 * u, 0.15 * u, 0, Math.PI * 2);
+		ctx.fill();
+		// back and seat, then the leg down to the footrest
+		ctx.beginPath();
+		ctx.moveTo(-0.18 * u, -0.32 * u);
+		ctx.lineTo(-0.18 * u, 0.1 * u);
+		ctx.lineTo(0.28 * u, 0.1 * u);
+		ctx.lineTo(0.46 * u, 0.52 * u);
+		ctx.stroke();
+		// arm
+		ctx.beginPath();
+		ctx.moveTo(-0.18 * u, -0.14 * u);
+		ctx.lineTo(0.16 * u, -0.14 * u);
+		ctx.stroke();
+		// wheel, open at the top right where the seat meets it
+		ctx.beginPath();
+		ctx.arc(-0.12 * u, 0.3 * u, 0.42 * u, -0.25 * Math.PI, 1.38 * Math.PI, false);
+		ctx.stroke();
+		ctx.restore();
+	};
+
 	const poll = () => {
 		const m = map();
 		if (!m || fetching || !isVisible()) {
@@ -244,7 +320,12 @@
 		window.addEventListener("mousemove", e => {
 			hovered = hit(e.clientX, e.clientY);
 			if (!pinned) {
-				showTooltip(hovered, e.clientX, e.clientY);
+				const badge = hovered ? null : hitBadge(e.clientX, e.clientY);
+				if (badge) {
+					showBadgeTooltip(badge, e.clientX, e.clientY);
+				} else {
+					showTooltip(hovered, e.clientX, e.clientY);
+				}
 			}
 		});
 		window.addEventListener("click", e => {
@@ -272,6 +353,28 @@
 			}
 		});
 		return best;
+	};
+
+	const hitBadge = (cx, cy) => {
+		let best = null, bestDistance = BADGE / 2 + 3;
+		badges.forEach(b => {
+			const d = Math.max(Math.abs(b.x - cx), Math.abs(b.y - cy));
+			if (d < bestDistance) {
+				bestDistance = d;
+				best = b;
+			}
+		});
+		return best;
+	};
+
+	const showBadgeTooltip = (b, cx, cy) => {
+		tooltip.innerHTML =
+			`<div style="display:flex;align-items:center;gap:8px"><span style="display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:4px;background:#1565c0;color:#fff;font-size:13px">♿</span>` +
+			`<b>${esc(cleanName(b.station.name, true))}</b></div><div style="opacity:.85;margin-top:3px">Step-free access: this station has a lift</div>`;
+		tooltip.style.display = "block";
+		const w = tooltip.offsetWidth, h = tooltip.offsetHeight;
+		tooltip.style.left = Math.min(window.innerWidth - w - 8, cx + 14) + "px";
+		tooltip.style.top = Math.max(8, Math.min(window.innerHeight - h - 8, cy - h - 12)) + "px";
 	};
 
 	const showTooltip = (t, cx, cy) => {
@@ -318,6 +421,7 @@
 			setup();
 		}
 		poll();
+		loadAccessible();
 		const now = Date.now();
 		const dt = Math.min(500, now - lastFrame);
 		lastFrame = now;
@@ -340,13 +444,41 @@
 		overlay.style.top = rect.top + "px";
 		ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 		ctx.clearRect(0, 0, rect.width, rect.height);
+		const cam = m.camera;
+		const w2 = canvas.clientWidth / 2, h2 = canvas.clientHeight / 2;
+
+		// wheelchair badges beside accessible stations, just above and to the right of the station
+		badges = [];
+		if (accessible.size > 0) {
+			const size = Math.max(12, Math.min(18, BADGE * Math.sqrt(Math.max(0.5, cam.zoom))));
+			const offset = size * 0.5 + 5;
+			stations().forEach(station => {
+				if (!accessible.has(station.id)) {
+					return;
+				}
+				const sx = (station.x - cam.position.x) * cam.zoom + w2 + offset;
+				const sy = (station.z + cam.position.y) * cam.zoom + h2 - offset;
+				if (sx < -20 || sy < -20 || sx > rect.width + 20 || sy > rect.height + 20) {
+					return;
+				}
+				badges.push({station, x: sx + rect.left, y: sy + rect.top, sx, sy, size});
+			});
+			// when zoomed far out, badges that would pile up on each other are thinned out
+			const shown = [];
+			badges = badges.filter(b => {
+				if (shown.some(o => Math.abs(o.sx - b.sx) < b.size && Math.abs(o.sy - b.sy) < b.size)) {
+					return false;
+				}
+				shown.push(b);
+				return true;
+			});
+			badges.forEach(b => drawAccessible(b.sx, b.sy, b.size, false));
+		}
+
 		if (!isVisible()) {
 			trains.forEach(t => t.screen = null);
 			return;
 		}
-
-		const cam = m.camera;
-		const w2 = canvas.clientWidth / 2, h2 = canvas.clientHeight / 2;
 		const list = [];
 		// trains of a kind of line the map is hiding (its route-type buttons) are hidden too
 		const visibility = m.mapDataService?.routeTypeVisibility || {};

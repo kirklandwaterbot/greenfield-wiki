@@ -97,5 +97,9 @@
 		return out;
 	};
 
-	window.gfTrackerOptions = {source: vehicles, visible: () => !!window.gfSim, button: false};
+	window.gfTrackerOptions = {
+		source: vehicles, visible: () => !!window.gfSim, button: false,
+		// stations with a lift, from the game's last upload
+		accessible: () => fetch("/system-map/api/accessible?dimension=0").then(r => r.ok ? r.json() : null).then(j => j && j.data || [])
+	};
 })();
