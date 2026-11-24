@@ -58,6 +58,18 @@
 		if (form) form.querySelector("input").value = q;
 		getIndex().then(index => {
 			const hits = search(index, q);
+			// ?go=1 (links from the station tracker sheet): go straight to the page when exactly one title matches
+			if (new URLSearchParams(location.search).get("go") === "1") {
+				const want = q.trim().toLowerCase();
+				const exact = hits.filter(p => {
+					const t = p.t.toLowerCase();
+					return t === want || t === want + " station" || t === want + " (station)";
+				});
+				if (exact.length === 1) {
+					location.replace(exact[0].u);
+					return;
+				}
+			}
 			const create = "Create the page \"" + q + "\"";
 			out.innerHTML = (hits.length ? `<p>${hits.length} result${hits.length === 1 ? "" : "s"} for <b>${q.replace(/</g, "&lt;")}</b>:</p><ul>` +
 				hits.slice(0, 200).map(p => `<li><a href="${p.u}">${p.t.replace(/</g, "&lt;")}</a> <small style="color:#54595d">${kindLabel[p.k] || ""}</small></li>`).join("") + "</ul>"
