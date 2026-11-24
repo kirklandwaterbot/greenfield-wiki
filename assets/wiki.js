@@ -1,4 +1,4 @@
-// Greenfield Wiki: search suggestions, search results, random page, sortable and filterable tables
+// Transitica Wiki: search suggestions, search results, random page, sortable and filterable tables
 (function () {
 	let indexPromise = null;
 	const getIndex = () => indexPromise || (indexPromise = fetch("/search-index.json").then(r => r.json()).catch(() => []));
@@ -81,7 +81,7 @@
 	// Special:Random
 	if (document.getElementById("random-msg")) {
 		getIndex().then(index => {
-			const pool = index.filter(p => p.k);
+			const pool = index.filter(p => p.k && p.k !== "redirect");
 			if (pool.length) location.replace(pool[Math.floor(Math.random() * pool.length)].u);
 		});
 	}

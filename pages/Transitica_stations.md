@@ -1,10 +1,10 @@
 ---
-categories: [Transitica, Lists]
+categories: [Transitica, Transitica route profiles, Lists]
 ---
 
-<div class="mw-editnotice" style="overflow:hidden">This list comes from <b>[[Transitica]]</b>'s "Transitica Stations" spreadsheet and is <b>out of date</b>: stations have been added, renamed, merged and removed since. The <b>Today</b> column links each station to its article as it is in the world now, or says it no longer exists.</div>
+<div class="mw-editnotice" style="overflow:hidden">This list comes from the "Transitica Stations" spreadsheet that went with the <b>[[Transitica route profiles]]</b> and is <b>out of date</b>: stations have been added, renamed, merged and removed since. The <b>Today</b> column links each station to its article as it is in the world now, or says it no longer exists.</div>
 
-The '''Transitica stations''' spreadsheet listed the coordinates of every station in the [[Transitica]] plan, grouped by area. It had '''521''' stations, '''47''' of them marked accessible (♿), which is 9.02%. Misspelled real-life station names from the spreadsheet (such as "Byrant Park" and "Hersesy") are corrected here.
+The '''Transitica stations''' spreadsheet listed the coordinates of every station in the [[Transitica route profiles]], grouped by area. It had '''521''' stations, '''47''' of them marked accessible (♿), which is 9.02%. Misspelled real-life station names from the spreadsheet (such as "Byrant Park" and "Hersesy") are corrected here.
 
 Click a column heading to sort, pick or type in the boxes under the headings to filter, or search the whole table. In the X and Z boxes you can also type a range like <code>-500..500</code> or a comparison like <code>&gt;1000</code>. ''Download CSV'' saves the rows you are looking at.
 

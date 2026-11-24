@@ -2,7 +2,7 @@
 categories: [Help]
 ---
 
-Greenfield Wiki edits are saved straight into its GitHub repository. Editing switches on once two settings are added to the **greenfield-wiki** project in Vercel (**Settings → Environment Variables**):
+Transitica Wiki edits are saved straight into its GitHub repository. Editing switches on once two settings are added to the **greenfield-wiki** project in Vercel (**Settings → Environment Variables**):
 
 | Name | Value |
 |---|---|

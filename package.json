@@ -1,7 +1,7 @@
 {
 	"name": "greenfield-wiki",
 	"private": true,
-	"description": "Greenfield Wiki - a Wikipedia-style wiki for the Greenfield Minecraft world",
+	"description": "Transitica Wiki - a Wikipedia-style wiki for the Transitica Minecraft world",
 	"scripts": {
 		"build": "node build.js"
 	},

@@ -1,4 +1,4 @@
-// Greenfield Wiki editor, login and upload forms
+// Transitica Wiki editor, login and upload forms
 (function () {
 	const post = (data) => fetch("/api/wiki", {method: "POST", headers: {"Content-Type": "application/json"}, credentials: "same-origin", body: JSON.stringify(data)})
 		.then(async r => ({status: r.status, json: await r.json().catch(() => ({error: "Unexpected server response"}))}));

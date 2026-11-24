@@ -1,4 +1,4 @@
-// Greenfield Wiki: every page request and every edit goes through here.
+// Transitica Wiki: every page request and every edit goes through here.
 "use strict";
 const simulate = require("../lib/simulate");
 const crypto = require("crypto");
@@ -226,6 +226,15 @@ async function viewArticle(req, res, title, user) {
 		res.statusCode = 302;
 		res.setHeader("Location", wiki.urlOf(page.title));
 		return res.end();
+	}
+	const redirectTo = page.meta && page.meta.redirect;
+	if (redirectTo && req.query.redirect !== "no" && !req.query.oldid) {
+		const dest = wiki.find(String(redirectTo));
+		if (dest && dest !== page) {
+			res.statusCode = 302;
+			res.setHeader("Location", wiki.urlOf(dest.title));
+			return res.end();
+		}
 	}
 	if (req.query.oldid && page.file) {
 		const old = await store.getFile(page.file, String(req.query.oldid));

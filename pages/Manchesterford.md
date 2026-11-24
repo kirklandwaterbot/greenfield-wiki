@@ -2,10 +2,11 @@
 categories: [Transitica, Places]
 infobox:
   title: "Manchesterford"
+  World: "[[Transitica]]"
 ---
-<div class="mw-editnotice" style="overflow:hidden">This page comes from <b>[[Transitica]]</b>, an older route-profile document for this world. It is <b>out of date</b>: some lines and stations have since been removed, renamed or merged (the Theta line, for example, no longer exists). The line and station articles show the network as it is today.</div>
+<div class="mw-editnotice" style="overflow:hidden">This page comes from the <b>[[Transitica route profiles]]</b>, an older planning document for Transitica. It is <b>out of date</b>: some lines and stations have since been removed, renamed or merged (the Theta line, for example, no longer exists). The line and station articles show the network as it is today.</div>
 
-'''Manchesterford''' is one of the places described in the [[Transitica]] document.
+'''Manchesterford''' is a place in [[Transitica]]. The [[Transitica route profiles]] describe it like this:
 
 A Peaky Blinders inspired town In Manchesterford, industrialization has left an indelible mark. The city's intricate canal system buzzes with narrowboats, facilitating the flow of goods amidst a landscape dominated by factories. These factories, with their relentless machinery, produce a wide array of products, from steam hammers to intricate machinery and powerful boilers.
 
@@ -18,3 +19,4 @@ Beneath the veneer of progress, Manchesterford grapples with its darker side. St
 ## See also
 
 - [[Transitica]]
+- [[Transitica route profiles]]

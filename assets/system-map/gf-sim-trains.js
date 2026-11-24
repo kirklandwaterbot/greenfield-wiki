@@ -1,4 +1,4 @@
-// Greenfield Wiki: simulated trains for the system map. With "Simulate trains" on, every train in service is worked
+// Transitica Wiki: simulated trains for the system map. With "Simulate trains" on, every train in service is worked
 // out from the timetable the game uploads (see lib/simulate.js for the same maths on the server): a train leaving its
 // siding at time d reaches a stop at d + stop.start + k * period. gf-tracker.js draws them as line bullets pointing
 // the way they're going.

@@ -4,10 +4,11 @@ infobox:
   title: "Tranton"
   Also called: "Tranton, Delaware County"
   Transit services: "6"
+  World: "[[Transitica]]"
 ---
-<div class="mw-editnotice" style="overflow:hidden">This page comes from <b>[[Transitica]]</b>, an older route-profile document for this world. It is <b>out of date</b>: some lines and stations have since been removed, renamed or merged (the Theta line, for example, no longer exists). The line and station articles show the network as it is today.</div>
+<div class="mw-editnotice" style="overflow:hidden">This page comes from the <b>[[Transitica route profiles]]</b>, an older planning document for Transitica. It is <b>out of date</b>: some lines and stations have since been removed, renamed or merged (the Theta line, for example, no longer exists). The line and station articles show the network as it is today.</div>
 
-'''Tranton''' is one of the places described in the [[Transitica]] document.
+'''Tranton''' is a place in [[Transitica]]. The [[Transitica route profiles]] describe it like this:
 
 A bustling metropolis located northwest of Greenfield, often compared to New York City. It is the largest city in the county of Delaware, with a population of over 4.5 million people as of the 2020 census.
 
@@ -33,12 +34,13 @@ Tranton is a dynamic and exciting city that has something for everyone. With its
 
 ## Transit services
 
-As listed in the Transitica document:
+As listed in the [[Transitica route profiles]]:
 
 - Total Services (6)
-- Subway Services (2):  <a href="/wiki/Orange_line_%28Transitica%29" class="chip-link" title="Orange line"><span class="chip" style="background:#ff9900;color:#fff;border-radius:.8em;min-width:1.6em">OR</span></a> <span class="chip" style="background:#61ed1a;color:#fff;border-radius:.8em;min-width:1.6em">α</span>
-- Commuter Rail Services (4):  <a href="/wiki/Cyan_line_%28Transitica%29" class="chip-link" title="Cyan line"><span class="chip" style="background:#00ffff;color:#fff;border-radius:.8em;min-width:1.6em">CY</span></a> <a href="/wiki/Teal_line_%28Transitica%29" class="chip-link" title="Teal line"><span class="chip" style="background:#008080;color:#fff;border-radius:.8em;min-width:1.6em">TL</span></a> <a href="/wiki/Silver_line_%28Transitica%29" class="chip-link" title="Silver line"><span class="chip" style="background:#c0c0c0;color:#fff;border-radius:.8em;min-width:1.6em">SL</span></a> <a href="/wiki/Azure_line_%28Transitica%29" class="chip-link" title="Azure line"><span class="chip" style="background:#0080ff;color:#fff;border-radius:.8em;min-width:1.6em">AZ</span></a>
+- Subway Services (2):  <a href="/wiki/Orange_line_%28route_profile%29" class="chip-link" title="Orange line"><span class="chip" style="background:#ff9900;color:#fff;border-radius:.8em;min-width:1.6em">OR</span></a> <span class="chip" style="background:#61ed1a;color:#fff;border-radius:.8em;min-width:1.6em">α</span>
+- Commuter Rail Services (4):  <a href="/wiki/Cyan_line_%28route_profile%29" class="chip-link" title="Cyan line"><span class="chip" style="background:#00ffff;color:#fff;border-radius:.8em;min-width:1.6em">CY</span></a> <a href="/wiki/Teal_line_%28route_profile%29" class="chip-link" title="Teal line"><span class="chip" style="background:#008080;color:#fff;border-radius:.8em;min-width:1.6em">TL</span></a> <a href="/wiki/Silver_line_%28route_profile%29" class="chip-link" title="Silver line"><span class="chip" style="background:#c0c0c0;color:#fff;border-radius:.8em;min-width:1.6em">SL</span></a> <a href="/wiki/Azure_line_%28route_profile%29" class="chip-link" title="Azure line"><span class="chip" style="background:#0080ff;color:#fff;border-radius:.8em;min-width:1.6em">AZ</span></a>
 
 ## See also
 
 - [[Transitica]]
+- [[Transitica route profiles]]

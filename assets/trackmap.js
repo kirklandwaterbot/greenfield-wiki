@@ -1,4 +1,4 @@
-// Greenfield Wiki track map: the physical track layout of the world, uploaded by the game every time the world closes.
+// Transitica Wiki track map: the physical track layout of the world, uploaded by the game every time the world closes.
 // Pan by dragging, zoom with the wheel / pinch / buttons. Tracks are drawn in the colours of the lines that run on them
 // (side by side where lines share a track); grey tracks have no line, dashed ones are sidings, outlined ones are platforms.
 "use strict";

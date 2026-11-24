@@ -1,4 +1,4 @@
-// Greenfield Wiki: pages are rendered live by api/wiki.js; the build only publishes the static assets.
+// Transitica Wiki: pages are rendered live by api/wiki.js; the build only publishes the static assets.
 "use strict";
 const fs = require("fs");
 const path = require("path");
