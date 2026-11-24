@@ -46,6 +46,38 @@ function getTrackData(snapshot) {
 	return trackCache;
 }
 
+// ======================= system map (MTR's own viewer, assets/system-map) =======================
+// The viewer asks /system-map/api/<name>?dimension=N. Stations and routes come from the game's last upload (the same
+// one as the track map), so the map is there even when the world is closed. Live data (arrivals, departures,
+// players, directions) needs the running game, so those answer empty.
+async function systemMapApi(req, res) {
+	const snapshot = await store.getSnapshot();
+	const {data} = getTrackData(snapshot);
+	const name = String(req.query.name || "");
+	const now = Date.now();
+	if (name === "updated") return sendJson(res, 200, {generated: data && data.generated || null});
+	const dims = data && Array.isArray(data.dims) ? data.dims.filter(d => d.stationsAndRoutes) : [];
+	const wrap = body => ({code: 200, currentTime: now, text: "OK", version: 1, data: body});
+	switch (name) {
+		case "stations-and-routes": {
+			const index = Number(req.query.dimension) || 0;
+			const dim = dims.find(d => d.index === index) || dims[0];
+			if (!dim) return sendJson(res, 404, {code: 404, currentTime: now, text: "No map yet. Close the world in Minecraft to publish it.", data: null});
+			return sendJson(res, 200, wrap(dim.stationsAndRoutes), {"Cache-Control": "public, max-age=30"});
+		}
+		case "arrivals":
+			return sendJson(res, 200, wrap({arrivals: []}));
+		case "departures":
+			return sendJson(res, 200, wrap({departures: [], cachedResponseTime: now}));
+		case "clients":
+			return sendJson(res, 200, wrap({clients: []}));
+		case "directions":
+			return sendJson(res, 200, wrap({connections: []}));
+		default:
+			return sendJson(res, 404, {code: 404, currentTime: now, text: "Unknown request", data: null});
+	}
+}
+
 let mapCache = {at: 0, dims: [], key: "none"};
 async function getMapData(snapshot) {
 	const track = getTrackData(snapshot);
@@ -481,6 +513,7 @@ module.exports = async (req, res) => {
 		const url = new URL(req.url, "http://x");
 		req.query = req.query || Object.fromEntries(url.searchParams);
 		if (req.method === "POST" && req.query.upload === "trackmap") return await uploadTrackMap(req, res);
+		if (req.query.special === "mtrmap") return await systemMapApi(req, res);
 		if (req.method === "POST") return await post(req, res);
 		const user = isLoggedIn(req);
 

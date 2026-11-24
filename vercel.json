@@ -36,6 +36,14 @@
 		{
 			"source": "/track-map.json",
 			"destination": "/api/wiki?special=trackmap"
+		},
+		{
+			"source": "/system-map",
+			"destination": "/assets/system-map/index.html"
+		},
+		{
+			"source": "/system-map/api/:name",
+			"destination": "/api/wiki?special=mtrmap&name=:name"
 		}
 	]
 }

@@ -158,6 +158,20 @@
 		requestAnimationFrame(render);
 	}
 
+	// One stripe per colour: lines of the same colour on a track (Green and Green Express) share one stripe
+	function stripes(t) {
+		if (t._stripes && t._stripesFor === t.lines) return t._stripes;
+		const out = [];
+		for (const i of t.lines) {
+			const color = dim.lines[i].color;
+			let band = out.find(b => b.color === color);
+			if (!band) out.push(band = {color, lines: []});
+			band.lines.push(i);
+		}
+		t._stripes = out; t._stripesFor = t.lines;
+		return out;
+	}
+
 	function trackPath(path, t, offset) {
 		const p = t.pts, nr = t.nrm, s = view.s, ox = W / 2 - view.x * s, oz = H / 2 - view.z * s;
 		const step = s < 0.03 && p.length > 4 ? Math.max(2, Math.floor(0.6 / (s * 8)) * 2) : 2; // fewer points when far out
@@ -240,7 +254,7 @@
 		let nCase = 0;
 		for (const t of visible) {
 			if (!t.platform || s < 0.25) continue;
-			const n = Math.max(1, t.lines.length);
+			const n = Math.max(1, stripes(t).length);
 			if (n === 1) trackPath(casing, t, 0);
 			else for (let k = 0; k < n; k++) trackPath(casing, t, (k - (n - 1) / 2) * w);
 			nCase++;
@@ -257,10 +271,9 @@
 		// lines, batched by colour
 		const byColor = new Map();
 		for (const t of visible) {
-			const n = t.lines.length;
+			const bands = stripes(t), n = bands.length;
 			for (let k = 0; k < n; k++) {
-				const L = dim.lines[t.lines[k]];
-				const key = (dimmed && L.i !== highlight ? "d" : "") + L.color;
+				const key = (dimmed && !bands[k].lines.includes(highlight) ? "d" : "") + bands[k].color;
 				if (!byColor.has(key)) byColor.set(key, new Path2D());
 				trackPath(byColor.get(key), t, (k - (n - 1) / 2) * w);
 			}
@@ -276,8 +289,9 @@
 		if (dimmed) { // draw the highlighted line again on top
 			const path = new Path2D();
 			for (const t of visible) {
-				const k = t.lines.indexOf(highlight);
-				if (k >= 0) trackPath(path, t, (k - (t.lines.length - 1) / 2) * w);
+				const bands = stripes(t);
+				const k = bands.findIndex(b => b.lines.includes(highlight));
+				if (k >= 0) trackPath(path, t, (k - (bands.length - 1) / 2) * w);
 			}
 			ctx.strokeStyle = dim.lines[highlight].color;
 			ctx.stroke(path);
@@ -348,14 +362,21 @@
 			if (st.x1 < vx0 || st.x0 > vx1 || st.z1 < vz0 || st.z0 > vz1) continue;
 			const [cx, cy] = toScreen(st.cx, st.cz);
 			const big = st.lines.length >= 3;
-			ctx.font = `${big ? 600 : 500} ${big ? 13 : 12}px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif`;
+			const fontFamily = `system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", "Yu Gothic", "Malgun Gothic", "PingFang SC", "Hiragino Sans", sans-serif`;
+			const mainFont = `${big ? 600 : 500} ${big ? 13 : 12}px ${fontFamily}`;
+			const otherFont = `400 11px ${fontFamily}`;
 			const text = mainName(st.name);
+			const other = otherNames(st.name).join(" / ");
+			ctx.font = mainFont;
 			const tw = ctx.measureText(text).width;
-			const boxH = 16;
+			ctx.font = otherFont;
+			const ow = other ? ctx.measureText(other).width : 0;
+			const w = Math.max(tw, ow);
+			const boxH = other ? 30 : 16;
 			const halfH = Math.max(0, (st.z1 - st.z0) * s / 2);
 			const dot = s <= 0.3; // a station dot when zoomed out, the name above it
-			const y = dot ? cy - 12 : cy - halfH - 10;
-			const box = [cx - tw / 2 - 4, y - boxH / 2, cx + tw / 2 + 4, y + boxH / 2];
+			const bottom = dot ? cy - 4 : cy - halfH - 2; // the label sits just above the dot / station
+			const box = [cx - w / 2 - 4, bottom - boxH, cx + w / 2 + 4, bottom];
 			if (placed.some(b => b[0] < box[2] && b[2] > box[0] && b[1] < box[3] && b[3] > box[1])) continue;
 			placed.push(box);
 			if (dot) {
@@ -367,11 +388,20 @@
 				ctx.fill();
 				ctx.stroke();
 			}
+			// English (main) name, with the other-language names in smaller type underneath
+			const mainY = bottom - boxH + 8;
+			ctx.font = mainFont;
 			ctx.lineWidth = 3.5;
 			ctx.strokeStyle = "rgba(255,255,255,.92)";
-			ctx.strokeText(text, cx, y);
+			ctx.strokeText(text, cx, mainY);
 			ctx.fillStyle = "#111";
-			ctx.fillText(text, cx, y);
+			ctx.fillText(text, cx, mainY);
+			if (other) {
+				ctx.font = otherFont;
+				ctx.strokeText(other, cx, mainY + 14);
+				ctx.fillStyle = "#444";
+				ctx.fillText(other, cx, mainY + 14);
+			}
 			st.label = box;
 			if (++count > 400) break;
 		}
