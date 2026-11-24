@@ -69,6 +69,12 @@ body:not(.nav-open) .side { display: block; }
 .infobox .ib-sub { text-align: center; color: var(--muted); font-size: .8rem; }
 .infobox .ib-section { text-align: center; background: #eaecf0; width: auto; }
 .infobox img { display: block; max-width: 100%; margin: 0 auto; }
+.infobox .ib-logo { text-align: center; background: #fff; padding: 10px 8px 6px; }
+.infobox img.ib-bullet { width: 96px; height: 96px; }
+img.chip-img { width: 1.55em; height: 1.55em; vertical-align: -.4em; margin: 0 1px; }
+.bullet-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5em, 1fr)); gap: 12px; margin: 1em 0; }
+.bullet-grid a, .bullet-grid div { display: flex; flex-direction: column; align-items: center; text-align: center; font-size: .85rem; gap: 4px; }
+.bullet-grid img { width: 72px; height: 72px; }
 .infobox .ib-caption { font-weight: 400; font-size: .8rem; color: var(--muted); text-align: center; }
 @media (max-width: 700px) { .infobox { float: none; width: 100%; margin: 0 0 1em; } }
 
