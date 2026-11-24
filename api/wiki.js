@@ -1,5 +1,6 @@
 // Greenfield Wiki: every page request and every edit goes through here.
 "use strict";
+const simulate = require("../lib/simulate");
 const crypto = require("crypto");
 const path = require("path");
 const zlib = require("zlib");
@@ -48,33 +49,51 @@ function getTrackData(snapshot) {
 
 // ======================= system map (MTR's own viewer, assets/system-map) =======================
 // The viewer asks /system-map/api/<name>?dimension=N. Stations and routes come from the game's last upload (the same
-// one as the track map), so the map is there even when the world is closed. Live data (arrivals, departures,
-// players, directions) needs the running game, so those answer empty.
+// one as the track map), so the map is there even when the world is closed. Arrivals, departures and directions are
+// simulated from the uploaded timetable when the page's Simulate button is on (sim=1); players are never shown.
 async function systemMapApi(req, res) {
 	const snapshot = await store.getSnapshot();
 	const {data} = getTrackData(snapshot);
 	const name = String(req.query.name || "");
 	const now = Date.now();
-	if (name === "updated") return sendJson(res, 200, {generated: data && data.generated || null});
 	const dims = data && Array.isArray(data.dims) ? data.dims.filter(d => d.stationsAndRoutes) : [];
+	const index = Number(req.query.dimension) || 0;
+	const dim = dims.find(d => d.index === index) || dims[0];
+	if (name === "updated") {
+		return sendJson(res, 200, {generated: data && data.generated || null, timetable: dims.some(d => simulate.model(d).hasTimetable)});
+	}
 	const wrap = body => ({code: 200, currentTime: now, text: "OK", version: 1, data: body});
+	// "Simulate" (button on the page): arrivals, departures and directions worked out from the uploaded timetable
+	const sim = req.query.sim === "1" && dim && simulate.model(dim).hasTimetable;
+	const body = req.method === "POST" ? await readText(req) : {};
 	switch (name) {
-		case "stations-and-routes": {
-			const index = Number(req.query.dimension) || 0;
-			const dim = dims.find(d => d.index === index) || dims[0];
+		case "stations-and-routes":
 			if (!dim) return sendJson(res, 404, {code: 404, currentTime: now, text: "No map yet. Close the world in Minecraft to publish it.", data: null});
 			return sendJson(res, 200, wrap(dim.stationsAndRoutes), {"Cache-Control": "public, max-age=30"});
-		}
 		case "arrivals":
-			return sendJson(res, 200, wrap({arrivals: []}));
+			return sendJson(res, 200, wrap(sim ? simulate.arrivals(dim, body, now) : {currentTime: now, arrivals: []}));
 		case "departures":
-			return sendJson(res, 200, wrap({departures: [], cachedResponseTime: now}));
+			return sendJson(res, 200, wrap(sim ? simulate.departures(dim, now) : {departures: [], cachedResponseTime: now}));
 		case "clients":
 			return sendJson(res, 200, wrap({clients: []}));
 		case "directions":
-			return sendJson(res, 200, wrap({connections: []}));
+			return sendJson(res, 200, wrap(sim ? simulate.directions(dim, body, now) : {connections: []}));
 		default:
 			return sendJson(res, 404, {code: 404, currentTime: now, text: "Unknown request", data: null});
+	}
+}
+
+/** A JSON body sent as text (the system map posts its requests that way). */
+async function readText(req) {
+	try {
+		if (req.body && typeof req.body === "object" && !Buffer.isBuffer(req.body)) return req.body;
+		if (typeof req.body === "string") return JSON.parse(req.body || "{}");
+		if (Buffer.isBuffer(req.body)) return JSON.parse(req.body.toString("utf8") || "{}");
+		const chunks = [];
+		for await (const c of req) chunks.push(c);
+		return JSON.parse(Buffer.concat(chunks).toString("utf8") || "{}");
+	} catch (e) {
+		return {};
 	}
 }
 

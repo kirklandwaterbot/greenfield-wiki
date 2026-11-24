@@ -9,9 +9,27 @@
 <style>*{font-family:Noto Sans,"Noto Serif TC","Noto Serif SC","Noto Serif JP","Noto Serif KR",sans-serif;margin:0;padding:0;-webkit-user-select:none;user-select:none;--p-drawer-content-padding:0;--p-tabs-tabpanel-padding:0}:root{--background-color:var(--p-surface-50);--light-color:var(--p-surface-400)}html,body{background:var(--background-color);overflow:hidden;width:100%;height:100%}</style><link rel="stylesheet" href="styles-LROOFJM5.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles-LROOFJM5.css"></noscript></head>
 <body>
 <app-root></app-root>
-<a id="gf-wiki" href="/" title="Back to the Greenfield Wiki"><img src="/assets/logo.svg" alt="" width="18" height="18"><span>Greenfield Wiki</span><span id="gf-updated"></span></a>
-<style>#gf-wiki{position:fixed;left:10px;bottom:10px;z-index:1000;display:flex;align-items:center;gap:7px;padding:6px 10px;border-radius:8px;background:rgba(255,255,255,.92);color:#202122;font:13px system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,.25)}#gf-wiki:hover span:first-of-type{text-decoration:underline}#gf-updated{color:#54595d}#gf-updated:not(:empty)::before{content:"\00b7 ";}</style>
-<script>fetch("/system-map/api/updated").then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.generated)return;const m=Math.round((Date.now()-j.generated)/60000),t=m<1?"just now":m<60?m+" min ago":m<1440?Math.round(m/60)+" h ago":Math.round(m/1440)+" days ago";document.getElementById("gf-updated").textContent="updated "+t;}).catch(()=>{});</script>
+<script>try{window.gfSim=localStorage.getItem("gf-simulate")==="1"}catch(e){window.gfSim=false}</script>
+<div id="gf-bar"><a id="gf-wiki" href="/" title="Back to the Greenfield Wiki"><img src="/assets/logo.svg" alt="" width="18" height="18"><span>Greenfield Wiki</span></a><span id="gf-updated"></span>
+<button id="gf-sim" type="button" aria-pressed="false" title="Work out arrivals, departures and directions from the timetable"><span class="dot"></span><span class="label">Simulate trains</span></button></div>
+<div id="gf-note" hidden></div>
+<style>#gf-bar{position:fixed;left:10px;bottom:10px;z-index:1000;display:flex;align-items:center;gap:8px;padding:5px 6px 5px 10px;border-radius:10px;background:rgba(255,255,255,.94);color:#202122;font:13px system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.25);flex-wrap:wrap;max-width:calc(100vw - 20px)}
+#gf-wiki{display:flex;align-items:center;gap:7px;color:inherit;text-decoration:none}#gf-wiki:hover span{text-decoration:underline}#gf-updated{color:#54595d}
+#gf-sim{display:flex;align-items:center;gap:7px;font:600 13px system-ui,-apple-system,"Segoe UI",sans-serif;border:1px solid #a2a9b1;background:#f8f9fa;color:#202122;border-radius:8px;padding:6px 10px;min-height:32px;cursor:pointer}
+#gf-sim:focus-visible{outline:2px solid #36c;outline-offset:1px}#gf-sim .dot{width:9px;height:9px;border-radius:50%;background:#a2a9b1}
+#gf-sim[aria-pressed=true]{background:#e8f2e8;border-color:#14866d}#gf-sim[aria-pressed=true] .dot{background:#14866d;box-shadow:0 0 0 3px rgba(20,134,109,.2)}
+#gf-note{position:fixed;left:10px;bottom:58px;z-index:1000;max-width:min(380px,calc(100vw - 20px));padding:8px 10px;border-radius:8px;background:#fef6e7;border:1px solid #fc3;font:13px/1.4 system-ui,sans-serif;color:#202122}</style>
+<script>{
+const btn=document.getElementById("gf-sim"),note=document.getElementById("gf-note");
+const show=()=>{btn.setAttribute("aria-pressed",String(!!window.gfSim));btn.querySelector(".label").textContent=window.gfSim?"Simulating trains":"Simulate trains";};
+show();
+btn.addEventListener("click",()=>{try{localStorage.setItem("gf-simulate",window.gfSim?"0":"1")}catch(e){}location.reload();});
+fetch("/system-map/api/updated").then(r=>r.ok?r.json():null).then(j=>{if(!j)return;
+if(j.generated){const m=Math.round((Date.now()-j.generated)/60000),t=m<1?"just now":m<60?m+" min ago":m<1440?Math.round(m/60)+" h ago":Math.round(m/1440)+" days ago";document.getElementById("gf-updated").textContent="· updated "+t;}
+if(window.gfSim&&!j.timetable){note.textContent="No timetable yet: close the world once with the latest Greenfield MTR Tweaks to upload it, then arrivals, departures and directions will be simulated.";note.hidden=false;}
+else if(window.gfSim){note.textContent="Simulated from the timetable - not live. Click a station for arrivals, a line for departures, or plan a journey.";note.hidden=false;setTimeout(()=>note.hidden=true,8000);}
+}).catch(()=>{});
+}</script>
 
 <link rel="modulepreload" href="chunk-N2PRLCFZ.js"><script src="polyfills-5CFQRCPP.js" type="module"></script><script src="main-AWRFYROK.js" type="module"></script></body>
 </html>
