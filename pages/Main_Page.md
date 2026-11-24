@@ -27,6 +27,7 @@ The [[Greenfield Railway Network]] is the backbone of the city. Browse the [[Lis
 ## Did you know…
 
 - …that every station and line article on this wiki is written automatically from the in-game railway map, and updated whenever the map is republished?
+- …that the network was first planned in the [[Transitica]] route profiles, where it was split between fourteen operators?
 - …that you can add history, photos and trivia to any station by clicking **Edit** on its page?
 
 </div>

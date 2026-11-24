@@ -15,4 +15,4 @@ See also the full [[List of lines]] and [[List of stations]].
 
 ## History
 
-Write the history of the network here: when the first line opened, major extensions, and future plans.
+The network was first planned in the [[Transitica]] route profiles, which split it between fourteen operators, from the [[Greenfield Transit Authority]] to [[Seogyeong Mass Rapid Transit]]. That plan is now out of date: some of its lines, such as the [[Theta line (Transitica)|Theta line]], no longer exist, and many stations have been renamed or merged. Each line article's History section summarises what the plan said about it.

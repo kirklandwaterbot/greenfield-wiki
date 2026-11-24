@@ -1,0 +1,71 @@
+---
+categories: [Transitica, Transitica lines]
+infobox:
+  title: "GTA Silver Line"
+  color: "#c0c0c0"
+  image: "Transitica_LIRR_M3.jpg"
+  caption: "Ideal rolling stock: LIRR M3"
+  Bullet: "SL"
+  Operator: "[[Greenfield Transit Authority]]"
+  Division: "GTA Commuter Rail"
+  Mode: "Commuter rail"
+  Stations: "19"
+  Northern end: "Tranton Union Terminal"
+  Southern end: "狩槻 (Kariki)"
+  Status today: "Runs as the [[Silver line]]"
+---
+<div class="mw-editnotice" style="overflow:hidden">This page comes from <b>[[Transitica]]</b>, an older route-profile document for this world. It is <b>out of date</b>: some lines and stations have since been removed, renamed or merged (the Theta line, for example, no longer exists). The line and station articles show the network as it is today.</div>
+
+The '''GTA Silver Line''' (<span class="chip" style="background:#c0c0c0;color:#fff;border-radius:.8em;min-width:1.6em">SL</span>) was a commuter rail line of the [[Greenfield Transit Authority]] in the [[Transitica]] plan, running between Tranton Union Terminal and 狩槻 (Kariki), with 19 stations. It still runs today as the [[Silver line]], though its route may have changed since.
+
+## Stations
+
+Stations as listed in the Transitica route profile, in order. Transfers starting with @ are out-of-station transfers at a nearby station. ✈ airport, 🚌 bus terminal, 🚆 rail hub. "Today" compares each station with the world as it is now.
+
+<table class="wikitable"><tr><th>Station</th><th>Transfers</th><th>Today</th></tr>
+<tr><td>Dunham Mile<br><small>now [[Dunham Mile-Luton Village East]]</small></td><td><a href="/wiki/Orange_line_%28Transitica%29" class="chip-link" title="Orange line"><span class="chip" style="background:#ff9900;color:#fff;border-radius:.8em;min-width:1.6em">OR</span></a> @ Luton Village East: <a href="/wiki/Teal_line_%28Transitica%29" class="chip-link" title="Teal line"><span class="chip" style="background:#008080;color:#fff;border-radius:.8em;min-width:1.6em">TL</span></a></td><td>✓</td></tr>
+<tr><td>[[Catskill City|Catskill City]]</td><td><a href="/wiki/Orange_line_%28Transitica%29" class="chip-link" title="Orange line"><span class="chip" style="background:#ff9900;color:#fff;border-radius:.8em;min-width:1.6em">OR</span></a> <a href="/wiki/Blue_line_%28Transitica%29" class="chip-link" title="Blue line"><span class="chip" style="background:#1f51ff;color:#fff;border-radius:.8em;min-width:1.6em">BL</span></a></td><td>✓</td></tr>
+<tr><td>[[Melrose North|Melrose North]]</td><td><a href="/wiki/Cyan_line_%28Transitica%29" class="chip-link" title="Cyan line"><span class="chip" style="background:#00ffff;color:#fff;border-radius:.8em;min-width:1.6em">CY</span></a> <a href="/wiki/Teal_line_%28Transitica%29" class="chip-link" title="Teal line"><span class="chip" style="background:#008080;color:#fff;border-radius:.8em;min-width:1.6em">TL</span></a> <a href="/wiki/Beige_line_%28Transitica%29" class="chip-link" title="Beige line"><span class="chip" style="background:#eed9c4;color:#000;border-radius:.8em;min-width:1.6em">BG</span></a> <a href="/wiki/Azure_line_%28Transitica%29" class="chip-link" title="Azure line"><span class="chip" style="background:#0080ff;color:#fff;border-radius:.8em;min-width:1.6em">AZ</span></a></td><td>✓</td></tr>
+<tr><td>[[Melrose Road|Melrose Road]]</td><td></td><td>✓</td></tr>
+<tr><td>[[Ashfield East|Ashfield East 🚆]]</td><td><a href="/wiki/Brown_line_%28Transitica%29" class="chip-link" title="Brown line"><span class="chip" style="background:#795c34;color:#fff;border-radius:.8em;min-width:1.6em">BR</span></a> <a href="/wiki/Indigo_line_%28Transitica%29" class="chip-link" title="Indigo line"><span class="chip" style="background:#4b0082;color:#fff;border-radius:.8em;min-width:1.6em">IN</span></a> <a href="/wiki/Green_line_%28Transitica%29" class="chip-link" title="Green line"><span class="chip" style="background:#00ff00;color:#fff;border-radius:.8em;min-width:1.6em">GR</span></a> <a href="/wiki/Emerald_line_%28Transitica%29" class="chip-link" title="Emerald line"><span class="chip" style="background:#50c878;color:#fff;border-radius:.8em;min-width:1.6em">EM</span></a> <a href="/wiki/Orange_line_%28Transitica%29" class="chip-link" title="Orange line"><span class="chip" style="background:#ff9900;color:#fff;border-radius:.8em;min-width:1.6em">OR</span></a> <a href="/wiki/Gray_line_%28Transitica%29" class="chip-link" title="Gray line"><span class="chip" style="background:#999999;color:#fff;border-radius:.8em;min-width:1.6em">GY</span></a> <a href="/wiki/Beige_line_%28Transitica%29" class="chip-link" title="Beige line"><span class="chip" style="background:#eed9c4;color:#000;border-radius:.8em;min-width:1.6em">BG</span></a> <a href="/wiki/Turquoise_line_%28Transitica%29" class="chip-link" title="Turquoise line"><span class="chip" style="background:#40e0d0;color:#fff;border-radius:.8em;min-width:1.6em">TQ</span></a> <a href="/wiki/Lavender_line_%28Transitica%29" class="chip-link" title="Lavender line"><span class="chip" style="background:#633c8d;color:#fff;border-radius:.8em;min-width:1.6em">LV</span></a></td><td>✓</td></tr>
+<tr><td>[[Greenfield Union Terminal|Greenfield Union Terminal 🚆]]</td><td><a href="/wiki/Cyan_line_%28Transitica%29" class="chip-link" title="Cyan line"><span class="chip" style="background:#00ffff;color:#fff;border-radius:.8em;min-width:1.6em">CY</span></a> <a href="/wiki/Teal_line_%28Transitica%29" class="chip-link" title="Teal line"><span class="chip" style="background:#008080;color:#fff;border-radius:.8em;min-width:1.6em">TL</span></a> <a href="/wiki/Brown_line_%28Transitica%29" class="chip-link" title="Brown line"><span class="chip" style="background:#795c34;color:#fff;border-radius:.8em;min-width:1.6em">BR</span></a> <a href="/wiki/Maroon_line_%28Transitica%29" class="chip-link" title="Maroon line"><span class="chip" style="background:#800000;color:#fff;border-radius:.8em;min-width:1.6em">MR</span></a> <a href="/wiki/Azure_line_%28Transitica%29" class="chip-link" title="Azure line"><span class="chip" style="background:#0080ff;color:#fff;border-radius:.8em;min-width:1.6em">AZ</span></a> <a href="/wiki/Yellow_line_%28Transitica%29" class="chip-link" title="Yellow line"><span class="chip" style="background:#ffce36;color:#000;border-radius:.8em;min-width:1.6em">YL</span></a> <a href="/wiki/Green_line_%28Transitica%29" class="chip-link" title="Green line"><span class="chip" style="background:#00ff00;color:#fff;border-radius:.8em;min-width:1.6em">GR</span></a> <a href="/wiki/Emerald_line_%28Transitica%29" class="chip-link" title="Emerald line"><span class="chip" style="background:#50c878;color:#fff;border-radius:.8em;min-width:1.6em">EM</span></a> <a href="/wiki/Purple_line_%28Transitica%29" class="chip-link" title="Purple line"><span class="chip" style="background:#9900ff;color:#fff;border-radius:.8em;min-width:1.6em">PR</span></a> <a href="/wiki/Gray_line_%28Transitica%29" class="chip-link" title="Gray line"><span class="chip" style="background:#999999;color:#fff;border-radius:.8em;min-width:1.6em">GY</span></a></td><td>✓</td></tr>
+<tr><td>[[Olympia|Olympia 🚆]]</td><td><a href="/wiki/Cyan_line_%28Transitica%29" class="chip-link" title="Cyan line"><span class="chip" style="background:#00ffff;color:#fff;border-radius:.8em;min-width:1.6em">CY</span></a> <a href="/wiki/Teal_line_%28Transitica%29" class="chip-link" title="Teal line"><span class="chip" style="background:#008080;color:#fff;border-radius:.8em;min-width:1.6em">TL</span></a> <a href="/wiki/Green_line_%28Transitica%29" class="chip-link" title="Green line"><span class="chip" style="background:#00ff00;color:#fff;border-radius:.8em;min-width:1.6em">GR</span></a> <a href="/wiki/Emerald_line_%28Transitica%29" class="chip-link" title="Emerald line"><span class="chip" style="background:#50c878;color:#fff;border-radius:.8em;min-width:1.6em">EM</span></a> <a href="/wiki/Red_line_%28Transitica%29" class="chip-link" title="Red line"><span class="chip" style="background:#fa2c2d;color:#fff;border-radius:.8em;min-width:1.6em">RD</span></a> <a href="/wiki/Pink_line_%28Transitica%29" class="chip-link" title="Pink line"><span class="chip" style="background:#ff00ff;color:#fff;border-radius:.8em;min-width:1.6em">PK</span></a></td><td>✓</td></tr>
+<tr><td>[[Zetapier|Zetapier]]</td><td><a href="/wiki/Red_line_%28Transitica%29" class="chip-link" title="Red line"><span class="chip" style="background:#fa2c2d;color:#fff;border-radius:.8em;min-width:1.6em">RD</span></a> <a href="/wiki/Pink_line_%28Transitica%29" class="chip-link" title="Pink line"><span class="chip" style="background:#ff00ff;color:#fff;border-radius:.8em;min-width:1.6em">PK</span></a> <a href="/wiki/Green_line_%28Transitica%29" class="chip-link" title="Green line"><span class="chip" style="background:#00ff00;color:#fff;border-radius:.8em;min-width:1.6em">GR</span></a> <a href="/wiki/Emerald_line_%28Transitica%29" class="chip-link" title="Emerald line"><span class="chip" style="background:#50c878;color:#fff;border-radius:.8em;min-width:1.6em">EM</span></a></td><td>✓</td></tr>
+<tr><td>[[Lexington Av - 51 St|Lexington Ave - 51 St]]</td><td><a href="/wiki/Green_line_%28Transitica%29" class="chip-link" title="Green line"><span class="chip" style="background:#00ff00;color:#fff;border-radius:.8em;min-width:1.6em">GR</span></a></td><td>✓</td></tr>
+<tr><td>[[Grand Central - 42 St|Grand Central - 42 St 🚆]]</td><td><a href="/wiki/Indigo_line_%28Transitica%29" class="chip-link" title="Indigo line"><span class="chip" style="background:#4b0082;color:#fff;border-radius:.8em;min-width:1.6em">IN</span></a> <a href="/wiki/Brown_line_%28Transitica%29" class="chip-link" title="Brown line"><span class="chip" style="background:#795c34;color:#fff;border-radius:.8em;min-width:1.6em">BR</span></a> <a href="/wiki/Maroon_line_%28Transitica%29" class="chip-link" title="Maroon line"><span class="chip" style="background:#800000;color:#fff;border-radius:.8em;min-width:1.6em">MR</span></a> <a href="/wiki/Green_line_%28Transitica%29" class="chip-link" title="Green line"><span class="chip" style="background:#00ff00;color:#fff;border-radius:.8em;min-width:1.6em">GR</span></a></td><td>✓</td></tr>
+<tr><td>[[5 Avenue|5 Av]]</td><td>@ 42 St - Bryant Park: <a href="/wiki/Pink_line_%28Transitica%29" class="chip-link" title="Pink line"><span class="chip" style="background:#ff00ff;color:#fff;border-radius:.8em;min-width:1.6em">PK</span></a></td><td>✓</td></tr>
+<tr><td>[[Times Square - 42 St|Times Square - 42 St 🚆]]</td><td><a href="/wiki/Indigo_line_%28Transitica%29" class="chip-link" title="Indigo line"><span class="chip" style="background:#4b0082;color:#fff;border-radius:.8em;min-width:1.6em">IN</span></a> <a href="/wiki/Red_line_%28Transitica%29" class="chip-link" title="Red line"><span class="chip" style="background:#fa2c2d;color:#fff;border-radius:.8em;min-width:1.6em">RD</span></a> <a href="/wiki/Emerald_line_%28Transitica%29" class="chip-link" title="Emerald line"><span class="chip" style="background:#50c878;color:#fff;border-radius:.8em;min-width:1.6em">EM</span></a> @ 42 St - PABT 🚌: <a href="/wiki/Blue_line_%28Transitica%29" class="chip-link" title="Blue line"><span class="chip" style="background:#1f51ff;color:#fff;border-radius:.8em;min-width:1.6em">BL</span></a> @ 42 St - Bryant Park: <a href="/wiki/Pink_line_%28Transitica%29" class="chip-link" title="Pink line"><span class="chip" style="background:#ff00ff;color:#fff;border-radius:.8em;min-width:1.6em">PK</span></a></td><td>✓</td></tr>
+<tr><td>東神居 (East Kamii)<br><small>now [[Higashi-Kamui]]</small></td><td></td><td>✓</td></tr>
+<tr><td>意江 (Iegō)<br><small>now [[Ie]]</small></td><td><a href="/wiki/Yellow_line_%28Transitica%29" class="chip-link" title="Yellow line"><span class="chip" style="background:#ffce36;color:#000;border-radius:.8em;min-width:1.6em">YL</span></a></td><td>✓</td></tr>
+<tr><td>都新地前 (Miyako Shinchi)<br><small>now [[Miyako-Shinchimae]]</small></td><td></td><td>✓</td></tr>
+<tr><td>京慧中央 (Kyokei Central)<br><small>now [[Kyōkei-Chūō]]</small></td><td><a href="/wiki/Purple_line_%28Transitica%29" class="chip-link" title="Purple line"><span class="chip" style="background:#9900ff;color:#fff;border-radius:.8em;min-width:1.6em">PR</span></a></td><td>✓</td></tr>
+<tr><td>西国洲 (Nishikokushu)<br><small>now [[Saigokushū]]</small></td><td><a href="/wiki/Blue_line_%28Transitica%29" class="chip-link" title="Blue line"><span class="chip" style="background:#1f51ff;color:#fff;border-radius:.8em;min-width:1.6em">BL</span></a></td><td>✓</td></tr>
+<tr><td>狩槻 (Kariki)<br><small>now [[Karitsuki]]</small></td><td><a href="/wiki/Theta_line_%28Transitica%29" class="chip-link" title="Theta line"><span class="chip" style="background:#cd35df;color:#fff;border-radius:.8em;min-width:1.6em">θ</span></a></td><td>✓</td></tr>
+<tr><td>[[Tranton Union Terminal|Tranton Union Terminal 🚆]]</td><td><a href="/wiki/Cyan_line_%28Transitica%29" class="chip-link" title="Cyan line"><span class="chip" style="background:#00ffff;color:#fff;border-radius:.8em;min-width:1.6em">CY</span></a> <a href="/wiki/Teal_line_%28Transitica%29" class="chip-link" title="Teal line"><span class="chip" style="background:#008080;color:#fff;border-radius:.8em;min-width:1.6em">TL</span></a> <a href="/wiki/Orange_line_%28Transitica%29" class="chip-link" title="Orange line"><span class="chip" style="background:#ff9900;color:#fff;border-radius:.8em;min-width:1.6em">OR</span></a> <a href="/wiki/Blue_line_%28Transitica%29" class="chip-link" title="Blue line"><span class="chip" style="background:#1f51ff;color:#fff;border-radius:.8em;min-width:1.6em">BL</span></a> <a href="/wiki/Purple_line_%28Transitica%29" class="chip-link" title="Purple line"><span class="chip" style="background:#9900ff;color:#fff;border-radius:.8em;min-width:1.6em">PR</span></a></td><td>✓</td></tr>
+</table>
+
+## Operations
+
+- '''Yard:''' Greenfield Central.
+
+## Ideal rolling stock
+
+### LIRR M3
+
+![LIRR M3](/images/Transitica_LIRR_M3.jpg)
+
+- Cars: 3
+- Car Length: 25.9 m (85 ft)
+- Platform Length: 80 m (262.5 ft)
+- Manufacturer: Budd
+- Maximum Speed: 129 km/h (100 mph)
+- Acceleration: 1.1 m/(h*s) (2 mph/s)
+- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Electric system(s): TR, 750 V DC
+- Other Features:
+
+## See also
+
+- [[Silver line]] (the line today)
+- [[Greenfield Transit Authority]]
+- [[Transitica]]

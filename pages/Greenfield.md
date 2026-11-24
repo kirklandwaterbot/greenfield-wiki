@@ -16,7 +16,7 @@ Write about Greenfield's districts, landmarks and terrain here.
 
 ## History
 
-Write about how Greenfield was founded and grew here.
+Greenfield was first planned as the capital and largest city of [[Transitica]], the name used for this world in an older route-profile document. That document describes the [[Greenfield Metropolitan Area]] as heavily inspired by Los Angeles, home to Franklin University, and served by the [[Greenfield Transit Authority]]'s subway and commuter rail lines. The document is now out of date.
 
 ## Transport
 
