@@ -1,4 +1,3 @@
 ---
-infobox:
-  Bullet color: "#FF9900"
+color: "#FF9900"
 ---

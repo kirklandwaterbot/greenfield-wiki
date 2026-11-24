@@ -1,6 +1,6 @@
 ---
+color: "#7EFF00"
 infobox:
-  Bullet color: "#7EFF00"
   Operator: "[[Dustworks Rail]]"
   Ideal rolling stock: "Miami Metrorail (Hitachi Rail Italy) cars"
 ---

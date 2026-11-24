@@ -1,6 +1,6 @@
 ---
+color: "#25FFD0"
 infobox:
-  Bullet color: "#25FFD0"
   Operator: "[[XIXth Century City Transit]]"
   Division: "19CT Deep Tube Lines (subway)"
   Ideal rolling stock: "London Underground (Alstom/Metro-Cammell) 1996 Stock"

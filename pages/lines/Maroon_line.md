@@ -1,6 +1,6 @@
 ---
+color: "#800000"
 infobox:
-  Bullet color: "#800000"
   Operator: "[[Greenfield Transit Authority]]"
   Division: "GTA Commuter Rail"
   Yard (route profile): "Greenfield Central"

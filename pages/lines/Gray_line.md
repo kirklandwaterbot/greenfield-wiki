@@ -1,6 +1,6 @@
 ---
+color: "#999999"
 infobox:
-  Bullet color: "#999999"
   Operator: "[[Greenfield Transit Authority]]"
   Division: "GTA Subway"
   Ideal rolling stock: "MTA R262"
