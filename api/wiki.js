@@ -89,6 +89,39 @@ async function systemMapApi(req, res) {
 	}
 }
 
+// ======================= station list for the station tracker sheet =======================
+// Every station in the game's last upload, one row each: the Google Sheets tracker polls this and syncs itself
+// whenever "generated" changes (that is, every time the world closes). lift = a lift was found inside the station
+// area (null when the upload has no lift data, so the sheet leaves accessibility alone).
+async function stationsApi(req, res, user) {
+	const {wiki, snapshot} = await getWiki({user});
+	const {data} = getTrackData(snapshot);
+	const generated = data && Number(data.generated) || null;
+	const etag = `"stations-${generated}-${wiki.net.stations.size}"`;
+	if (req.headers["if-none-match"] === etag) {
+		res.statusCode = 304;
+		return res.end();
+	}
+	const acc = new Map();
+	for (const d of (data && Array.isArray(data.dims) ? data.dims : [])) {
+		if (Array.isArray(d.accessible)) acc.set(d.index, new Set(d.accessible.map(id => String(id).toUpperCase())));
+	}
+	const stations = [...wiki.net.stations.values()].map(st => {
+		const lifts = acc.get(st.dim);
+		return {
+			id: String(st.id).toUpperCase(),
+			dimension: st.dimName,
+			name: W.mainTitle(st.name),
+			other: W.otherNames(st.name).join(" / "),
+			lines: [...st.lines].map(k => wiki.net.lines.get(k).page.title.replace(/ line/g, "")).sort().join(", "),
+			x: st.x, y: st.y, z: st.z,
+			lift: lifts ? lifts.has(String(st.id).toUpperCase()) : null,
+			wiki: wiki.urlOf(st.page.title),
+		};
+	});
+	return sendJson(res, 200, {generated, stations}, {"Cache-Control": "public, max-age=0, must-revalidate", "ETag": etag});
+}
+
 /** A JSON body sent as text (the system map posts its requests that way). */
 async function readText(req) {
 	try {
@@ -581,6 +614,7 @@ module.exports = async (req, res) => {
 			const {wiki} = await getWiki({user});
 			return send(res, 200, wiki.trackMapPage(), {"Cache-Control": "no-store"});
 		}
+		if (req.query.special === "stations") return await stationsApi(req, res, user);
 		if (req.query.special === "index") {
 			const {wiki} = await getWiki({user});
 			return sendJson(res, 200, wiki.searchIndex(), {"Cache-Control": "public, max-age=10"});
