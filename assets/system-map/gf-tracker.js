@@ -30,6 +30,13 @@
 	const ACCESSIBLE_MS = 60000;
 	const BADGE_CLASS = "gf-accessible";
 	const BADGE_TITLE = "Step-free access: this station has a lift";
+	// airport stations: a plane badge right after the name (worked out from the station's name)
+	const AIRPORT_CLASS = "gf-airport";
+	const AIRPORT_TITLE = "Airport station";
+	const isAirport = name => {
+		const all = String(name || "").split("|").map(s => s.trim()).filter(Boolean);
+		return all.some(n => /\bairport\b|空港|공항|机场|機場|аэропорт/i.test(n) && !/fuel farm|cargo/i.test(n) || /^[A-Z]{2,4} Terminal \d+$/.test(n));
+	};
 	let accessible = new Set();
 	let accessibleAt = 0;
 	let badgedAt = 0;
@@ -101,15 +108,20 @@
 		`<path d="M8.2 7.1V11H12.6L14.4 15.2"/><path d="M8.2 8.6H11.6"/><path d="M12.6 13.6A4.2 4.2 0 1 1 6.1 9.3"/></g>` +
 		`<circle cx="8.8" cy="4.4" r="1.6" fill="#fff"/></svg>`;
 
-	const makeBadge = id => {
+	// the airport pictogram: white plane on a dark square
+	const AIRPORT_SVG = `<svg viewBox="0 0 20 20" width="100%" height="100%" aria-hidden="true">` +
+		`<rect x="0.75" y="0.75" width="18.5" height="18.5" rx="3.5" fill="#263238" stroke="#fff" stroke-width="1.5"/>` +
+		`<path fill="#fff" d="M10 2.6c.75 0 1.15.75 1.15 1.7v3.9l5.2 3.1v1.6l-5.2-1.6v3.3l1.6 1.2v1.3L10 16.3l-2.75.8v-1.3l1.6-1.2v-3.3l-5.2 1.6v-1.6l5.2-3.1V4.3c0-.95.4-1.7 1.15-1.7z"/></svg>`;
+
+	const makeBadge = (id, cls = BADGE_CLASS, title = BADGE_TITLE, svg = BADGE_SVG) => {
 		const badge = document.createElement("span");
-		badge.className = BADGE_CLASS;
+		badge.className = cls;
 		badge.dataset.station = id;
-		badge.title = BADGE_TITLE;
+		badge.title = title;
 		badge.setAttribute("role", "img");
-		badge.setAttribute("aria-label", BADGE_TITLE);
+		badge.setAttribute("aria-label", title);
 		badge.style.cssText = "display:inline-block;width:1.3em;height:1.3em;margin-left:.3em;vertical-align:-.3em;pointer-events:auto;cursor:help";
-		badge.innerHTML = BADGE_SVG;
+		badge.innerHTML = svg;
 		return badge;
 	};
 
@@ -123,8 +135,8 @@
 			if (!name) {
 				return;
 			}
-			let want = null;
-			if (accessible.size > 0) {
+			let want = null, plane = null;
+			{
 				const box = label.getBoundingClientRect();
 				const marker = (label.firstElementChild || label).getBoundingClientRect();
 				const cx = box.left + box.width / 2, cy = marker.top + marker.height / 2;
@@ -137,12 +149,18 @@
 					}
 				});
 				want = best && accessible.has(best.id) ? best.id : null;
+				plane = best && isAirport(best.name) ? best.id : null;
 			}
-			label.querySelectorAll("." + BADGE_CLASS).forEach(badge => {
-				if (badge.parentElement !== name || badge.dataset.station !== want) {
+			label.querySelectorAll("." + BADGE_CLASS + ",." + AIRPORT_CLASS).forEach(badge => {
+				const wanted = badge.classList.contains(AIRPORT_CLASS) ? plane : want;
+				if (badge.parentElement !== name || badge.dataset.station !== wanted) {
 					badge.remove();
 				}
 			});
+			// plane first, then the wheelchair
+			if (plane && !name.querySelector("." + AIRPORT_CLASS)) {
+				name.insertBefore(makeBadge(plane, AIRPORT_CLASS, AIRPORT_TITLE, AIRPORT_SVG), name.querySelector("." + BADGE_CLASS));
+			}
 			if (want && !name.querySelector("." + BADGE_CLASS)) {
 				name.appendChild(makeBadge(want));
 			}
@@ -429,7 +447,7 @@
 		const cam = m.camera;
 		const w2 = canvas.clientWidth / 2, h2 = canvas.clientHeight / 2;
 
-		// wheelchair badges after the names of accessible stations
+		// plane and wheelchair badges after the names of airport and accessible stations
 		if (now - badgedAt > 150) {
 			badgedAt = now;
 			updateBadges(m, cam, rect, w2, h2);

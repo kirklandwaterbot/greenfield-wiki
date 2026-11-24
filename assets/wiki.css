@@ -202,3 +202,7 @@ ul.history li { padding: 3px 0; border-bottom: 1px solid #f0f1f2; }
 .login input[type=password], input.wide, .upload input { padding: 6px 8px; border: 1px solid var(--border); border-radius: 2px; font: inherit; }
 input.wide { width: 100%; max-width: 420px; }
 .error { color: #d33; }
+
+/* airport stations */
+.airport { display: inline-block; font-size: .85em; line-height: 1; padding: .12em .28em; border-radius: .3em; background: #263238; color: #fff; vertical-align: .08em; cursor: help; font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", system-ui, sans-serif; }
+.route .airport { font-size: .75em; }

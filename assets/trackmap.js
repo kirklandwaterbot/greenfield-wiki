@@ -26,6 +26,8 @@
 	const hex = c => "#" + (c & 0xffffff).toString(16).padStart(6, "0");
 	const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;"}[c]));
 	const mainName = s => String(s).split("|")[0].trim() || String(s);
+	// airport stations get a plane after their name
+	const isAirport = s => String(s).split("|").map(n => n.trim()).some(n => /\bairport\b|空港|공항|机场|機場|аэропорт/i.test(n) && !/fuel farm|cargo/i.test(n) || /^[A-Z]{2,4} Terminal \d+$/.test(n));
 	const otherNames = s => String(s).split("|").slice(1).map(x => x.trim()).filter(Boolean);
 
 	// ------------------------------------------------------------------ data
@@ -365,7 +367,7 @@
 			const fontFamily = `system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", "Yu Gothic", "Malgun Gothic", "PingFang SC", "Hiragino Sans", sans-serif`;
 			const mainFont = `${big ? 600 : 500} ${big ? 13 : 12}px ${fontFamily}`;
 			const otherFont = `400 11px ${fontFamily}`;
-			const text = mainName(st.name);
+			const text = mainName(st.name) + (isAirport(st.name) ? " ✈" : "");
 			const other = otherNames(st.name).join(" / ");
 			ctx.font = mainFont;
 			const tw = ctx.measureText(text).width;
