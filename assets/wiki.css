@@ -215,9 +215,11 @@ input.wide { width: 100%; max-width: 420px; }
 
 img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .swatch { display: inline-block; width: 1em; height: 1em; border: 1px solid #a2a9b1; border-radius: 2px; vertical-align: -.15em; }
-/* loop lines: the way back round the loop, drawn left of the line */
-.route.has-loop { padding-left: 24px; }
-.route li.loop-start::after, .route li.loop-mid::after, .route li.loop-end::after { content: ""; position: absolute; left: -13px; width: 24px; border: 0 solid var(--line); pointer-events: none; }
-.route li.loop-start::after { top: calc(50% - 3px); bottom: 0; border-top-width: 6px; border-left-width: 6px; border-top-left-radius: 16px; }
-.route li.loop-mid::after { top: 0; bottom: 0; border-left-width: 6px; }
-.route li.loop-end::after { top: 0; bottom: calc(50% - 3px); border-bottom-width: 6px; border-left-width: 6px; border-bottom-left-radius: 16px; }
+/* loop lines: the loop drawn as a circle under the route */
+.route li.to-loop::before { bottom: 0; }
+.route-loop { position: relative; max-width: 100%; overflow-x: auto; margin: 0 0 1em; }
+.route-loop .loop-svg { position: absolute; left: 0; top: 0; }
+.route-loop .loop-label { position: absolute; transform: translateY(-50%); font-size: .95rem; line-height: 1.6; }
+.route-loop .loop-label .name { white-space: nowrap; }
+.route-loop .loop-label.left { text-align: right; }
+.route-loop .loop-label .tr { display: inline; }
