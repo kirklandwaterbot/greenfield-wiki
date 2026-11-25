@@ -192,7 +192,7 @@ document.addEventListener("click", e => {
 	const code = btn.parentElement.querySelector(".tp-cmd");
 	if (!code) return;
 	const text = code.textContent.trim();
-	const icon = btn.innerHTML; const done = ok => { btn.classList.add(ok ? "done" : "fail"); btn.title = ok ? "Copied" : "Select the command and copy it"; setTimeout(() => { btn.classList.remove("done", "fail"); btn.title = "Copy the command"; btn.innerHTML = icon; }, 1500); if (ok) btn.innerHTML = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>'; };
+	const icon = btn.innerHTML, title = btn.getAttribute("aria-label") || "Copy"; const done = ok => { btn.classList.add(ok ? "done" : "fail"); btn.title = ok ? "Copied" : "Select it and copy it"; setTimeout(() => { btn.classList.remove("done", "fail"); btn.title = title; btn.innerHTML = icon; }, 1500); if (ok) btn.innerHTML = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>'; };
 	if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => done(true), () => done(false));
 	else {
 		const r = document.createRange(); r.selectNodeContents(code); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
