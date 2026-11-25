@@ -291,3 +291,5 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .tl-svg { display: block; }
 .tl-labels { display: flex; flex-direction: column; justify-content: space-between; font-size: .8rem; line-height: 1.35; min-width: 0; }
 .tl-north { display: inline-flex; align-items: center; gap: 2px; font-size: .72rem; font-weight: 700; color: #202122; }
+.tl-key { display: flex; flex-wrap: wrap; gap: 2px 10px; font-size: .72rem; color: #54595d; padding: 2px 8px 0; }
+.tl-key span { display: inline-flex; align-items: center; gap: 4px; }

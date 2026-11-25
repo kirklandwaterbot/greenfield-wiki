@@ -98,14 +98,16 @@
 				nrm[i * 2] = -dz / l;
 				nrm[i * 2 + 1] = dx / l;
 			}
-			const t = {id: tracks.length, platform: !!(flags & 1), siding: !!(flags & 2), y, lines: lineIdx, pts, nrm, bbox: [minX, minZ, maxX, maxZ], len: 0};
+			// line indices; a negative one, -(i + 1), is a line that only sometimes runs here (a free track at a station)
+			const regular = lineIdx.filter(i => i >= 0), free = lineIdx.filter(i => i < 0).map(i => -i - 1);
+			const t = {id: tracks.length, platform: !!(flags & 1), siding: !!(flags & 2), y, lines: regular, free, pts, nrm, bbox: [minX, minZ, maxX, maxZ], len: 0};
 			for (let i = 2; i < pts.length; i += 2) t.len += Math.hypot(pts[i] - pts[i - 2], pts[i + 1] - pts[i - 1]);
 			tracks.push(t);
 			all[0] = Math.min(all[0], minX);
 			all[1] = Math.min(all[1], minZ);
 			all[2] = Math.max(all[2], maxX);
 			all[3] = Math.max(all[3], maxZ);
-			for (const li of lineIdx) {
+			for (const li of [...regular, ...free]) {
 				const L = lines[li];
 				if (!L) continue;
 				L.tracks++;
@@ -261,7 +263,7 @@
 		const grey = new Path2D(), sidings = new Path2D();
 		let nGrey = 0, nSide = 0;
 		for (const t of visible) {
-			if (t.lines.length) continue;
+			if (t.lines.length || t.free.length) continue;
 			if (t.siding) {
 				if (!opts.sidings) continue;
 				trackPath(sidings, t, 0);
@@ -287,6 +289,38 @@
 			ctx.setLineDash([Math.max(3, w * 2), Math.max(2, w * 1.5)]);
 			ctx.stroke(sidings);
 			ctx.setLineDash([]);
+		}
+
+		// free tracks: lines that only sometimes use the track, dashed in the line's colour
+		const freeByColor = new Map();
+		for (const t of visible) {
+			if (t.lines.length || !t.free.length) continue;
+			const cols = [...new Set(t.free.map(i => dim.lines[i].color))];
+			cols.forEach((c, k) => {
+				const key = (dimmed && !t.free.some(i => i === highlight && dim.lines[i].color === c) ? "d" : "") + c;
+				if (!freeByColor.has(key)) freeByColor.set(key, new Path2D());
+				trackPath(freeByColor.get(key), t, (k - (cols.length - 1) / 2) * w);
+			});
+		}
+		if (freeByColor.size) {
+			const fw = Math.max(1.6, w * 0.8);
+			ctx.setLineDash([Math.max(4, w * 2.2), Math.max(3, w * 1.4)]);
+			ctx.lineCap = "butt";
+			for (const [key, path] of freeByColor) {
+				const c = key[0] === "d" ? key.slice(1) : key;
+				ctx.globalAlpha = key[0] === "d" ? 0.15 : 1;
+				if (needsCasing(c)) {
+					ctx.strokeStyle = T.casing;
+					ctx.lineWidth = fw + 1.5;
+					ctx.stroke(path);
+				}
+				ctx.strokeStyle = c;
+				ctx.lineWidth = fw;
+				ctx.stroke(path);
+			}
+			ctx.setLineDash([]);
+			ctx.lineCap = "round";
+			ctx.globalAlpha = 1;
 		}
 
 		// platform casings (drawn under the colours)
@@ -476,7 +510,7 @@
 		let best = null, bestD = r;
 		for (const id of near(dim.grid, dim.CELL, wx - r, wz - r, wx + r, wz + r)) {
 			const t = dim.tracks[id];
-			if (t.lines.length === 0 && ((t.siding && !opts.sidings) || (!t.siding && !t.platform && !opts.unused))) continue;
+			if (t.lines.length === 0 && t.free.length === 0 && ((t.siding && !opts.sidings) || (!t.siding && !t.platform && !opts.unused))) continue;
 			const p = t.pts;
 			for (let i = 2; i < p.length; i += 2) {
 				const d = segDist(wx, wz, p[i - 2], p[i - 1], p[i], p[i + 1]);
@@ -512,7 +546,9 @@
 		if (obj.pts) {
 			const kind = obj.platform ? "Platform track" : obj.siding ? "Siding" : "Track";
 			html = `<b>${kind}</b> <small>Y ${obj.y} · ${Math.round(obj.len)} blocks</small>` +
-				(obj.lines.length ? `<div class="tip-lines">${obj.lines.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : `<div class="muted">No line runs here</div>`);
+				(obj.lines.length ? `<div class="tip-lines">${obj.lines.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
+				(obj.free.length ? `<div class="tip-lines"><div class="muted">Free track, used sometimes by:</div>${obj.free.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
+				(!obj.lines.length && !obj.free.length ? `<div class="muted">No line runs here</div>` : "");
 		} else {
 			const other = otherNames(obj.name);
 			html = `<b>${esc(mainName(obj.name))}</b>${other.length ? `<div class="muted">${other.map(esc).join(" / ")}</div>` : ""}` +
@@ -623,7 +659,7 @@
 				return;
 			}
 		} else if (obj.lines.length === 1) {
-			setHighlight(highlight === obj.lines[0] ? null : obj.lines[0]);
+			{ const li = obj.lines.length ? obj.lines[0] : obj.free[0]; setHighlight(highlight === li ? null : li); }
 		}
 		hover = obj;
 		showTip(obj, px, py);

@@ -68,3 +68,5 @@ a { color: #3366cc; text-decoration: none; }
 [data-theme="dark"] .dot { border-color: #e8eaed; background: #15181c; }
 [data-theme="dark"] .sw-unused { background: radial-gradient(circle, #8a9099 1.4px, transparent 1.6px) 0 50% / 6px 3px repeat-x; }
 [data-theme="dark"] .sw-siding { background: repeating-linear-gradient(90deg, #6f767e 0 6px, transparent 6px 10px); }
+.sw-free { height: 4px; border-radius: 0; background: repeating-linear-gradient(90deg, #3366cc 0 7px, transparent 7px 11px); }
+.tm-key { display: flex; align-items: center; gap: 4px; }
