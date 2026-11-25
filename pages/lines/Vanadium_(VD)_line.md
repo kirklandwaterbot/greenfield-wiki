@@ -17,15 +17,17 @@ The line's trains are modelled on the '''Seoul Metro 4000 series (fifth generati
 
 ### History
 
-Seoul Subway Line 4 runs from Jinjeop in the north-east through central Seoul and on, as Korail's Gwacheon and Ansan lines, to Oido. The original 4000-series trains of 1993 have been replaced generation by generation, and the newest trains took over from the last of them in 2025. Seoul Metro's trains share the line with Korail's Class 341000.
+Seoul Subway Line 4's 4000-series trains were Seoul's first VVVF trains: the first batch, built by Hyundai Precision in 1993, and the second, by Daewoo Heavy Industries in 1994–1995. No new trains came for 25 years, until Hyundai Rotem built five trains (50 cars) in 2020 for the Jinjeop Line extension; those are owned by the national government. Hyundai Rotem won that order by undercutting the expected winner at about 870 million won a car.
+
+Replacement of the 1990s trains then began. Dawonsys built a fourth batch of 21 trains in 2023–2025, and Woojin Industrial Systems (Woojin Sanjeon) a fifth batch in 2024–2025, with a sixth from Woojin planned for 2027. The newest trains are modelled here.
 
 ### Design and features
 
-Line 4 is unusual: inside Seoul it is powered at 1,500 V DC, but south of Namtaeryeong it switches to Korail's 25 kV 60 Hz AC, and at the same point a flying crossover swaps the trains from right-hand to left-hand running. So the trains that run through must work on both systems. The newest 4000-series trains have stainless-steel bodies, IGBT drives, four pairs of doors per side and digital information screens.
+Line 4 changes from 1,500 V DC inside Seoul to Korail's 25 kV 60 Hz AC on the Gwacheon and Ansan lines, so its trains must run on both. The 2020 Jinjeop batch shares the look of the Line 2 fourth batch, with a streamlined front and full-height windows, and the newer trains all use IGBT inverter drives and regenerative braking with Knorr electrically commanded air brakes. The cabs on the 2020 batch already have an ATO start button in case automatic operation is brought to Line 4. Because Line 4 is so busy, the air conditioning runs all year round.
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Formation</th><td>10 cars</td></tr><tr><th>Electric system</th><td>1,500 V DC and 25 kV 60 Hz AC overhead line</td></tr><tr><th>Car length</th><td>19.5 m (64 ft)</td></tr><tr><th>Width</th><td>3.16 m (10 ft 4 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Traction</th><td>IGBT–VVVF, AC induction motors</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Woojin Industrial Systems (5th batch); Dawonsys (4th); Hyundai Rotem (3rd)</td></tr><tr><th>Built</th><td>2024–2025 (5th batch)</td></tr><tr><th>Formation</th><td>10 cars</td></tr><tr><th>Car length</th><td>19.5 m (64 ft)</td></tr><tr><th>Width</th><td>3.12 m (10 ft 3 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Traction</th><td>VVVF–IGBT</td></tr><tr><th>Braking</th><td>regenerative and Knorr electrically commanded air brakes</td></tr><tr><th>Electric system</th><td>1,500 V DC and 25 kV 60 Hz AC overhead line</td></tr><tr><th>Signalling</th><td>US&amp;S (Hitachi Rail STS) ATC, ATS</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
 
 ### In Transitica
 
@@ -35,4 +37,4 @@ How the line's trains are set up in the game:
 - Car Length: 19.5
 - Platform Length: 90 m
 
-<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Seoul_Subway_Line_4" rel="noopener">Seoul Subway Line 4</a> on Wikipedia.</p>
+<p class="rs-source">Source: <a href="https://namu.wiki/w/%EC%84%9C%EC%9A%B8%EA%B5%90%ED%86%B5%EA%B3%B5%EC%82%AC%204000%ED%98%B8%EB%8C%80%20VVVF%20%EC%A0%84%EB%8F%99%EC%B0%A8" rel="noopener">서울교통공사 4000호대 VVVF 전동차</a> on Namu Wiki (in Korean).</p>

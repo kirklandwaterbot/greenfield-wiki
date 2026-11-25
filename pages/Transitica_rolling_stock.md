@@ -703,7 +703,7 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![Seoul Metro 2000 Series (3rd generation)](/images/Transitica_Seoul_Metro_2000_Series_3rd_generation.jpg)
 
-<p class="rs-summary">Seoul Subway Line 2 is the city's busy circular line, and since 2005 Seoul Metro has been replacing its original 1980s trains with a new generation of 2000-series cars. They have been built in batches: Hyundai Rotem built the first in 2005 and a large second batch in 2007–2008; Dawonsys built 200 cars (20 trains) in 2017–2018; Hyundai Rotem built 214 more in 2019–2020; and Dawonsys added cars in 2020–2022 for the branch lines. <a href="/wiki/Zulu_(ZU)_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">Seoul Subway Line 2, the city's circular line, has been re-equipped since 2005 with VVVF-controlled 2000-series trains, bought in five batches. Rotem (later Hyundai Rotem) built the first in 2005 and a large second batch in 2007–2008. <a href="/wiki/Zulu_(ZU)_line#Rolling_stock">Read more on the line's page.</a></p>
 
 - Cars: 9
 - Car Length: 19.5 m (64 ft)
@@ -991,7 +991,7 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![Seoul Metro 3000 series (second generation, second batch) (Dawonsys)](/images/Transitica_Seoul_Metro_3000_series_second_generation_second_batch_Dawon.jpg)
 
-<p class="rs-summary">Seoul Subway Line 3 runs from Goyang in the north-west through central Seoul to Gangnam and Ogeum. Its old chopper-controlled trains, some of them inherited from Line 4, ran until 2022. <a href="/wiki/Titanium_(TI)_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">Seoul Subway Line 3's VVVF-controlled 3000-series trains came in two batches. Hyundai Rotem built the first, 34 trains, in 2009–2010. <a href="/wiki/Titanium_(TI)_line#Rolling_stock">Read more on the line's page.</a></p>
 
 - Cars: 3
 - Car Length: 19.5 m
@@ -1003,7 +1003,7 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![Seoul Metro 4000 series (fifth generation)](/images/Transitica_Seoul_Metro_4000_series_fifth_generation.jpg)
 
-<p class="rs-summary">Seoul Subway Line 4 runs from Jinjeop in the north-east through central Seoul and on, as Korail's Gwacheon and Ansan lines, to Oido. The original 4000-series trains of 1993 have been replaced generation by generation, and the newest trains took over from the last of them in 2025. <a href="/wiki/Vanadium_(VD)_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">Seoul Subway Line 4's 4000-series trains were Seoul's first VVVF trains: the first batch, built by Hyundai Precision in 1993, and the second, by Daewoo Heavy Industries in 1994–1995. No new trains came for 25 years, until Hyundai Rotem built five trains (50 cars) in 2020 for the Jinjeop Line extension; those are owned by the national government. <a href="/wiki/Vanadium_(VD)_line#Rolling_stock">Read more on the line's page.</a></p>
 
 - Cars: 4
 - Car Length: 19.5
@@ -1015,7 +1015,7 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![Seoul Metro 5000 Series (5th generation)](/images/Transitica_Seoul_Metro_5000_Series_5th_generation.jpg)
 
-<p class="rs-summary">Seoul Subway Line 5 runs east–west across Seoul from Banghwa near Gimpo Airport to Hanam and Macheon. Its 5000-series trains have come in several generations since the line opened in the 1990s; the original trains are retired, and the newest generations, from 2024 onwards, are replacing the older 1990s trains. <a href="/wiki/Chromium_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">Seoul Subway Line 5 has 105 eight-car trains (840 cars) of the 5000 series, bought in six batches. Hyundai Precision built the first two batches in 1994–1996 for the line's opening. <a href="/wiki/Chromium_line#Rolling_stock">Read more on the line's page.</a></p>
 
 - Cars: 4
 - Car Length: 19.5 m
