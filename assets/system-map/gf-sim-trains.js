@@ -5,6 +5,19 @@
 "use strict";
 (() => {
 	let data = null, loading = null;
+	// A repeating schedule's departures can run past the end of its period; folded back in, some land a few seconds
+	// from another train's and would draw two trains on top of each other. In the game the second one only follows
+	// when the line is clear, so keep one train per slot: drop departures closer than 40% of the usual gap (at least 15 s).
+	const spread = siding => {
+		const period = siding.period;
+		const folded = siding.departures.map(d => ((d % period) + period) % period).sort((a, b) => a - b);
+		const minGap = Math.max(15000, 0.4 * period / folded.length);
+		const kept = [];
+		for (const d of folded) if (!kept.length || d - kept[kept.length - 1] >= minGap) kept.push(d);
+		while (kept.length > 1 && kept[0] + period - kept[kept.length - 1] < minGap) kept.pop();
+		return {...siding, departures: kept};
+	};
+
 	const load = () => loading || (loading = Promise.all([
 		fetch("/system-map/api/timetable?dimension=0").then(r => r.ok ? r.json() : null),
 		fetch("/system-map/api/stations-and-routes?dimension=0").then(r => r.ok ? r.json() : null),
@@ -29,7 +42,7 @@
 			s.z = s.zs.length ? s.zs.reduce((a, b) => a + b, 0) / s.zs.length : NaN;
 		}
 		const platforms = new Map(Object.entries(tt.platforms || {}).map(([id, [station, name]]) => [id, {station, name}]));
-		const sidings = (tt.sidings || []).filter(s => s.period > 0 && s.departures && s.departures.length && s.trips && s.trips.length).map(siding => ({
+		const sidings = (tt.sidings || []).filter(s => s.period > 0 && s.departures && s.departures.length && s.trips && s.trips.length).map(spread).map(siding => ({
 			...siding,
 			trips: siding.trips.map(trip => ({route: routes.get(trip.route), stops: trip.stops.map(stop => ({stop, platform: platforms.get(stop[0])})).filter(s => s.platform)}))
 				.filter(trip => trip.route && trip.stops.length > 1),
