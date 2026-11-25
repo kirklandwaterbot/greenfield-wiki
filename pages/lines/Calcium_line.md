@@ -16,10 +16,26 @@ The line's trains are modelled on the '''JR East E231-800 Series''' (see [[Trans
 
 ![JR East E231-800 Series](/images/Transitica_JR_East_E231_800_Series.jpg)
 
-The E231-800 series runs on JR East's Chūō–Sōbu line through onto the Tokyo Metro Tōzai Line, delivered in 2003. Its cars are narrower than other E231s so that they fit the subway's tunnels.
+### History
 
-In Transitica:
+The E231 series was JR East's standard commuter and suburban train of the 2000s, developed from the 209 and E217 series and built by Tokyu Car, Kawasaki and JR East's Niitsu factory. It first carried passengers on 13 March 2000, replaced the 103, 113, 115, 201, 205 and 301 series, and has since been followed by the E235.
+
+The E231-800 subseries was built for through running between the Chūō–Sōbu line and the Tokyo Metro Tōzai Line, which crosses central Tokyo underground. Seven ten-car sets (K1–K7) were delivered between January and May 2003 and entered service on 1 May 2003, replacing the 103 and 301 series. They are kept at Mitaka depot.
+
+### Design and features
+
+The E231 is wider than earlier JR commuter trains (2.95 m against 2.8 m), with stainless-steel bodies, IGBT–VVVF control and regenerative braking. It runs on 1,500 V DC overhead lines and has four pairs of doors per side; some early cars had six pairs to speed up boarding in the rush hour. The -800 sets have narrower 2.8 m bodies to fit the Tōzai Line, emergency doors in the cab ends for tunnel evacuation, and extra power for the subway's gradients, with six powered cars in every ten.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Tokyu Car, JR East Niitsu</td></tr><tr><th>Entered service</th><td>1 May 2003</td></tr><tr><th>Number built</th><td>7 ten-car sets</td></tr><tr><th>Lines (real world)</th><td>Chūō–Sōbu line, Tokyo Metro Tōzai Line</td></tr><tr><th>Width</th><td>2.8 m (9 ft 2 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Car body</th><td>stainless steel</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td></tr><tr><th>Traction</th><td>IGBT–VVVF</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 2
 - Car Length: 20 m (65.6 ft)
 - Platform Length: 30 m (98.4 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/E231_series" rel="noopener">E231 series</a> on Wikipedia.</p>

@@ -20,10 +20,24 @@ The line's trains are modelled on the '''Chiba New Town Railway 9200 Series''' (
 
 ![Chiba New Town Railway 9200 Series](/images/Transitica_Chiba_New_Town_Railway_9200_Series.jpg)
 
-The 9200 series is a train of the Hokusō Line (Chiba New Town Railway), built in 2013. It runs through onto the Keisei, Toei Asakusa and Keikyu lines and is based on Keisei's 3000 series design.
+### History
 
-In Transitica:
+The 9200 series is a single eight-car train owned by the Chiba New Town Railway and run by the Hokuso Railway on the Hokusō Line, which links the Chiba New Town area with Tokyo. It was delivered to Inba depot in February 2013 and entered service on 1 March 2013, replacing the older 9000 series. Like other Hokusō trains it runs through onto the Keisei lines, the Toei Asakusa Line and the Keikyu lines to Haneda Airport.
+
+### Design and features
+
+The 9200 is based on Keisei's 3050 series (a version of the Keisei 3000 series), like the Hokuso 7500 series and the Shin-Keisei N800. It has a stainless-steel body with a steel front, three pairs of doors per side, side-facing bench seats, and Toyo Denki IGBT drives. Six of its eight cars are powered.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Nippon Sharyo</td></tr><tr><th>Built</th><td>2013</td></tr><tr><th>Entered service</th><td>1 March 2013</td></tr><tr><th>Number built</th><td>1 eight-car set</td></tr><tr><th>Formation</th><td>8 cars (6 powered)</td></tr><tr><th>Car length</th><td>18 m (59 ft)</td></tr><tr><th>Doors</th><td>3 pairs per side</td></tr><tr><th>Traction</th><td>Toyo Denki IGBT–VVVF</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 7
 - Car Length: 18 m (59.1 ft)
 - Platform Length: 140 m (459.3 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Chiba_New_Town_Railway_9200_series" rel="noopener">Chiba New Town Railway 9200 series</a> on Wikipedia.</p>

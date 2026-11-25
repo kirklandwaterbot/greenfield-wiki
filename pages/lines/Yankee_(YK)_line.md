@@ -19,10 +19,24 @@ The line's trains are modelled on the '''LA Metro (Hyundai Rotem) HR5000''' (see
 
 ![LA Metro (Hyundai Rotem) HR5000](/images/Transitica_LA_Metro_Hyundai_Rotem_HR5000.jpg)
 
-The HR5000 is a heavy-rail car order for LA Metro's subway built by Hyundai Rotem, intended to add to the subway fleet alongside the HR4000.
+### History
 
-In Transitica:
+The HR5000 is LA Metro's next order of subway cars, from Hyundai Rotem, placed after Metro decided not to buy more HR4000s from CRRC. It covers 182 cars with options for 50 more: 74 will replace the second batch of Breda A650 cars, 108 will serve the D Line subway extension to Westwood (phases 2 and 3), and the options are meant for future subway lines.
+
+### Design and features
+
+The HR5000s will be 75-foot cars run as married pairs on 750 V DC third rail, matching the rest of the B and D line fleet.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Hyundai Rotem</td></tr><tr><th>Status</th><td>on order</td></tr><tr><th>Number ordered</th><td>182 cars, options for 50 more</td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td></tr><tr><th>Formation</th><td>married pairs, run as 4 or 6 cars</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 8
 - Car Length: 22.86 m (75 ft)
 - Platform Length: 181 m (593.8 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Los_Angeles_Metro_Rail_rolling_stock" rel="noopener">Los Angeles Metro Rail rolling stock</a> on Wikipedia.</p>

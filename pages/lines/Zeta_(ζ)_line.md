@@ -16,9 +16,23 @@ The line's trains are modelled on the '''CTA 5000 Series''' (see [[Transitica ro
 
 ![CTA 5000 Series](/images/Transitica_CTA_5000_Series.jpg)
 
-The 5000 series are 'L' cars built by Bombardier for the Chicago Transit Authority between 2009 and 2015. They have AC propulsion with regenerative braking, aisle-facing seats for more standing room, security cameras, and LED signs and automated announcements, and they run on most CTA lines.
+### History
 
-In Transitica:
+The 5000-series was built by Bombardier at Plattsburgh, New York, between 2009 and 2015: 714 cars, the CTA's biggest order since the 2600s. They entered service on the Pink Line on 8 November 2011 and then took over the Green (2013), Yellow (2014), Purple (2015) and Red (2015) lines, replacing the 2200- and 2400-series.
+
+The cars were withdrawn in December 2011 to check wheel parts and returned in May 2012. On 16 November 2023 a Yellow Line train hit a snow-clearing machine near Howard, injuring 23 people.
+
+### Design and features
+
+The 5000s were the CTA's first cars with AC propulsion (Bombardier MITRAC IGBT drives with three-phase induction motors) and regenerative braking. Their most noticeable (and most criticised) feature is that the seats run along the sides facing a wide aisle, with more poles and overhead bars, which raised capacity by 20–30% but cut the number of seats. They also have security cameras and LED signs.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Bombardier (Plattsburgh, New York)</td></tr><tr><th>Built</th><td>2009–2015</td></tr><tr><th>Entered service</th><td>8 November 2011</td></tr><tr><th>Number built</th><td>714 cars</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Weight</th><td>26 t per car</td></tr><tr><th>Capacity</th><td>34 seated, 123 total per car</td></tr><tr><th>Traction</th><td>Bombardier MITRAC IGBT–VVVF, AC motors</td></tr><tr><th>Car length</th><td>14.63 m (48 ft)</td></tr><tr><th>Width</th><td>2.84 m (9 ft 4 in)</td></tr><tr><th>Doors</th><td>2 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 113 km/h (70 mph) design</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 4
 - Car Length: 14.6 m (48 ft)
@@ -29,3 +43,5 @@ In Transitica:
 - Deceleration:
 - Electric system(s): TR, 600 V DC
 - Other Features:
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/5000-series_(CTA)" rel="noopener">5000-series (CTA)</a> on Wikipedia.</p>

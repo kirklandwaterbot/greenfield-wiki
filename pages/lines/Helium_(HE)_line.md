@@ -20,10 +20,24 @@ The line's trains are modelled on the '''Kintetsu (Kinki Sharyo) 8A Series''' (s
 
 ![Kintetsu (Kinki Sharyo) 8A Series](/images/Transitica_Kintetsu_Kinki_Sharyo_8A_Series.jpg)
 
-The 8A series is Kintetsu Railway's newest commuter train, built by Kinki Sharyo and in service since 2024 on the Nara and Kyoto lines. It has seats that switch between forward-facing and side-facing, a space for wheelchairs and pushchairs in every car, security cameras and digital information screens.
+### History
 
-In Transitica:
+The 8A series is Kintetsu Railway's newest commuter train, built by Kinki Sharyo and the first of a planned fleet to replace about 450 Kintetsu cars built in the 1960s. The first set was delivered on 31 May 2024 and it entered service on 7 October 2024 on the Nara, Kyoto, Kashihara and Tenri lines, with dozens more sets built and on order.
+
+### Design and features
+
+The 8A has seats that can turn to face forward or sideways, priority seats at the ends of each car, "Yasashiba" spaces for luggage and pushchairs near the centre doors, and door buttons passengers can press themselves. It has large LCD information screens and LED lighting, an eight-sided front end and a red-and-white livery. Its hybrid silicon-carbide drive is claimed to use about 45% less energy than the trains it replaces.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Kinki Sharyo</td></tr><tr><th>Built</th><td>2024–present</td></tr><tr><th>Entered service</th><td>7 October 2024</td></tr><tr><th>Formation</th><td>4 cars (2 powered)</td></tr><tr><th>Car length</th><td>20.72 m (68 ft)</td></tr><tr><th>Width</th><td>2.80 m (9 ft 2 in)</td></tr><tr><th>Maximum speed</th><td>110 km/h (68 mph)</td></tr><tr><th>Traction</th><td>hybrid SiC VVVF</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 6
 - Car Length: 20.72 m (68 ft)
 - Platform Length: 125 m (410.1 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Kintetsu_8A_series" rel="noopener">Kintetsu 8A series</a> on Wikipedia.</p>

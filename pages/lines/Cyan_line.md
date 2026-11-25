@@ -22,9 +22,23 @@ The line's trains are modelled on the '''LIRR M9''' (see [[Transitica rolling st
 
 ![LIRR M9](/images/Transitica_LIRR_M9.jpg)
 
-The M9 is the Long Island Rail Road's newest electric multiple unit, built by Kawasaki and in service since 2019. The married pairs run on 750 V DC third rail and have digital information screens, USB charging points, accessible toilets and security cameras.
+### History
 
-In Transitica:
+In 2012 the MTA asked for bids for up to 676 M9 cars for the Long Island Rail Road and Metro-North, and in September 2013 Kawasaki won a contract worth nearly $1.8 billion for a base order of 92 LIRR cars plus options. The cars were built at Yonkers, New York, Lincoln, Nebraska and Kobe, Japan, but defects found in testing and later the COVID-19 pandemic pushed the schedule back by years.
+
+The first eight-car M9 train entered service on the Port Jefferson Branch on 11 September 2019. The last of the 202 cars arrived in May 2024. Because they made up less than 5% of the fleet for years, riders called them "unicorns". The M9s replaced the LIRR's last M3s.
+
+### Design and features
+
+The cars run as married pairs. Compared with the M7 they have wider seats, closed-loop armrests like the M8's, power outlets at every row and four to six extra seats per pair. Each car has four 32-inch screens, destination signs that show which car you are in ("Car 1 of 8"), outside speakers, CCTV and positive train control. Flip-up seats are damped so they don't slam. The M9 uses a Mitsubishi hybrid silicon-carbide IGBT drive with eight 205 kW motors per pair.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Kawasaki (Yonkers, New York; Lincoln, Nebraska; Kobe)</td></tr><tr><th>Built</th><td>2017–2024</td></tr><tr><th>Entered service</th><td>11 September 2019</td></tr><tr><th>Number built</th><td>202 cars</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Operator</th><td>Long Island Rail Road</td></tr><tr><th>Traction</th><td>Mitsubishi hybrid SiC-IGBT–VVVF, 8 × 205 kW motors per pair</td></tr><tr><th>Car length</th><td>25.9 m (85 ft)</td></tr><tr><th>Width</th><td>3.25 m (10 ft 8 in)</td></tr><tr><th>Height</th><td>3.95 m (12 ft 11.6 in)</td></tr><tr><th>Maximum speed</th><td>129 km/h (80 mph) in service; 161 km/h (100 mph) design</td></tr><tr><th>Capacity</th><td>101–111 seated per car</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr><tr><th>Signalling</th><td>ATC, pulse-code cab signalling, PTC</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 3
 - Car Length: 25.9 m (85 ft)
@@ -35,3 +49,5 @@ In Transitica:
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 750 V DC
 - Other Features:
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/M9_(railcar)" rel="noopener">M9 (railcar)</a> on Wikipedia.</p>

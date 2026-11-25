@@ -18,9 +18,23 @@ The line's trains are modelled on the '''LIRR M3''' (see [[Transitica rolling st
 
 ![LIRR M3](/images/Transitica_LIRR_M3.jpg)
 
-The M3 is an electric multiple unit built by Budd and General Electric for the Long Island Rail Road in the mid-1980s. The married pairs, powered from 750 V DC third rail, ran for almost 40 years before being replaced by the M9.
+### History
 
-In Transitica:
+The M3 is the last of the Budd Company's Metropolitan family of electric commuter cars, built at Budd's Red Lion plant near Philadelphia with General Electric traction equipment. The Long Island Rail Road received 174 M3s between 1984 and 1986, and Metro-North 142 of its own version, the M3A, in 1984–1985; both entered service in 1984.
+
+For more than three decades the M3s worked alongside the newer M7s. The LIRR has been scrapping them since 2018 as the M9 arrives, and Metro-North, which rebuilt its M3As instead of buying M9s, plans to replace them with the M9A.
+
+### Design and features
+
+The cars run as married pairs, with stainless-steel bodies and fibreglass ends, double-leaf doors at the quarter points of each side, full air conditioning and high-level boarding only. Unlike the AC-motored M7 and M9, each car has four GE DC traction motors of 160 hp. They were built to work with automatic train operation equipment.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Budd Company (Red Lion, Philadelphia); GE electrical equipment</td></tr><tr><th>Built</th><td>1984–1986</td></tr><tr><th>Entered service</th><td>1984</td></tr><tr><th>Number built</th><td>174 M3 (LIRR), 142 M3A (Metro-North)</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Car length</th><td>25.91 m (85 ft)</td></tr><tr><th>Width</th><td>3.20 m (10 ft 6 in)</td></tr><tr><th>Maximum speed</th><td>129 km/h (80 mph) in service; 161 km/h (100 mph) design</td></tr><tr><th>Capacity</th><td>120 seated per car</td></tr><tr><th>Traction</th><td>4 × 160 hp GE DC motors per car</td></tr><tr><th>Electric system</th><td>650–750 V DC third rail</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 3
 - Car Length: 25.9 m (85 ft)
@@ -31,3 +45,5 @@ In Transitica:
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 750 V DC
 - Other Features:
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/M3_(railcar)" rel="noopener">M3 (railcar)</a> on Wikipedia.</p>

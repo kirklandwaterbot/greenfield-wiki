@@ -20,10 +20,24 @@ The line's trains are modelled on the '''Chiba New Town Railway 9800 Series''' (
 
 ![Chiba New Town Railway 9800 Series](/images/Transitica_Chiba_New_Town_Railway_9800_Series.jpg)
 
-The 9800 series is a Hokusō Line (Chiba New Town Railway) train leased from Keisei, a rebuilt Keisei 3700 series, in service on the line since 2017.
+### History
 
-In Transitica:
+The 9800 series is a single eight-car train, set 9808, owned by the Chiba New Town Railway and run by the Hokuso Railway. It is not a new train: it was converted from Keisei 3700 series set 3738, built in the 1990s, to replace the last 9000 series train, which ran for the last time on 20 March 2017. The 9800 entered service the next day, 21 March 2017. It runs on the Hokusō Line and through onto the Keisei, Toei Asakusa and Keikyu lines.
+
+### Design and features
+
+As a former Keisei 3700, the 9800 has a stainless-steel body, three pairs of doors per side, GTO-based VVVF drives and a top speed of 120 km/h. It was repainted in Chiba New Town Railway colours. The Hokuso Railway's own 7300 series are similar conversions.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Nippon Sharyo, Tokyu Car (as Keisei 3700 series)</td></tr><tr><th>Built</th><td>1991–2001 (as Keisei 3700); converted 2017</td></tr><tr><th>Entered service</th><td>21 March 2017</td></tr><tr><th>Number built</th><td>1 eight-car set</td></tr><tr><th>Formation</th><td>8 cars (6 powered)</td></tr><tr><th>Car length</th><td>18 m (59 ft)</td></tr><tr><th>Doors</th><td>3 pairs per side</td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td></tr><tr><th>Traction</th><td>GTO–VVVF</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 7
 - Car Length: 18 m (59.1 ft)
 - Platform Length: 140 m (459.3 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Chiba_New_Town_Railway_9800_series" rel="noopener">Chiba New Town Railway 9800 series</a> on Wikipedia.</p>

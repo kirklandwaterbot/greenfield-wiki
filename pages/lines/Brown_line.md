@@ -20,9 +20,23 @@ The line's trains are modelled on the '''LIRR (Bombardier) M7''' (see [[Transiti
 
 ![LIRR (Bombardier) M7](/images/Transitica_LIRR_Bombardier_M7.jpg)
 
-The M7 is an electric multiple unit built by Bombardier for the Long Island Rail Road between 2002 and 2007. Running on 750 V DC third rail in married pairs, the cars introduced automated announcements, electronic signs and accessible toilets to the LIRR and replaced its oldest electric cars.
+### History
 
-In Transitica:
+Bombardier won a contract for 836 M7 cars for the Long Island Rail Road in late 1999, and Metro-North then ordered 336 of its own version, the M7A, making 1,172 cars in all. They were built at La Pocatière, Quebec and Plattsburgh, New York, and replaced the last of the 1960s–70s M1 cars on both railroads and Metro-North's ACMU cars.
+
+The LIRR's M7s entered service on the Long Beach Branch on 30 October 2002, and Metro-North's first M7A ran in April 2004; all were delivered by early 2007. Early problems included too much sway, armrests that tore clothing, and in autumn 2006 wheel flats from leaves on the line that took nearly two-thirds of Metro-North's fleet out of service for a time. By 2007 the M7 had the best reliability of any LIRR car.
+
+### Design and features
+
+The cars run as married pairs, and each car has a full driving cab. Odd-numbered B cars have a large wheelchair-accessible toilet with room for an attendant or a service animal, which takes some seats away. Riders complained about the number and width of the seats, and Metro-North's feedback shaped the later M8. The cars use Mitsubishi IGBT–VVVF drives with eight 200 kW AC motors per pair and regenerative braking. The LIRR's M7 has a black front with a yellow stripe and lit number boards, and its third-rail shoes are made for the LIRR's over-running third rail, so it cannot run on Metro-North.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Bombardier (La Pocatière, Quebec; Plattsburgh, New York)</td></tr><tr><th>Built</th><td>1999–2006</td></tr><tr><th>Entered service</th><td>30 October 2002</td></tr><tr><th>Number built</th><td>836 cars (M7)</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Operator</th><td>Long Island Rail Road</td></tr><tr><th>Car length</th><td>25.91 m (85 ft)</td></tr><tr><th>Width</th><td>3.20 m (10 ft 6 in)</td></tr><tr><th>Height</th><td>4.04 m (13 ft 3 in)</td></tr><tr><th>Maximum speed</th><td>129 km/h (80 mph) in service; 161 km/h (100 mph) design</td></tr><tr><th>Weight</th><td>56.8–58.2 t per car</td></tr><tr><th>Capacity</th><td>101–110 seated per car</td></tr><tr><th>Traction</th><td>Mitsubishi IGBT–VVVF, 8 × 200 kW AC motors per pair</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr><tr><th>Signalling</th><td>ATC, pulse-code cab signalling</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 3
 - Car Length: 25.9 m (85 ft)
@@ -33,3 +47,5 @@ In Transitica:
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 750 V DC
 - Other Features:
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/M7_(railcar)" rel="noopener">M7 (railcar)</a> on Wikipedia.</p>

@@ -21,10 +21,26 @@ The line's trains are modelled on the '''MBTA (CRRC) Red Line 1900-series''' (se
 
 ![MBTA (CRRC) Red Line 1900-series](/images/Transitica_MBTA_CRRC_Red_Line_1900_series.jpg)
 
-The 1900-series are new Red Line cars built by CRRC MA in Springfield, Massachusetts, in service since 2020. Like the new Orange Line cars they have wider doors, more standing room, digital information screens and security cameras, and they are replacing the Red Line's oldest cars.
+### History
 
-In Transitica:
+The 1900-series are the Red Line's new cars, built by CRRC at a new factory in Springfield, Massachusetts, on the site of the old New England Westinghouse works. The MBTA ordered 132 cars in 2014 and 120 more in December 2016, for 252 in all, to replace both the 1969–70 Pullman cars and the 1987–88 UTDC cars. The first train entered service on 30 December 2020.
+
+The order has been badly delayed. The new cars were withdrawn in March 2021 after an Orange Line derailment and again in June 2022 after a battery failure, and COVID-19, staffing and supply problems have pushed completion from 2024 to 2027.
+
+### Design and features
+
+Each car holds about 15 more riders than the cars it replaces, with four wheelchair spaces, wider doors (built so a wheelchair can still get through if one door panel fails), on-board video surveillance and modern information displays. They run as married pairs in six-car trains.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>CRRC MA (Springfield, Massachusetts)</td></tr><tr><th>Delivered</th><td>2020–2027 (planned)</td></tr><tr><th>Entered service</th><td>30 December 2020</td></tr><tr><th>Number ordered</th><td>252 cars</td></tr><tr><th>Formation</th><td>married pairs, run as 6 cars</td></tr><tr><th>Car length</th><td>about 21.3 m (69 ft 10 in)</td></tr><tr><th>Traction</th><td>IGBT–VVVF, AC motors</td></tr><tr><th>Width</th><td>about 3.05 m (10 ft)</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 8
 - Car Length: 21.28 m (69.8 ft)
 - Platform Length: 90.5 m (296.9 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Red_Line_(MBTA)" rel="noopener">Red Line (MBTA)</a> on Wikipedia.</p>

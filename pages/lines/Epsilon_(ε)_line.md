@@ -20,10 +20,26 @@ The line's trains are modelled on the '''CTA (Boeing-Vertol) 2400 Series''' (see
 
 ![CTA (Boeing-Vertol) 2400 Series](/images/Transitica_CTA_Boeing_Vertol_2400_Series.jpg)
 
-The 2400 series were 'L' cars built by Boeing-Vertol for the Chicago Transit Authority in 1976–1978. The stainless-steel cars ran in married pairs on most of the system until they were retired in the 2010s.
+### History
 
-In Transitica:
+The 2400-series were 200 'L' cars built by Boeing-Vertol at Ridley Park, Pennsylvania, between 1976 and 1979, with body shells from Sorefame in Portugal. They entered service in 1976 and ran on the Lake/Dan Ryan, West–Northwest, Ravenswood and Howard–Englewood routes. They were the third series of the CTA's "High Performance" family.
+
+The 2400s were retired from passenger service on 31 October 2014, replaced by the 5000-series. Fifteen cars were kept for preservation, and 24 were used as work cars until 2023.
+
+### Design and features
+
+They were the first Chicago 'L' cars since 1914 with sliding doors instead of folding "blinker" doors, and their wider doorways let wheelchair users on board. They had smooth steel sides and fibreglass ends, and ran as married pairs with four GE DC motors per car.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Boeing-Vertol (Ridley Park, Pennsylvania); shells by Sorefame</td></tr><tr><th>Built</th><td>1976–1979</td></tr><tr><th>Entered service</th><td>1976</td></tr><tr><th>Retired</th><td>31 October 2014</td></tr><tr><th>Number built</th><td>200 cars</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Weight</th><td>24.6 t per car</td></tr><tr><th>Capacity</th><td>43–45 seated per car</td></tr><tr><th>Traction</th><td>4 × GE 1262A1 DC motors, 440 hp per car</td></tr><tr><th>Car length</th><td>14.63 m (48 ft)</td></tr><tr><th>Width</th><td>2.84 m (9 ft 4 in)</td></tr><tr><th>Doors</th><td>2 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 113 km/h (70 mph) design</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 4
 - Car Length: 14.6 m (48 ft)
 - Platform Length: 60 m (197 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/2400-series_(CTA)" rel="noopener">2400-series (CTA)</a> on Wikipedia.</p>

@@ -20,9 +20,23 @@ The line's trains are modelled on the '''CTA 2600 Series''' (see [[Transitica ro
 
 ![CTA 2600 Series](/images/Transitica_CTA_2600_Series.jpg)
 
-The 2600 series were Budd-built 'L' cars delivered to the Chicago Transit Authority between 1981 and 1987. The stainless-steel married pairs were rebuilt in the 1990s and 2000s and served most of the system for decades.
+### History
 
-In Transitica:
+The 2600-series is the largest series of cars the Chicago Transit Authority has owned: 600 cars built by the Budd Company at its Red Lion plant in Philadelphia between 1981 and 1987, the last cars Budd built for Chicago. They entered service in 1981 and have run on almost every 'L' line.
+
+Alstom rebuilt the whole fleet at Hornell, New York, between 1999 and 2002. More than 400 are still in service on the Blue, Brown and Orange lines, and they are now being replaced by the 7000-series.
+
+### Design and features
+
+The 2600s are the fourth series of the CTA's "High Performance" family. They run as married pairs, with stainless-steel bodies, fibreglass ends and two doors on each side. Each car has four GE DC motors (440 hp in all), with regenerative and disc brakes, and they take power from a third rail by contact shoes.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Budd Company (Red Lion, Philadelphia)</td></tr><tr><th>Built</th><td>1981–1987</td></tr><tr><th>Entered service</th><td>1981</td></tr><tr><th>Rebuilt</th><td>1999–2002 by Alstom (Hornell, New York)</td></tr><tr><th>Number built</th><td>600 cars</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Weight</th><td>24.6 t per car</td></tr><tr><th>Capacity</th><td>45–46 seated per car</td></tr><tr><th>Traction</th><td>4 × GE 1262A1 DC motors, 440 hp per car</td></tr><tr><th>Car length</th><td>14.63 m (48 ft)</td></tr><tr><th>Width</th><td>2.84 m (9 ft 4 in)</td></tr><tr><th>Doors</th><td>2 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 113 km/h (70 mph) design</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 4
 - Car Length: 14.6 m (48 ft)
@@ -32,3 +46,5 @@ In Transitica:
 - Acceleration: 1.2 m/s²
 - Deceleration: 1.3 m/s²
 - Electric system(s): TR, 600 V DC
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/2600-series_(CTA)" rel="noopener">2600-series (CTA)</a> on Wikipedia.</p>

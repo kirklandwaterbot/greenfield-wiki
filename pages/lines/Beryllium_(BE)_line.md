@@ -16,10 +16,24 @@ The line's trains are modelled on the '''Nagoya (Hitachi, Nippon Sharyo) Municip
 
 ![Nagoya (Hitachi, Nippon Sharyo) Municipal Subway N3000 Series](/images/Transitica_Nagoya_Hitachi_Nippon_Sharyo_Municipal_Subway_N3000_Series.jpg)
 
-The N3000 series runs on the Nagoya Municipal Subway's Tsurumai Line and through onto Meitetsu lines, built by Nippon Sharyo and Hitachi and in service since 2012. The cars have VVVF inverter control with permanent-magnet motors on later batches and LCD passenger information screens.
+### History
 
-In Transitica:
+The N3000 series runs on the Nagoya Municipal Subway's Tsurumai Line, which runs through to Meitetsu's Inuyama and Toyota lines at either end. Sixteen six-car sets were built between 2011 and 2022: the first, N3101, by Hitachi with an aluminium body, and the rest by Nippon Sharyo in stainless steel. They entered service on 16 March 2012 and replaced the line's 3000 series.
+
+### Design and features
+
+Each six-car set has three powered and three trailer cars, with Toyo Denki IGBT drives and twelve 170 kW motors. Inside there are blue seats with red priority seats, fabric with a pattern based on Arimatsu tie-dyeing (a craft of the Nagoya area), and four 17-inch LCD screens in every car.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Hitachi (first set), Nippon Sharyo</td></tr><tr><th>Built</th><td>2011–2022</td></tr><tr><th>Entered service</th><td>16 March 2012</td></tr><tr><th>Number built</th><td>16 six-car sets (96 cars)</td></tr><tr><th>Formation</th><td>6 cars (3 powered)</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td></tr><tr><th>Width</th><td>2.75 m (9 ft 0 in)</td></tr><tr><th>Maximum speed</th><td>100 km/h (62 mph) in service; 120 km/h design</td></tr><tr><th>Traction</th><td>Toyo Denki IGBT–VVVF, 12 × 170 kW per set</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 4
 - Car Length: 20 m (65.6 ft)
 - Platform Length: 92 m (301.8 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Nagoya_Municipal_Subway_N3000_series" rel="noopener">Nagoya Municipal Subway N3000 series</a> on Wikipedia.</p>

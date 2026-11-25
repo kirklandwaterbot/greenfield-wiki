@@ -18,10 +18,26 @@ The line's trains are modelled on the '''WMATA (Alstom) 6000 Series''' (see [[Tr
 
 ![WMATA (Alstom) 6000 Series](/images/Transitica_WMATA_Alstom_6000_Series.jpg)
 
-The 6000 series are Washington Metro cars built by Alstom between 2006 and 2008. They have AC propulsion, LED signs and automated announcements, and run in married pairs across the system.
+### History
 
-In Transitica:
+The 6000-series is a fleet of 184 Washington Metro cars built by Alstom, with body shells made in Barcelona and assembly in Hornell, New York, between 2005 and 2008. They were bought to enlarge the fleet for rising ridership and new lines, and entered service on the Green Line on 3 October 2006.
+
+On 9 October and 24 November 2020, couplers failed on Red Line 6000-series trains and the trains came apart, so the whole fleet was taken out of service until September 2021, returning fully by 2022. Earlier there had been a Silver Line separation in 2018 and a yard derailment in 2013. The cars may be replaced by an option on the Hitachi-built 8000-series.
+
+### Design and features
+
+The 6000s have AC propulsion, 64 seats per car with more standing room than older cars, four LED next-stop signs inside each car, intercoms by the centre doors, lights that show when the brakes are applied, and stainless-steel grab bars. They run as married pairs.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Alstom (shells from Barcelona; assembly in Hornell, New York)</td></tr><tr><th>Built</th><td>2005–2008</td></tr><tr><th>Entered service</th><td>3 October 2006</td></tr><tr><th>Number built</th><td>184 cars</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Capacity</th><td>64 seated per car</td></tr><tr><th>Traction</th><td>IGBT–VVVF, AC motors</td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td></tr><tr><th>Width</th><td>3.09 m (10 ft 1.75 in)</td></tr><tr><th>Doors</th><td>3 per side</td></tr><tr><th>Maximum speed</th><td>121 km/h (75 mph)</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr><tr><th>Track gauge</th><td>1,429 mm (4 ft 8¼ in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 2
 - Car Length: 22.86 m (75 ft)
 - Platform Length: 47 m (154.2 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Washington_Metro_rolling_stock" rel="noopener">Washington Metro rolling stock</a> on Wikipedia.</p>

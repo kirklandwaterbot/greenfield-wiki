@@ -2,7 +2,7 @@
 infobox:
   Operator: "[[Massachusetts Bay Transit Authority]]"
   Division: "MBTA Heavy Rail (subway)"
-  Rolling stock: "MBTA (CRRC) Orange Line 1300-series"
+  Rolling stock: "MBTA (CRRC) Orange Line 1400-series"
 ---
 {{route}}
 
@@ -19,14 +19,30 @@ Sayama South (佐山南) has since been renamed [[Sayama-Minami]].
 
 ## Rolling stock
 
-The line's trains are modelled on the '''MBTA (CRRC) Orange Line 1300-series''' (see [[Transitica rolling stock]]).
+The line's trains are modelled on the '''MBTA (CRRC) Orange Line 1400-series''' (see [[Transitica rolling stock]]).
 
-![MBTA (CRRC) Orange Line 1300-series](/images/Transitica_MBTA_CRRC_Orange_Line_1300_series.jpg)
+![MBTA (CRRC) Orange Line 1400-series](/images/Transitica_MBTA_CRRC_Orange_Line_1300_series.jpg)
 
-The 1300-series (the 'new Orange Line cars') were built by CRRC MA at a plant in Springfield, Massachusetts, and entered service in 2019. They have wider doors, more standing room, digital information screens, security cameras and LED lighting, and they replaced the Orange Line's entire 1980s fleet.
+### History
 
-In Transitica:
+The MBTA's new Orange Line cars (numbered in the 1400-series) were ordered from CNR, now part of CRRC, on 22 October 2014: 152 cars for $566.6 million, built at a new factory in Springfield, Massachusetts. They replaced the whole fleet of Hawker Siddeley 01200-series cars of 1981, nicknamed the "Orange Blossoms". The first car entered service on 14 August 2019.
+
+The new cars were pulled from service after a derailment on 16 March 2021 (caused partly by faulty side bearer pads), and again in 2022 over a wrongly fitted brake bolt, a battery failure and power cables arcing to the axles. During the month-long closure of the whole Orange Line in August–September 2022 more new cars were brought in, and by 2023 they were going about 114,000 miles between failures. About 150 are now in service.
+
+### Design and features
+
+The new cars run as six-car trains with three pairs of doors per side, more room for wheelchairs and pushchairs, LED lighting, digital maps and screens, and security cameras.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>CRRC MA (Springfield, Massachusetts)</td></tr><tr><th>Entered service</th><td>14 August 2019</td></tr><tr><th>Number built</th><td>152 cars</td></tr><tr><th>Formation</th><td>6 cars</td></tr><tr><th>Car length</th><td>19.8 m (65 ft)</td></tr><tr><th>Width</th><td>2.82 m (9 ft 3 in)</td></tr><tr><th>Doors</th><td>3 pairs per side</td></tr><tr><th>Traction</th><td>IGBT–VVVF, AC motors</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 6
 - Car Length: 20 m (65.6 ft)
 - Platform Length: 121 m (397 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Orange_Line_(MBTA)" rel="noopener">Orange Line (MBTA)</a> on Wikipedia.</p>

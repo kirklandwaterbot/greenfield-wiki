@@ -433,3 +433,7 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .ib-station .ibs-walk-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
 .ib-station .ibs-walk-dist { white-space: nowrap; color: var(--muted); font-size: .85em; font-weight: 400; }
 .ib-station tr.ibs-walk + tr.ibs-walk td { border-top: 1px solid var(--border-light); }
+/* rolling stock sections */
+.rs-specs th { text-align: left; white-space: nowrap; }
+.rs-specs tr:first-child th { text-align: center; }
+.rs-source { color: var(--muted); font-size: .85rem; font-style: italic; }

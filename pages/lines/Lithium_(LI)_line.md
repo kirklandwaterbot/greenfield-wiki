@@ -20,10 +20,24 @@ The line's trains are modelled on the '''JR West (Kawasaki) 323 Series''' (see [
 
 ![JR West (Kawasaki) 323 Series](/images/Transitica_JR_West_Kawasaki_323_Series.jpg)
 
-The 323 series is JR West's train for the Osaka Loop Line, built by Kawasaki and in service since 2016. Its cars have three wide doors per side (instead of four) so that they line up with platform gates, plus digital information screens and security cameras.
+### History
 
-In Transitica:
+The 323 series is JR West's train for the Osaka Loop Line, the circular line around central Osaka, and the Sakurajima Line to Universal Studios Japan. Kawasaki and Kinki Sharyo built 22 eight-car sets (176 cars) between 2016 and 2019. The first entered service on 24 December 2016, and they replaced the orange 103 and 201 series that had worked the loop for decades.
+
+### Design and features
+
+The 323 series has three pairs of wide doors per side instead of the four on older commuter trains, so the doors line up with the platform screen doors JR West is installing, and in time with other JR West trains. All eight cars are powered, using silicon-carbide MOSFET drives. The bodies are stainless steel with orange bands, the loop line's colour, and inside there is LED lighting, Wi-Fi, information screens in four languages and a women-only car.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Kawasaki, Kinki Sharyo</td></tr><tr><th>Built</th><td>2016–2019</td></tr><tr><th>Entered service</th><td>24 December 2016</td></tr><tr><th>Number built</th><td>22 eight-car sets (176 cars)</td></tr><tr><th>Formation</th><td>8 cars, all powered</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td></tr><tr><th>Doors</th><td>3 pairs per side</td></tr><tr><th>Maximum speed</th><td>100 km/h (62 mph)</td></tr><tr><th>Traction</th><td>SiC-MOSFET VVVF</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 15
 - Car Length: 20 m (65.6 ft)
 - Platform Length: 300 m (974.3 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/323_series" rel="noopener">323 series</a> on Wikipedia.</p>

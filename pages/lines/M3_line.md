@@ -19,10 +19,24 @@ The line's trains are modelled on the '''Vancouver Skytrain (Bombardier) ART Mar
 
 ![Vancouver Skytrain (Bombardier) ART Mark II (2nd generation)](/images/Transitica_Vancouver_Skytrain_Bombardier_ART_Mark_II_2nd_generation.jpg)
 
-The Mark II is the second generation of Bombardier's Advanced Rapid Transit cars, delivered to Vancouver's SkyTrain from 2000. The two-car units are fully driverless and are driven by linear induction motors, which push the train along a reaction rail between the running rails.
+### History
 
-In Transitica:
+The Mark II (Bombardier's ART 200) was the second generation of SkyTrain cars, ordered for the opening of the Millennium Line in 2002, with 48 more cars ordered in 2009 to add capacity before the Canada Line and the 2010 Winter Olympics. They run on both the Expo and Millennium lines.
+
+### Design and features
+
+Mark II cars come as permanently coupled, articulated pairs about 33.4 m long, so passengers can walk between the two cars. They run as four-car trains on the Expo Line and two-car trains on the Millennium Line, without drivers, using linear induction motors.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Bombardier</td></tr><tr><th>Built</th><td>2000–2002, 2009–2010</td></tr><tr><th>Entered service</th><td>2002</td></tr><tr><th>Formation</th><td>articulated married pairs, run as 2 or 4 cars</td></tr><tr><th>Car length</th><td>about 16.7 m (54 ft 9 in); pair 33.4 m</td></tr><tr><th>Traction</th><td>linear induction motors</td></tr><tr><th>Electric system</th><td>650 V DC power rail</td></tr><tr><th>Operation</th><td>driverless (automated)</td></tr><tr><th>Maximum speed</th><td>80 km/h (50 mph)</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 2
 - Car Length: 17.35 m (56.9 ft)
 - Platform Length: 40 m (131.2 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Bombardier_Advanced_Rapid_Transit" rel="noopener">Bombardier Advanced Rapid Transit</a> on Wikipedia.</p>

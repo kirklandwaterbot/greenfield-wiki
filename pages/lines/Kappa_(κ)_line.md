@@ -17,10 +17,26 @@ The line's trains are modelled on the '''E231-900 Series''' (see [[Transitica ro
 
 ![E231-900 Series](/images/Transitica_E231_900_Series.jpg)
 
-The E231-900 series is the prototype E231 train, built in 1998 (first as the 209-950 series) and used to test the design before the main order.
+### History
 
-In Transitica:
+The E231 series was JR East's standard commuter and suburban train of the 2000s, developed from the 209 and E217 series and built by Tokyu Car, Kawasaki and JR East's Niitsu factory. It first carried passengers on 13 March 2000, replaced the 103, 113, 115, 201, 205 and 301 series, and has since been followed by the E235.
+
+The E231-900 is the E231's prototype, built jointly by Tokyu Car and JR East's Niitsu factory in October 1998 as the 209-950 series to try out the design on the Chūō–Sōbu line. It was renamed E231-900 in June 2000 when the production trains arrived, and ran on the Chūō–Sōbu line until February 2020. It was then refurbished, shortened to eight cars and moved to the Musashino and Keiyō lines as set MU1 in July 2020.
+
+### Design and features
+
+The E231 is wider than earlier JR commuter trains (2.95 m against 2.8 m), with stainless-steel bodies, IGBT–VVVF control and regenerative braking. It runs on 1,500 V DC overhead lines and has four pairs of doors per side; some early cars had six pairs to speed up boarding in the rush hour.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Tokyu Car, JR East Niitsu</td></tr><tr><th>Built</th><td>1998</td></tr><tr><th>Entered service</th><td>December 1998</td></tr><tr><th>Number built</th><td>1 set (10 cars, now 8)</td></tr><tr><th>Lines (real world)</th><td>Chūō–Sōbu, later Musashino and Keiyō lines</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Car body</th><td>stainless steel</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td></tr><tr><th>Traction</th><td>IGBT–VVVF</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 3
 - Car Length: 20 m (65.6 ft)
 - Platform Length: 60 m (197 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/E231_series" rel="noopener">E231 series</a> on Wikipedia.</p>

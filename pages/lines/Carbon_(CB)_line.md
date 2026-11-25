@@ -18,10 +18,26 @@ The line's trains are modelled on the '''London Underground (Siemens) 2024 Stock
 
 ![London Underground (Siemens) 2024 Stock](/images/Transitica_London_Underground_Siemens_2024_Stock.jpg)
 
-The 2024 Stock is London Underground's new Piccadilly line train, built by Siemens Mobility (partly at a new factory in Goole) from its Inspiro London design. The trains are walk-through from end to end, have air-cooling, wider doors and digital information screens, and are being introduced on the Piccadilly line in the mid-2020s.
+### History
 
-In Transitica:
+The 2024 Stock is the new train for London Underground's Piccadilly line, part of the "New Tube for London" programme. Siemens Mobility was chosen in June 2018 and signed a £1.5 billion contract that November for 94 nine-car trains, with options for up to 250 trains so the same design can later go to the Bakerloo, Central and Waterloo & City lines. The trains are built in Vienna and at a new Siemens factory in Goole, Yorkshire, which is expected to make about 80% of them.
+
+Testing began in Germany in mid-2023 and the first train reached London on 15 October 2024. The trains are due to carry passengers between December 2026 and June 2027, replacing the 1973 Stock, and will be kept at Cockfosters and Northfields depots.
+
+### Design and features
+
+The 2024 Stock is walk-through from end to end, with open gangways between the cars and wider double doors throughout, which gives about 10% more space than the trains it replaces. It is the first deep-level tube train with air conditioning, a long-standing problem on the Underground's hot tunnels. The bodies are lightweight aluminium, with regenerative braking and LED lighting, and each train has four wheelchair spaces. The trains are designed so they could run without a driver once the line is resignalled.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Siemens Mobility (Goole, England; Vienna, Austria)</td></tr><tr><th>Built</th><td>2021–present</td></tr><tr><th>Entered service</th><td>December 2026 – June 2027 (planned)</td></tr><tr><th>Number ordered</th><td>94 nine-car trains</td></tr><tr><th>Formation</th><td>9 cars, open gangways</td></tr><tr><th>Train length</th><td>113.6 m (372 ft 10 in)</td></tr><tr><th>Width</th><td>2.67 m (8 ft 9 in)</td></tr><tr><th>Maximum speed</th><td>100 km/h (62 mph)</td></tr><tr><th>Capacity</th><td>1,042 per train (256 seated)</td></tr><tr><th>Traction</th><td>Siemens IGBT–VVVF, 16 motors, 2,496 kW per train</td></tr><tr><th>Electric system</th><td>630 V or 750 V DC fourth rail</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 4
 - Car Length: 12.63 m (41.4ft)
 - Platform Length: 60 m (131.2 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/London_Underground_2024_Stock" rel="noopener">London Underground 2024 Stock</a> on Wikipedia.</p>

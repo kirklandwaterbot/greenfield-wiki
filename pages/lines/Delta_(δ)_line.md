@@ -22,10 +22,26 @@ The line's trains are modelled on the '''CTA (Morrison-Knudsen) 3200 Series''' (
 
 ![CTA (Morrison-Knudsen) 3200 Series](/images/Transitica_CTA_Morrison_Knudsen_3200_Series.jpg)
 
-The 3200 series are 'L' cars built by Morrison-Knudsen for the Chicago Transit Authority in 1992–1994. They run in married pairs, have DC propulsion and electronic destination signs, and have spent most of their lives on the Brown, Orange and Purple lines.
+### History
 
-In Transitica:
+The 3200-series are 257 'L' cars built by Morrison-Knudsen at Hornell, New York, between 1992 and 1994, with body shells made by Mafersa in Brazil. The first order was bought to open the Orange Line to Midway Airport in October 1993. They are the last of the CTA's "High Performance" family and today run on the Blue and Brown lines.
+
+The CTA rebuilt the cars at its Skokie Shops between 2015 and 2018, adding LED destination signs and new air conditioning and overhauling the propulsion, door motors, wheels and axles. They are to be replaced by options on the 7000-series order.
+
+### Design and features
+
+The 3200s run as married pairs, with fluted stainless-steel sides, fibreglass ends and microprocessor controls. They keep the older DC propulsion with four GE motors per car, and have hopper windows that can be opened if the air conditioning fails.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Morrison-Knudsen (Hornell, New York); shells by Mafersa</td></tr><tr><th>Built</th><td>1992–1994</td></tr><tr><th>Entered service</th><td>1992</td></tr><tr><th>Rebuilt</th><td>2015–2018 (Skokie Shops)</td></tr><tr><th>Number built</th><td>257 cars</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Weight</th><td>24.6 t per car</td></tr><tr><th>Capacity</th><td>39 seated per car</td></tr><tr><th>Traction</th><td>4 × GE 1262A4 DC motors, 440 hp per car</td></tr><tr><th>Car length</th><td>14.63 m (48 ft)</td></tr><tr><th>Width</th><td>2.84 m (9 ft 4 in)</td></tr><tr><th>Doors</th><td>2 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 113 km/h (70 mph) design</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 4
 - Car Length: 14.6 m (48 ft)
 - Platform Length: 60 m (197 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/3200-series_(CTA)" rel="noopener">3200-series (CTA)</a> on Wikipedia.</p>

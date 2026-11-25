@@ -23,9 +23,27 @@ The line's trains are modelled on the '''MTA R211A''' (see [[Transitica rolling 
 
 ![MTA R211A](/images/Transitica_MTA_R211A.jpg)
 
-The R211A is the main version of the R211 order for the New York City Subway's B Division, built by Kawasaki Rail Car and in service since 2023. The cars have 58-inch-wide doors to speed up boarding, full-colour digital route maps and information screens, interior security cameras, and equipment for CBTC signalling. They are replacing the R46 fleet.
+### History
 
-In Transitica:
+The R211 is New York City Transit's newest subway car for the lettered B Division lines. Planning began in 2011, and Kawasaki won the contract in January 2018 (Bombardier was barred from bidding after its R179 delays). The base order was 535 cars: 440 R211A, 20 R211T and 75 R211S. Options added 640 more R211As in 2022 and another 355 R211As and 80 R211Ts in 2024, for a total of 1,610 cars. The A and T cars are assembled at Kawasaki's plant in Lincoln, Nebraska and the S cars in Yonkers, New York. Deliveries were slowed by COVID-19 supply problems and labour issues at the Nebraska plant.
+
+The R211s are replacing the R46s and some R68s on the subway, and all of the Staten Island Railway's R44s (gone by September 2025). Because an R211 is 60 feet long and an R46 75 feet, it takes about 940 R211s to replace the 752 R46s.
+
+The R211A is the main version of the order. Its first test train arrived in June 2021; it began a 30-day acceptance test on the A on 10 March 2023 and entered full service on 29 June 2023. R211As now run on the A, B, C and the Rockaway Park Shuttle, among others, from Pitkin and Coney Island yards.
+
+### Design and features
+
+Each car has eight sets of 58-inch doors, eight inches wider than the usual 50-inch doors, which the MTA expects to cut station stops by a quarter or more. Lights around each doorway turn green when the doors open and red when they close. Inside, Antenna Design gave the cars blue seats facing into the car, yellow flip seats at the wheelchair spaces and gold priority seats, with white walls and ceilings. Each car has 28 screens for maps, next-stop information and adverts, plus security cameras. Outside, they have a blue front with large windows, LED headlights and LED route signs on the ends and sides.
+
+The cars use Alstom OPTONIX IGBT–VVVF propulsion, and an on-board computer watches systems like the brakes and doors. R211As are equipped for communications-based train control (CBTC).
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Kawasaki (Lincoln, Nebraska)</td></tr><tr><th>Built</th><td>2021–present</td></tr><tr><th>Entered service</th><td>10 March 2023</td></tr><tr><th>Number ordered</th><td>1,435 R211A (1,610 R211 in total)</td></tr><tr><th>Formation</th><td>five-car sets</td></tr><tr><th>Car length</th><td>18.35 m (60 ft 2.5 in)</td></tr><tr><th>Width</th><td>3.05 m (10 ft)</td></tr><tr><th>Height</th><td>3.66 m (12 ft)</td></tr><tr><th>Doors</th><td>8 × 58 in (1.47 m) per car, 4 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 110 km/h (66 mph) design</td></tr><tr><th>Weight</th><td>about 37 t per car</td></tr><tr><th>Capacity</th><td>30 seated, 210 standing per car</td></tr><tr><th>Traction</th><td>Alstom OPTONIX IGBT–VVVF, AC induction motors</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr><tr><th>Signalling</th><td>CBTC</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 3
 - Car Length: 18.3 m (60 ft)
@@ -36,3 +54,5 @@ In Transitica:
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 600 V DC
 - Other Features: FCSD, CBTC, flip seats, security cameras, digital ads, digital customer info displays, USB ports, FDD
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/R211_(New_York_City_Subway_car)" rel="noopener">R211 (New York City Subway car)</a> on Wikipedia.</p>

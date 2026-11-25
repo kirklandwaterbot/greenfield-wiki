@@ -22,9 +22,25 @@ The line's trains are modelled on the '''MTA R110B''' (see [[Transitica rolling 
 
 ![MTA R110B](/images/Transitica_MTA_R110B.jpg)
 
-The R110B was the B Division's New Technology Train prototype, built by Bombardier in 1992. Its 67-foot cars tested AC propulsion, electronic signs and automated announcements, mostly on the C. It was retired in 2000; the R143 and R160 fleets that followed were built on what it proved.
+### History
 
-In Transitica:
+The R110B was the B Division's New Technology Test Train, ordered from Bombardier in December 1989 alongside the A Division's R110A. Bombardier built nine cars, three three-car sets, at La Pocatière, Quebec, in 1992. They entered service on the A on 15 June 1993. Early on they could not serve some Rockaway stations because of the different power supply there, and their width sometimes brushed platform edges.
+
+On 4 November 1996 a fire and explosion damaged car 3006 in service, and one set was withdrawn for good and used for parts. The other two ran together as a six-car train on the C until April 2002, and the cars were retired that November after frequent breakdowns. Car 3007 was restored and put on display at the New York Transit Museum in 2025; others became police, fire and staff training cars.
+
+### Design and features
+
+The R110B tested many features later used on the R143 and R160: AC propulsion with regenerative braking, computer-controlled doors and brakes, roof-mounted air conditioning, air-bag suspension, passenger intercoms and alarm strips, and recorded announcements (it and the R110A were the first New York cars to have them). Its windows were made more scratch-resistant, and glass panels let riders see into the next car and out onto the platform.
+
+Each set had two powered cab cars with an unpowered trailer between them. The cars had fewer poles and seats than existing cars to give more standing room, LED next-stop signs, LCD destination signs in the windows and strip route maps. Interiors were green and black on the first two sets and white and blue on the third.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Bombardier (La Pocatière, Quebec)</td></tr><tr><th>Built</th><td>1992</td></tr><tr><th>Entered service</th><td>15 June 1993</td></tr><tr><th>Retired</th><td>November 2002</td></tr><tr><th>Number built</th><td>9 cars (three three-car sets)</td></tr><tr><th>Formation</th><td>motor–trailer–motor</td></tr><tr><th>Car length</th><td>20.42 m (67 ft)</td></tr><tr><th>Width</th><td>3.05 m (10 ft)</td></tr><tr><th>Height</th><td>3.68 m (12 ft 1 in)</td></tr><tr><th>Doors</th><td>8 × 50 in (1.27 m) per car, 4 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph)</td></tr><tr><th>Weight</th><td>32–39 t per car</td></tr><tr><th>Capacity</th><td>50–54 seated, 175–183 standing per car</td></tr><tr><th>Traction</th><td>GE GTO–VVVF, 202 hp AC motors</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 3
 - Car Length: 20.42 (67 ft)
@@ -35,3 +51,5 @@ In Transitica:
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 600 V DC
 - Other Features: FIND, CBTC
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/R110B_(New_York_City_Subway_car)" rel="noopener">R110B (New York City Subway car)</a> on Wikipedia.</p>

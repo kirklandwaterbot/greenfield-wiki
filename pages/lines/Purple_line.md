@@ -24,9 +24,25 @@ The line's trains are modelled on the '''MTA R143''' (see [[Transitica rolling s
 
 ![MTA R143](/images/Transitica_MTA_R143.jpg)
 
-The R143 is a 60-foot B Division car built by Kawasaki in 2001–2003 for the BMT Canarsie Line (the L). It was the first New York subway car built for CBTC signalling, which lets trains on the L run closer together, and it has AC propulsion, automated announcements and LED displays.
+### History
 
-In Transitica:
+New York City Transit ordered the R143 as the first B Division order of its New Technology Train family. Kawasaki won the contract in December 1998 for 100 cars, later extended to 212, and built them at Yonkers, New York, Lincoln, Nebraska and Kobe, Japan. The first cars arrived in spring 2001, a 30-day acceptance test began that December, and the R143 entered regular service on the L (BMT Canarsie Line) on 12 February 2002. All 212 cars were in service by April 2003, replacing the R40s and R42s on the L; for a few years they also worked the weekend M shuttle on the Myrtle Avenue Line.
+
+Ridership on the L grew so fast in Williamsburg that by 2006 the fleet could no longer cover the service alone, so 64 R160A cars were given the same signalling equipment to run alongside them. Two R143 trains have overrun bumper blocks (at Eighth Avenue in 2004 and Canarsie Yard in 2006), and in 2017 one set was fitted with gauges to measure curve and gangway movement for the design of the open-gangway R211T. The cars are kept at East New York Yard and also run on the J and Z.
+
+### Design and features
+
+The R143 is based on Kawasaki's R142A for the numbered lines, with ideas carried over from the R110A and R110B test trains. The bodies are stainless steel with fibreglass ends. Each car has a Bombardier IGBT–VVVF drive with four 150 hp AC induction motors, so a four-car set has 2,400 hp.
+
+It was the first New York subway fleet built for communications-based train control (CBTC), using Siemens equipment on the Canarsie Line, which lets trains run closer together and largely drive themselves. It also has a dead man's switch and tripcocks for the older signal system. Unlike the other New Technology Trains of its time, it has LED screens inside for adverts and service notices in place of printed Arts for Transit cards, plus electronic strip maps (updated in 2020 to show the L and J/Z side by side). Eight cars were first delivered with trial Siemens propulsion and later refitted to match the rest.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Kawasaki (Yonkers, Lincoln, Kobe)</td></tr><tr><th>Built</th><td>2001–2003</td></tr><tr><th>Entered service</th><td>12 February 2002</td></tr><tr><th>Number built</th><td>212 cars (53 four-car sets)</td></tr><tr><th>Formation</th><td>A-B-B-A four-car sets</td></tr><tr><th>Car length</th><td>18.35 m (60 ft 2.5 in)</td></tr><tr><th>Width</th><td>2.98 m (9 ft 9.3 in)</td></tr><tr><th>Height</th><td>3.67 m (12 ft 0.3 in)</td></tr><tr><th>Doors</th><td>8 × 50 in (1.27 m) per car, 4 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph)</td></tr><tr><th>Weight</th><td>37.1–38.0 t per car</td></tr><tr><th>Capacity</th><td>240–246 per car</td></tr><tr><th>Traction</th><td>Bombardier IGBT–VVVF, 4 × 150 hp AC motors per car</td></tr><tr><th>Electric system</th><td>625 V DC third rail</td></tr><tr><th>Signalling</th><td>CBTC (Siemens), tripcock</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 3
 - Car Length: 18.3 m (60 ft)
@@ -37,3 +53,5 @@ In Transitica:
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 600 V DC
 - Other Features: FIND, CBTC
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/R143_(New_York_City_Subway_car)" rel="noopener">R143 (New York City Subway car)</a> on Wikipedia.</p>

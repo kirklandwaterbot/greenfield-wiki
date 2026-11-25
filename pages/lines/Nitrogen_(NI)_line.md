@@ -23,10 +23,26 @@ The line's trains are modelled on the '''London Underground (Alstom/Metro-Cammel
 
 ![London Underground (Alstom/Metro-Cammell) 1996 Stock](/images/Transitica_London_Underground_Alstom_Metro_Cammell_1996_Stock.jpg)
 
-The 1996 Stock runs on London Underground's Jubilee line. It was built by GEC Alsthom-Metro-Cammell (now Alstom) and entered service in 1997–1998, in time for the Jubilee Line Extension, whose stations have platform-edge doors. The trains run under automatic train operation, and a seventh car was added to each in 2006.
+### History
 
-In Transitica:
+The 1996 Stock runs on London Underground's Jubilee line. It was built by GEC Alsthom-Metro-Cammell (now Alstom) between 1995 and 1998, with the first six trains made in Barcelona and the rest assembled at Washwood Heath in Birmingham. It replaced the 1983 Stock, which was judged too expensive to refurbish, and entered service on 24 December 1997, ready for the Jubilee Line Extension to Stratford.
+
+The trains were built with six cars. In 2005, when the line was upgraded, 59 extra cars were added to make them seven-car trains, along with four brand-new seven-car trains, so the fleet is now 63 trains. The line was resignalled with Thales SelTrac in 2009, and since 2011 the trains have run automatically with the driver supervising. They were refurbished between 2017 and 2019.
+
+### Design and features
+
+The 1996 Stock looks much like the Northern line's 1995 Stock, but it is a different design underneath: it uses GTO-thyristor drives with AC motors (the 1995 Stock has newer IGBT drives) and Alstom bogies with rubber suspension. Each train seats 234 and carries about 875 in all.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>GEC Alsthom-Metro-Cammell (Washwood Heath, Birmingham; Barcelona)</td></tr><tr><th>Built</th><td>1995–1998; extra cars 2005</td></tr><tr><th>Entered service</th><td>24 December 1997</td></tr><tr><th>Number built</th><td>63 seven-car trains (441 cars)</td></tr><tr><th>Formation</th><td>7 cars</td></tr><tr><th>Capacity</th><td>875 per train (234 seated)</td></tr><tr><th>Traction</th><td>GEC Alsthom GTO–VVVF, AC motors</td></tr><tr><th>Signalling</th><td>Thales SelTrac (automatic train operation)</td></tr><tr><th>Car length</th><td>18.02 m (59 ft 1 in); end cars 18.2 m</td></tr><tr><th>Width</th><td>2.63 m (8 ft 7.5 in)</td></tr><tr><th>Maximum speed</th><td>100 km/h (62 mph)</td></tr><tr><th>Electric system</th><td>630 V DC fourth rail</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 2
 - Car Length: 17.77 m (58.3 ft)
 - Platform Length: 40 m (131.2 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/London_Underground_1996_Stock" rel="noopener">London Underground 1996 Stock</a> on Wikipedia.</p>

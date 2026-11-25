@@ -22,10 +22,26 @@ The line's trains are modelled on the '''London Underground (Alstom/Metro-Cammel
 
 ![London Underground (Alstom/Metro-Cammell) 1995 Stock](/images/Transitica_London_Underground_Alstom_Metro_Cammell_1995_Stock.jpg)
 
-The 1995 Stock runs on London Underground's Northern line. It was built by GEC Alsthom-Metro-Cammell (now Alstom) in Birmingham and entered service in 1998. The six-car trains have AC traction and are now driven under automatic train operation (ATO) with transmission-based signalling.
+### History
 
-In Transitica:
+The 1995 Stock runs on London Underground's Northern line. Unusually, it was bought through a private finance deal signed in April 1995: Alstom designed, built and financed the trains and still maintains them, a contract that has been extended to 2033. The trains were built by GEC Alsthom (now Alstom) between 1996 and 2000, with bodies made in Spain and assembly at Washwood Heath in Birmingham.
+
+The first train carried passengers on 12 June 1998 and the last entered service on 10 April 2001; the 106 six-car trains replaced the 1959, 1962 and 1972 Stocks. Alstom refurbished them between 2013 and 2015 with new floors, seat fabric, grab rails and door controls.
+
+### Design and features
+
+Although it looks very like the Jubilee line's 1996 Stock, the 1995 Stock has newer Alstom ONIX IGBT drives and Adtranz air-suspension bogies. It was the first deep-level tube train able to open only some of its doors, for short platforms, and some trailer cars carry de-icing equipment for the conductor rails. Inside it has tip-up seats and orange LED information displays.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>GEC Alsthom (Washwood Heath, Birmingham; shells from Spain)</td></tr><tr><th>Built</th><td>1996–2000</td></tr><tr><th>Entered service</th><td>12 June 1998</td></tr><tr><th>Number built</th><td>106 six-car trains (636 cars)</td></tr><tr><th>Formation</th><td>6 cars (two three-car units)</td></tr><tr><th>Capacity</th><td>662 per train (248 seated)</td></tr><tr><th>Traction</th><td>Alstom ONIX IGBT–VVVF, AC motors</td></tr><tr><th>Car length</th><td>18.02 m (59 ft 1 in); end cars 18.2 m</td></tr><tr><th>Width</th><td>2.63 m (8 ft 7.5 in)</td></tr><tr><th>Maximum speed</th><td>100 km/h (62 mph)</td></tr><tr><th>Electric system</th><td>630 V DC fourth rail</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 2
 - Car Length: 17.77 m (58.3 ft)
 - Platform Length: 40 m (131.2 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/London_Underground_1995_Stock" rel="noopener">London Underground 1995 Stock</a> on Wikipedia.</p>

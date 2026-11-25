@@ -18,10 +18,26 @@ The line's trains are modelled on the '''E231-3000 Series''' (see [[Transitica r
 
 ![E231-3000 Series](/images/Transitica_E231_3000_Series.jpg)
 
-The E231-3000 series runs on JR East's Kawagoe and Hachikō lines. The trains were rebuilt from E231-0 sets moved off the Chūō–Sōbu line, and entered service there from 2018.
+### History
 
-In Transitica:
+The E231 series was JR East's standard commuter and suburban train of the 2000s, developed from the 209 and E217 series and built by Tokyu Car, Kawasaki and JR East's Niitsu factory. It first carried passengers on 13 March 2000, replaced the 103, 113, 115, 201, 205 and 301 series, and has since been followed by the E235.
+
+The E231-3000 subseries was not built new: JR East rebuilt six former Chūō–Sōbu E231-0 sets into four-car trains for the Kawagoe Line (Komagawa–Kawagoe) and Hachikō Line (Hachiōji–Komagawa). The first entered service on 19 February 2018, and between 2020 and 2021 they were fitted for driver-only operation. They are kept at Kawagoe depot.
+
+### Design and features
+
+The E231 is wider than earlier JR commuter trains (2.95 m against 2.8 m), with stainless-steel bodies, IGBT–VVVF control and regenerative braking. It runs on 1,500 V DC overhead lines and has four pairs of doors per side; some early cars had six pairs to speed up boarding in the rush hour. Each four-car set has two powered cars and two trailers.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Rebuilt by JR East from E231-0 sets</td></tr><tr><th>Entered service</th><td>19 February 2018</td></tr><tr><th>Number built</th><td>6 four-car sets</td></tr><tr><th>Lines (real world)</th><td>Kawagoe and Hachikō lines</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Car body</th><td>stainless steel</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td></tr><tr><th>Traction</th><td>IGBT–VVVF</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 6
 - Car Length: 20 m (65.6 ft)
 - Platform Length: 121 m (397 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/E231_series" rel="noopener">E231 series</a> on Wikipedia.</p>

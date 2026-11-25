@@ -22,9 +22,23 @@ The line's trains are modelled on the '''CTA 7000 Series''' (see [[Transitica ro
 
 ![CTA 7000 Series](/images/Transitica_CTA_7000_Series.jpg)
 
-The 7000 series are the Chicago Transit Authority's newest 'L' cars, built by CRRC Sifang America at a plant on Chicago's South Side and in passenger service since 2021. They have a mix of forward- and aisle-facing seats, LED lighting, digital information screens and security cameras.
+### History
 
-In Transitica:
+The 7000-series is the CTA's newest 'L' car, built by CRRC Sifang America at a new factory in the Hegewisch neighbourhood on Chicago's South Side. The contract was awarded in 2016 for 400 cars, with options for up to 846. Prototypes arrived in August 2020, ten cars began testing with passengers on 21 April 2021, and production cars entered service in August 2022.
+
+The base order is replacing the 2600-series on the Blue, Brown and Orange lines, and the options would replace the 3200-series.
+
+### Design and features
+
+The 7000s have AC propulsion from Siemens with regenerative braking, a smoother suspension, stronger air conditioning, security cameras, LED information screens, laser passenger counters and sensors in the doors. After riders disliked the 5000-series' side-facing seats, the 7000s brought back more forward- and rear-facing seats.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>CRRC Sifang America (Chicago)</td></tr><tr><th>Built</th><td>2020–present</td></tr><tr><th>Entered service</th><td>2022 (testing from April 2021)</td></tr><tr><th>Number ordered</th><td>400 cars, options for up to 846</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Capacity</th><td>37–38 seated per car</td></tr><tr><th>Traction</th><td>Siemens IGBT–VVVF, AC motors</td></tr><tr><th>Car length</th><td>14.63 m (48 ft)</td></tr><tr><th>Width</th><td>2.84 m (9 ft 4 in)</td></tr><tr><th>Doors</th><td>2 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 113 km/h (70 mph) design</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 4
 - Car Length: 14.6 m (48 ft)
@@ -34,3 +48,5 @@ In Transitica:
 - Acceleration: 1.1 m/s²
 - Deceleration: 1.2 m/s²
 - Electric system(s): TR, 600 V DC
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/7000-series_(CTA)" rel="noopener">7000-series (CTA)</a> on Wikipedia.</p>

@@ -23,9 +23,23 @@ The line's trains are modelled on the '''MTA R179''' (see [[Transitica rolling s
 
 ![MTA R179](/images/Transitica_MTA_R179.jpg)
 
-The R179 is a B Division car built by Bombardier in Plattsburgh, New York, delivered from 2016 to 2019. It replaced the R32 and R42 fleets on the J, Z, A and C, with FIND-style information displays, automated announcements and CBTC-ready equipment.
+### History
 
-In Transitica:
+The R179 is a B Division car built by Bombardier, with car bodies made at La Pocatière, Quebec and final assembly at Plattsburgh, New York, between 2016 and 2019. It was ordered to replace the last of the 1960s R32s and R42s, and 318 cars were built in four-car and five-car sets.
+
+The order had a troubled history. Cracked welds in the prototype frames delayed it by two years, and its cost rose from $599 million to $735 million. Four-car sets entered service in late 2017 and five-car sets in early 2019, but deliveries were stopped in January 2019 over defects, the whole fleet was pulled in January 2020 over door problems and again in June 2020 after a coupler failure on the A, returning that September. The delays led the MTA to bar Bombardier from bidding on the R211. Five-car R179s run on the A and the Rockaway Park Shuttle, and four-car sets on the C, J, M and Z.
+
+### Design and features
+
+The R179 is closely based on the R160. Each car has three FIND displays with LED strip maps showing the stops ahead, LED interior lighting and looped grab poles, and the cars are being fitted for communications-based train control (CBTC). They use Bombardier MITRAC IGBT propulsion.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Bombardier (La Pocatière, Quebec; Plattsburgh, New York)</td></tr><tr><th>Built</th><td>2016–2019</td></tr><tr><th>Entered service</th><td>27 December 2017</td></tr><tr><th>Number built</th><td>318 cars</td></tr><tr><th>Formation</th><td>four-car and five-car sets</td></tr><tr><th>Car length</th><td>18.4 m (60 ft 6 in)</td></tr><tr><th>Width</th><td>3.01 m (9 ft 10.6 in)</td></tr><tr><th>Doors</th><td>8 × 50 in (1.27 m) per car, 4 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 106 km/h (66 mph) design</td></tr><tr><th>Weight</th><td>36.7 t per car</td></tr><tr><th>Capacity</th><td>40–44 seated, about 200 standing per car</td></tr><tr><th>Traction</th><td>Bombardier MITRAC IGBT–VVVF</td></tr><tr><th>Electric system</th><td>625 V DC third rail</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 3
 - Car Length: 18.3 m (60 ft)
@@ -36,3 +50,5 @@ In Transitica:
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 600 V DC
 - Other Features: FIND, CBTC
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/R179_(New_York_City_Subway_car)" rel="noopener">R179 (New York City Subway car)</a> on Wikipedia.</p>

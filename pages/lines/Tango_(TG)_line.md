@@ -20,10 +20,24 @@ The line's trains are modelled on the '''LA Metro (CRRC) HR4000''' (see [[Transi
 
 ![LA Metro (CRRC) HR4000](/images/Transitica_LA_Metro_CRRC_HR4000.jpg)
 
-The HR4000 is the new heavy-rail car for LA Metro's B and D lines (the subway), built by CRRC at its Springfield, Massachusetts, plant. It replaces the Breda A650 fleet and adds open, walk-through layouts with more standing room, digital displays and security cameras.
+### History
 
-In Transitica:
+The HR4000 is a heavy-rail car for LA Metro's subway, the B Line (formerly Red) and D Line (formerly Purple), built by CRRC MA, which also built new cars for Boston. Sixty-four cars (4001–4064) have been built since 2021 and entered passenger service in 2024. The order was hit by construction delays and by the Uyghur Forced Labor Prevention Act of 2021, and Metro decided not to buy the option cars, ordering the Hyundai Rotem HR5000 instead. The HR4000s work alongside the Breda A650 cars the subway opened with in 1993.
+
+### Design and features
+
+Like the A650s, the HR4000s are 75-foot cars run as married pairs on 750 V DC third rail, usually in four- or six-car trains, and they are kept at Division 20 yard.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>CRRC MA</td></tr><tr><th>Built</th><td>2021–2024</td></tr><tr><th>Entered service</th><td>2024</td></tr><tr><th>Number built</th><td>64 cars</td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td></tr><tr><th>Formation</th><td>married pairs, run as 4 or 6 cars</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 8
 - Car Length: 22.86 m (75 ft)
 - Platform Length: 181 m (593.8 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Los_Angeles_Metro_Rail_rolling_stock" rel="noopener">Los Angeles Metro Rail rolling stock</a> on Wikipedia.</p>

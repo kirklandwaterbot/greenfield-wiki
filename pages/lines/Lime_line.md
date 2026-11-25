@@ -18,10 +18,24 @@ The line's trains are modelled on the '''Miami Metrorail (Hitachi Rail Italy) ca
 
 ![Miami Metrorail (Hitachi Rail Italy) cars](/images/Transitica_Miami_Metrorail_Hitachi_Rail_Italy_cars.jpg)
 
-Miami-Dade Transit's Metrorail replaced its original Budd cars with new ones from Hitachi Rail Italy (formerly AnsaldoBreda), assembled in Medley, Florida, and in service since 2017. The cars run on 700 V DC third rail and have digital information screens, security cameras and bicycle space.
+### History
 
-In Transitica:
+Miami-Dade Transit's Metrorail opened in 1984 with Budd "Universal Transit Vehicle" cars built in Philadelphia in 1983, the same design as Baltimore's. In November 2012 the county approved a $313 million contract with AnsaldoBreda for 136 new cars, assembled at a purpose-built plant in Medley, Florida. AnsaldoBreda was bought by Hitachi (becoming Hitachi Rail Italy) during the order, and flooding at a supplier's factory in Missouri also slowed deliveries. The first new car entered service in December 2017, and the new fleet has replaced all of the Budd cars.
+
+### Design and features
+
+The cars run as semi-permanently coupled married pairs, usually in four- or six-car trains. They have free Wi-Fi, bicycle racks inside, automated announcements, digital signs and more efficient air conditioning.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Hitachi Rail Italy (formerly AnsaldoBreda), assembled in Medley, Florida</td></tr><tr><th>Entered service</th><td>December 2017</td></tr><tr><th>Number built</th><td>136 cars</td></tr><tr><th>Formation</th><td>married pairs, run as 4 or 6 cars</td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td></tr><tr><th>Width</th><td>3.05 m (10 ft)</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 2
 - Car Length: 22.86 m (75 ft)
 - Platform Length: 60 m (197 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Metrorail_(Miami-Dade_County)" rel="noopener">Metrorail (Miami-Dade County)</a> on Wikipedia.</p>

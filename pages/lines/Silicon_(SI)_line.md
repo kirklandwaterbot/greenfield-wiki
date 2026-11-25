@@ -18,10 +18,26 @@ The line's trains are modelled on the '''JR East (Tokyu Car, J-TREC) E233-2000 S
 
 ![JR East (Tokyu Car, J-TREC) E233-2000 Series](/images/Transitica_JR_East_Tokyu_Car_J_TREC_E233_2000_Series.jpg)
 
-The E233-2000 series runs on JR East's Jōban local line and through onto the Tokyo Metro Chiyoda Line, delivered from 2009. It is narrower than other E233s to fit the subway, and has the E233's doubled key equipment and LCD information screens.
+### History
 
-In Transitica:
+The E233 series is JR East's main commuter and suburban train, developed from the E231 and E531 and built by JR East's own Niitsu factory, Kawasaki, Tokyu Car and J-TREC. The first trains entered service on the Chūō Rapid Line on 26 December 2006, and more than 3,000 cars were running by 2020, replacing the 201, 203, 205, 209, 211 and E331 series on lines all around Tokyo.
+
+The E233-2000 subseries was built for the Jōban local line and its through service onto the Tokyo Metro Chiyoda Line, and since 2016 onto Odakyu lines as well. It entered service on 9 September 2009 and replaced the 203 and 207-900 series. Tokyu Car built sets 1–18 and J-TREC added a 19th in 2017.
+
+### Design and features
+
+The E233 was JR East's first train built with its key equipment doubled up (such as the inverters and air compressors), so a single fault does not stop the train. It also lowered the step from the platform from 80 mm to 30 mm, widened the seats, lowered the hand straps and added air filters, and it was the first JR East train with full-colour LED destination signs. Inside, LCD screens above the doors show the next stops and service information. The -2000 sets have narrower bodies than other E233s to fit the subway, a lower floor (1,130 mm) than the trains they replaced, and an emergency door in the front of the cab so passengers can be led out along the tunnel.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Tokyu Car, J-TREC</td></tr><tr><th>Entered service</th><td>9 September 2009</td></tr><tr><th>Number built</th><td>19 ten-car sets</td></tr><tr><th>Lines (real world)</th><td>Jōban Line (local), Tokyo Metro Chiyoda Line, Odakyu lines</td></tr><tr><th>Car body</th><td>stainless steel</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td></tr><tr><th>Traction</th><td>IGBT–VVVF (Mitsubishi or Hitachi), MT75 AC motors</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 5
 - Car Length: 20 m (65.6 ft)
 - Platform Length: 104 m
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/E233_series" rel="noopener">E233 series</a> on Wikipedia.</p>

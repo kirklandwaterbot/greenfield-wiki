@@ -16,10 +16,26 @@ The line's trains are modelled on the '''WMATA (CAF) 5000 Series''' (see [[Trans
 
 ![WMATA (CAF) 5000 Series](/images/Transitica_WMATA_CAF_5000_Series.jpg)
 
-The 5000 series were Washington Metro cars built by CAF between 2001 and 2004. The married pairs had AC propulsion but proved unreliable, and they were retired in 2018.
+### History
 
-In Transitica:
+The 5000-series was a fleet of 192 Washington Metro cars designed by CAF of Spain and assembled by AAI at Hunt Valley, Maryland, delivered from 2001. Software problems delayed their start in passenger service, and they became known as the least reliable cars Metro ran: on average a 7000-series car later went about five times as far between failures. A 5000-series train derailed at Mount Vernon Square on 7 January 2007, and the NTSB also investigated several yard derailments.
+
+Metro decided in June 2015 to retire them early. Their last day in passenger service was 12 October 2018, and the last work cars went in spring 2019. They were replaced by the 7000-series.
+
+### Design and features
+
+The 5000s were the first Metrorail cars with three-phase AC traction motors and IGBT inverters. They also introduced exterior LED destination signs, interior LED next-stop signs, barriers between cars to stop people falling between them, and on-board monitoring. Riders remembered them for their carpeted floors and red, white and blue interiors.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>CAF (design); AAI (assembly, Hunt Valley, Maryland)</td></tr><tr><th>Delivered</th><td>from 2001</td></tr><tr><th>Retired</th><td>12 October 2018</td></tr><tr><th>Number built</th><td>192 cars</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Traction</th><td>IGBT–VVVF, AC motors</td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td></tr><tr><th>Width</th><td>3.09 m (10 ft 1.75 in)</td></tr><tr><th>Doors</th><td>3 per side</td></tr><tr><th>Maximum speed</th><td>121 km/h (75 mph)</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr><tr><th>Track gauge</th><td>1,429 mm (4 ft 8¼ in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 2
 - Car Length: 22.86 m (75 ft)
 - Platform Length: 60 m (197 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Washington_Metro_rolling_stock" rel="noopener">Washington Metro rolling stock</a> on Wikipedia.</p>

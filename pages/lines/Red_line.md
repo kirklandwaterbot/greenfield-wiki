@@ -23,9 +23,27 @@ The line's trains are modelled on the '''MTA (Kawasaki) R211T''' (see [[Transiti
 
 ![MTA (Kawasaki) R211T](/images/Transitica_MTA_Kawasaki_R211T.jpg)
 
-The R211T is the open-gangway version of the New York City Subway's R211 order, built by Kawasaki Rail Car. Its cars are joined by full-width open gangways, so passengers can walk the length of the train, and it was the first open-gangway train on the subway when it entered service on the C in 2024. Like the rest of the R211 family it has 58-inch-wide doors (8 inches wider than earlier cars), digital information screens, security cameras and CBTC-ready signalling equipment.
+### History
 
-In Transitica:
+The R211 is New York City Transit's newest subway car for the lettered B Division lines. Planning began in 2011, and Kawasaki won the contract in January 2018 (Bombardier was barred from bidding after its R179 delays). The base order was 535 cars: 440 R211A, 20 R211T and 75 R211S. Options added 640 more R211As in 2022 and another 355 R211As and 80 R211Ts in 2024, for a total of 1,610 cars. The A and T cars are assembled at Kawasaki's plant in Lincoln, Nebraska and the S cars in Yonkers, New York. Deliveries were slowed by COVID-19 supply problems and labour issues at the Nebraska plant.
+
+The R211s are replacing the R46s and some R68s on the subway, and all of the Staten Island Railway's R44s (gone by September 2025). Because an R211 is 60 feet long and an R46 75 feet, it takes about 940 R211s to replace the 752 R46s.
+
+The R211T is the open-gangway version, a trial of walk-through trains in New York. Its ten "hard shell" cars arrived in November 2022 and ten more in 2023, and it entered service on the C on 1 February 2024, later moving to the G in March 2025. The MTA ordered 80 more R211Ts in 2024 after the trial.
+
+### Design and features
+
+Each car has eight sets of 58-inch doors, eight inches wider than the usual 50-inch doors, which the MTA expects to cut station stops by a quarter or more. Lights around each doorway turn green when the doors open and red when they close. Inside, Antenna Design gave the cars blue seats facing into the car, yellow flip seats at the wheelchair spaces and gold priority seats, with white walls and ceilings. Each car has 28 screens for maps, next-stop information and adverts, plus security cameras. Outside, they have a blue front with large windows, LED headlights and LED route signs on the ends and sides.
+
+The cars use Alstom OPTONIX IGBT–VVVF propulsion, and an on-board computer watches systems like the brakes and doors. The R211T's cars are joined by full-width open gangways, so passengers can walk the whole length of the train and crowds spread out evenly. They are the first open-gangway cars in New York's modern fleet, and the closed gangways also stop people climbing onto the roof between cars. The cars are equipped for communications-based train control (CBTC).
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Kawasaki (Lincoln, Nebraska)</td></tr><tr><th>Built</th><td>2022–present</td></tr><tr><th>Entered service</th><td>1 February 2024</td></tr><tr><th>Number ordered</th><td>100 R211T (1,610 R211 in total)</td></tr><tr><th>Formation</th><td>five-car sets joined by open gangways</td></tr><tr><th>Car length</th><td>18.35 m (60 ft 2.5 in)</td></tr><tr><th>Width</th><td>3.05 m (10 ft)</td></tr><tr><th>Height</th><td>3.66 m (12 ft)</td></tr><tr><th>Doors</th><td>8 × 58 in (1.47 m) per car, 4 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 110 km/h (66 mph) design</td></tr><tr><th>Weight</th><td>about 37 t per car</td></tr><tr><th>Capacity</th><td>30 seated, 210 standing per car</td></tr><tr><th>Traction</th><td>Alstom OPTONIX IGBT–VVVF, AC induction motors</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr><tr><th>Signalling</th><td>CBTC</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 3
 - Car Length: 18.3 m (60 ft)
@@ -36,3 +54,5 @@ In Transitica:
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 600 V DC
 - Other Features: FCSD, CBTC, flip seats, security cameras, digital ads, digital customer info displays, USB ports, FDD, full-open gangways,
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/R211_(New_York_City_Subway_car)" rel="noopener">R211 (New York City Subway car)</a> on Wikipedia.</p>

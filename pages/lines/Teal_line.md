@@ -23,9 +23,21 @@ The line's trains are modelled on the '''MNR M9A''' (see [[Transitica rolling st
 
 ![MNR M9A](/images/Transitica_MNR_M9A.jpg)
 
-The M9A is a planned electric multiple unit for Metro-North, ordered to replace its oldest M3A cars on the Hudson and Harlem lines. It is designed around the same features as the LIRR's M9: digital information screens, charging points and accessible toilets.
+### History
 
-In Transitica:
+Metro-North chose in 2018 not to take up its options on the LIRR's Kawasaki M9 order, and overhauled its M3A cars instead while it worked with the LIRR on a new order. In June 2025 the MTA approved about $2.3 billion for 316 M9A cars, 156 for Metro-North and 160 for the LIRR, and the contract went to Alstom on 23 June 2025. They are being built at Hornell and Plattsburgh, New York, and will replace Metro-North's remaining M3As on the Hudson and Harlem lines.
+
+### Design and features
+
+Like the M9, the cars run as married pairs. Compared with the M7 they have wider seats, closed-loop armrests like the M8's, power outlets at every row and four to six extra seats per pair. Each car has four 32-inch screens, destination signs that show which car you are in ("Car 1 of 8"), outside speakers, CCTV and positive train control. Flip-up seats are damped so they don't slam. The M9A adds USB ports at every outlet, powered toilet doors, stainless-steel urinals and Gorilla Glass side windows, and uses an Alstom MITRAC IGBT drive in place of the M9's Mitsubishi equipment.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Alstom (Hornell and Plattsburgh, New York)</td></tr><tr><th>Built</th><td>2025–present</td></tr><tr><th>Status</th><td>on order</td></tr><tr><th>Number ordered</th><td>316 cars (156 for Metro-North)</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Operator</th><td>Metro-North Railroad, Long Island Rail Road</td></tr><tr><th>Traction</th><td>Alstom MITRAC IGBT–VVVF</td></tr><tr><th>Car length</th><td>25.9 m (85 ft)</td></tr><tr><th>Width</th><td>3.25 m (10 ft 8 in)</td></tr><tr><th>Height</th><td>3.95 m (12 ft 11.6 in)</td></tr><tr><th>Maximum speed</th><td>129 km/h (80 mph) in service; 161 km/h (100 mph) design</td></tr><tr><th>Capacity</th><td>101–111 seated per car</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr><tr><th>Signalling</th><td>ATC, pulse-code cab signalling, PTC</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 3
 - Car Length: 25.9 m (85 ft)
@@ -36,3 +48,5 @@ In Transitica:
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 750 V DC
 - Other Features:
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/M9_(railcar)" rel="noopener">M9 (railcar)</a> on Wikipedia.</p>

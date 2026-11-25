@@ -16,10 +16,26 @@ The line's trains are modelled on the '''MUNI Siemens S200''' (see [[Transitica 
 
 ![MUNI Siemens S200](/images/Transitica_MUNI_Siemens_S200.jpg)
 
-The Siemens S200 is the light rail vehicle used on San Francisco's Muni Metro, built by Siemens Mobility in Sacramento and in service since 2017. The cars have regenerative braking, digital information screens and security cameras; the later cars have bench seating along the sides for more standing room.
+### History
 
-In Transitica:
+The S200 is Siemens Mobility's light rail vehicle for North America, built at its plant in Florin, near Sacramento, California. San Francisco's Muni ordered 175 in September 2014 for $648 million, and later orders in 2015, 2017 and 2021 brought the total to 219, replacing the Breda LRV2 and LRV3 cars. The first entered service on 17 November 2017, and the last of the order was due in 2025.
+
+The new cars had teething problems: riders disliked the flat side-facing benches, so seats are being retrofitted; faulty shear pins led to about a third of the couplers being damaged; and after passengers were caught in doors in 2019 the rear doors were locked for a time and the door sensors redesigned.
+
+### Design and features
+
+The S200 can serve both Muni Metro's high-platform subway stations, with level boarding, and street stops, using steps that fold out. Its side-facing seats give a wide aisle for standing riders. It runs on 600 V DC from overhead wires and can reach 97 km/h.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Siemens Mobility (Florin, California)</td></tr><tr><th>Entered service</th><td>17 November 2017</td></tr><tr><th>Number built</th><td>219 cars (for Muni)</td></tr><tr><th>Formation</th><td>single cars, coupled into 2-car trains</td></tr><tr><th>Car length</th><td>about 23 m (75 ft)</td></tr><tr><th>Width</th><td>2.65 m (8 ft 8 in)</td></tr><tr><th>Maximum speed</th><td>97 km/h (60 mph)</td></tr><tr><th>Capacity</th><td>about 250 per car</td></tr><tr><th>Electric system</th><td>600 V DC overhead line</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 2
 - Car Length: 23 m (74 ft)
 - Platform Length: 40 m (131.2 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Siemens_S200" rel="noopener">Siemens S200</a> on Wikipedia.</p>

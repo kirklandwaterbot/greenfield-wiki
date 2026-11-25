@@ -21,9 +21,21 @@ The line's trains are modelled on the '''MTA R262''' (see [[Transitica rolling s
 
 ![MTA R262](/images/Transitica_MTA_R262.jpg)
 
-The R262 is the planned next generation of A Division cars for the numbered lines of the New York City Subway, ordered to replace the R62 and R62A fleets. Like the R211 it is designed around wide doors, digital information screens and security cameras.
+### History
 
-In Transitica:
+The R262 is the planned next generation of subway cars for the numbered A Division lines, and it would be the largest subway car order in New York's history. The base order of 1,140 cars, funded in the MTA's 2025–2029 capital programme, will replace the R62 and R62A, and an option for 1,250 more would replace the R142 and R142A, for up to 2,390 cars. The MTA asked for proposals in March 2026, with the contract expected to be awarded in early 2028 and the first trains in service in the early 2030s. The cars are planned for every numbered line except the 7, plus the 42nd Street Shuttle.
+
+### Design and features
+
+The R262 is based on the R211 for the lettered lines: a blue front with LED headlights, a blue and gold stripe, and six pairs of 58-inch doors per car. It will be ordered as a mix of ordinary cars and open-gangway "R262OG" cars that riders can walk through. Planned equipment includes communications-based train control, an on-board Ethernet network, induction loops for riders with hearing aids, automatic passenger counters and electronic brake controls, and each car must go 200,000 miles on average between failures.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>not yet chosen</td></tr><tr><th>Status</th><td>proposed; contract expected 2028</td></tr><tr><th>Planned service</th><td>early 2030s</td></tr><tr><th>Number planned</th><td>1,140 cars, plus an option for 1,250</td></tr><tr><th>Formation</th><td>five-car sets, some with open gangways</td></tr><tr><th>Car length</th><td>about 15.6 m (51 ft 2 in)</td></tr><tr><th>Doors</th><td>6 × 58 in (1.47 m) per car, 3 per side</td></tr><tr><th>Electric system</th><td>625 V DC third rail</td></tr><tr><th>Signalling</th><td>CBTC</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 3
 - Car Length: 15.5 m (51 ft)
@@ -34,3 +46,5 @@ In Transitica:
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 600 V DC
 - Other Features: FCSD, CBTC, flip seats, security cameras, digital ads, digital customer info displays, USB ports, FDD, full-open gangways (?), Ethernet network, audio induction loops,
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/R262_(New_York_City_Subway_car)" rel="noopener">R262 (New York City Subway car)</a> on Wikipedia.</p>

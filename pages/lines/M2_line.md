@@ -17,10 +17,24 @@ The line's trains are modelled on the '''Vancouver Skytrain (Hyundai Rotem) EMU'
 
 ![Vancouver Skytrain (Hyundai Rotem) EMU](/images/Transitica_Vancouver_Skytrain_Hyundai_Rotem_EMU.jpg)
 
-The Hyundai Rotem EMU runs on Vancouver's Canada Line, in service since 2009. Unlike the rest of SkyTrain it uses conventional rotary motors rather than linear induction, but it is also fully driverless.
+### History
 
-In Transitica:
+The Canada Line, from downtown Vancouver to Richmond and the airport, opened on 17 August 2009, in time for the 2010 Winter Olympics, with 20 two-car trains built by Hyundai Rotem in South Korea. It was built and is run under a public–private partnership, separately from the Expo and Millennium lines. Twelve more trains (24 cars) were ordered in 2018 to cope with growing ridership, for 32 in all.
+
+### Design and features
+
+Unlike the rest of SkyTrain, the Canada Line trains use ordinary rotary electric motors rather than linear induction motors, so they cannot run on the other lines. They are two-car articulated units, driverless like the rest of the network, and take power from a 750 V DC third rail.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Hyundai Rotem</td></tr><tr><th>Entered service</th><td>17 August 2009</td></tr><tr><th>Number built</th><td>32 two-car trains</td></tr><tr><th>Formation</th><td>2 cars, articulated</td></tr><tr><th>Traction</th><td>rotary AC motors</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr><tr><th>Operation</th><td>driverless (automated)</td></tr><tr><th>Maximum speed</th><td>80 km/h (50 mph)</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 2
 - Car Length: 20.5 m (67.3 ft)
 - Platform Length: 40 m (131.2 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/SkyTrain_(Vancouver)" rel="noopener">SkyTrain (Vancouver)</a> on Wikipedia.</p>

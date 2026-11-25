@@ -17,10 +17,26 @@ The line's trains are modelled on the '''JR East (Tokyu Car, Kawasaki) E531 Seri
 
 ![JR East (Tokyu Car, Kawasaki) E531 Series](/images/Transitica_JR_East_Tokyu_Car_Kawasaki_E531_Series.jpg)
 
-The E531 series is JR East's medium-distance train for the Jōban Line, in service since 2005. It can run on both 1,500 V DC and 20 kV AC, so it can cross into the AC section north of Tokyo, and it includes double-deck Green (first class) cars.
+### History
 
-In Transitica:
+The E531 series is JR East's train for the Jōban Line, which runs north-east from Tokyo through Ibaraki Prefecture. It was built by Tokyu Car, Kawasaki, JR East and J-TREC from 2005, with more units added up to 2020 and again in 2024, and entered service on 9 July 2005. It is kept at Katsuta depot and also runs on the Mito Line, the Tōhoku Main Line north of Kuroiso and through Tokyo on the Ueno–Tokyo Line to Shinagawa.
+
+Trains are made up of ten-car sets with two double-deck Green (first class) cars and five-car sets, often joined into 15-car trains between Shinagawa and Tsuchiura. Seven five-car E531-3000 sets were built for cold weather and the changeover between DC and AC power near Kuroiso.
+
+### Design and features
+
+The E531 is a dual-voltage version of the DC-only E231. The Jōban Line changes from 1,500 V DC to 20 kV AC north of Toride (to avoid interfering with a geomagnetic observatory), so the trains can run on both and switch over while moving. It has a top speed of 130 km/h, Hitachi IGBT drives with four 140 kW motors per powered car, and stainless-steel bodies with four pairs of doors on each side.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Tokyu Car, Kawasaki, JR East, J-TREC</td></tr><tr><th>Built</th><td>2005–2020, 2024</td></tr><tr><th>Entered service</th><td>9 July 2005</td></tr><tr><th>Formation</th><td>10-car (with 2 Green cars) and 5-car sets</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Maximum speed</th><td>130 km/h (81 mph)</td></tr><tr><th>Traction</th><td>Hitachi IGBT–VVVF, 4 × 140 kW per powered car</td></tr><tr><th>Electric system</th><td>1,500 V DC and 20 kV 50 Hz AC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 8
 - Car Length: 20 m (65.6 ft)
 - Platform Length: 169 m (554.5 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/E531_series" rel="noopener">E531 series</a> on Wikipedia.</p>

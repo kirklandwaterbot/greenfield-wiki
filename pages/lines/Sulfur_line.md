@@ -15,10 +15,24 @@ The line's trains are modelled on the '''71-911 (PC Transport Systems / Tverskyo
 
 ![71-911 (PC Transport Systems / Tverskyo Vagonostroitelniy) Light Rail Cars](/images/Transitica_71_911_PC_Transport_Systems_Tverskyo_Vagonostroitelniy_Light.jpg)
 
-The 71-911 'City Star' is a low-floor tram built by PC Transport Systems in Russia, with production at the Tver Carriage Works. It has a fully low floor for step-free boarding, air conditioning and USB charging points.
+### History
 
-In Transitica:
+The 71-911 "City Star" is a tram built by PC Transport Systems in Russia, mainly at the Tver Carriage Works. Production began in 2014, and the first trams entered service in Tver that year. By 2020, 158 had been built for Rostov-on-Don, Tver, Moscow, Daugavpils (Latvia), Kazan, Ulan-Ude, Perm and Ulyanovsk. A standard-gauge version (71-911E) and a newer 71-911EM "Lionet" followed.
+
+### Design and features
+
+The 71-911 was the first fully low-floor tram built in the former Soviet Union. It is a two-section tram with one articulation, two bogies and four doors on one side, about 16.4 m long. It runs on 550 V DC from overhead wires.
+
+### Specifications
+
+<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>PC Transport Systems (Tver Carriage Works)</td></tr><tr><th>Built</th><td>2014–present</td></tr><tr><th>Entered service</th><td>2014</td></tr><tr><th>Number built</th><td>158 (by 2020)</td></tr><tr><th>Formation</th><td>2 sections, 1 articulation</td></tr><tr><th>Length</th><td>16.4 m (53 ft 10 in)</td></tr><tr><th>Width</th><td>2.5 m (8 ft 2 in)</td></tr><tr><th>Maximum speed</th><td>75 km/h (47 mph)</td></tr><tr><th>Capacity</th><td>33 seated, 119 standing</td></tr><tr><th>Electric system</th><td>550 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,524 mm (Russian gauge); 1,435 mm for 71-911E</td></tr></table>
+
+### In Transitica
+
+How the line's trains are set up in the game:
 
 - Cars: 4
 - Car Length: 16.4 m (53.8 ft)
 - Platform Length: 80 m (262.5 ft)
+
+<p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/71-911" rel="noopener">71-911</a> on Wikipedia.</p>
