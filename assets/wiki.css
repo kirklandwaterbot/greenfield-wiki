@@ -369,3 +369,5 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 [data-theme="dark"] .ff-zone { background: #1f2a44; color: #b6cbf5; border-color: #34497a; }
 [data-theme="dark"] .ff-tools { border-color: #27292d; }
 [data-theme="dark"] .ff-label { color: #a2a9b1; }
+.free-note { color: #72777d; font-size: 0.9em; }
+[data-theme="dark"] .free-note { color: #a2a9b1; }
