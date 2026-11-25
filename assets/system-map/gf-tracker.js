@@ -284,13 +284,31 @@
 		// ease towards the predicted position so corrections from the server never jump
 		t.displayFraction += (target - t.displayFraction) * Math.min(1, dt / 250);
 		const pts = polylineFor(t);
+		let p = null;
 		if (pts) {
-			return pointAlong(pts, t.displayFraction);
+			p = pointAlong(pts, t.displayFraction);
+			// point the bullet along the line a little way ahead, not along whatever short piece of line it's on
+			// (the drawn lines have small jogs next to stations that point every which way)
+			let total = 0;
+			for (let i = 1; i < pts.length; i++) total += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
+			const look = total > 0 ? Math.min(0.35, 40 / total) : 0;
+			const ahead = pointAlong(pts, Math.min(1, t.displayFraction + look));
+			const behind = pointAlong(pts, Math.max(0, t.displayFraction - look));
+			const dx = ahead.x - behind.x, dz = ahead.z - behind.z;
+			if (Math.hypot(dx, dz) > 1e-6) p.angle = Math.atan2(dz, dx);
+		} else if (t.x != null) {
+			p = {x: t.x, z: t.z, angle: null};
 		}
-		if (t.x != null) {
-			return {x: t.x, z: t.z, angle: null};
+		if (!p) {
+			return null;
 		}
-		return null;
+		// stopped at a station: keep facing the way it came in
+		if (t.atStation) {
+			if (t.moveAngle != null) p.angle = t.moveAngle;
+		} else if (p.angle != null) {
+			t.moveAngle = p.angle;
+		}
+		return p;
 	};
 
 	// ---------------------------------------------------------------- drawing
