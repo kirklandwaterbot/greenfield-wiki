@@ -10,15 +10,26 @@ infobox:
 
 ## Paying for a trip
 
-- '''Topping up''': riders add to their balance at a ticket machine. Each button costs 1, 2, 4, 8 ... emeralds and adds a bit more value the bigger it is, for example $10 for 1 emerald, $22 for 2 or $48 for 4. The machine also takes other valuables in place of emeralds (see Paying with other items below).
+- '''Topping up''': riders add to their balance at a ticket machine, with emeralds or other valuables (see Ticket machine below).
 - '''Tapping in''': an entrance barrier or ticket processor lets a rider in. Nothing is charged yet, but a rider with a negative balance can't tap in.
 - '''Tapping out''': the fare is taken from the balance at the exit barrier or processor, worked out from the zones of the two stations.
 - '''Penalty fare''': tapping out without having tapped in costs 500.
 - '''Creative mode''': riders in Creative mode pay half the fare, rounded up.
 
+### Ticket machine
+
+The ticket machine has 15 top-up buttons. Each costs twice as many emeralds as the one before, and gives $1 more per emerald. The machine also has an '''Everything''' button, and it gives refunds.
+
+<table class="wikitable"><tr><th>Emeralds</th><th>Adds</th><th>Per emerald</th></tr><tr><td>1</td><td>$10</td><td>$10</td></tr><tr><td>2</td><td>$22</td><td>$11</td></tr><tr><td>4</td><td>$48</td><td>$12</td></tr><tr><td>8</td><td>$104</td><td>$13</td></tr><tr><td>16</td><td>$224</td><td>$14</td></tr><tr><td>32</td><td>$480</td><td>$15</td></tr><tr><td>64</td><td>$1,024</td><td>$16</td></tr><tr><td>128</td><td>$2,176</td><td>$17</td></tr><tr><td>256</td><td>$4,608</td><td>$18</td></tr><tr><td>512</td><td>$9,728</td><td>$19</td></tr><tr><td>1,024</td><td>$20,480</td><td>$20</td></tr><tr><td>2,048</td><td>$43,008</td><td>$21</td></tr><tr><td>4,096</td><td>$90,112</td><td>$22</td></tr><tr><td>8,192</td><td>$188,416</td><td>$23</td></tr><tr><td>16,384</td><td>$393,216</td><td>$24</td></tr></table>
+
+- '''Everything''': hands over every valuable the machine accepts in one go, whatever the mix. It pays at the rate of the biggest button that amount covers, for example $16 an emerald for 100 emeralds' worth, or $24 an emerald for a full inventory of blocks of emerald. Part emeralds count too.
+- '''Refunds''': $10 of balance comes back as 1 emerald, rounded to the nearest whole emerald. The buttons refund $10, $100, $1,000, $10,000 or the whole balance. Refunds pay the one-emerald rate, so topping up with a big button and refunding can't make money.
+- '''Change''': when the items handed over are worth more than the button, the difference comes back in emeralds.
+- '''Blocks of emerald''': any change or refund of 9 emeralds or more is paid in blocks of emerald, with single emeralds for the rest.
+
 ### Paying with other items
 
-The ticket machine counts these as emeralds. It spends emeralds first, then the least valuable items, and hands back any change in emeralds. Named or enchanted items are never taken, and neither is worn armour. The machine's "Emeralds" count shows everything it would accept.
+The ticket machine counts these as emeralds. For a button it spends emeralds first, then the least valuable items. Named or enchanted items are never taken, and neither is worn armour. The machine's "Emeralds" count shows everything it would accept.
 
 <table class="wikitable"><tr><th>Item</th><th>Worth</th></tr><tr><td>Emerald</td><td>1 emerald</td></tr><tr><td>Block of Emerald</td><td>9 emeralds</td></tr><tr><td>Diamond</td><td>2 emeralds</td></tr><tr><td>Block of Diamond</td><td>18 emeralds</td></tr><tr><td>Netherite Scrap</td><td>4 emeralds</td></tr><tr><td>Netherite Ingot</td><td>16 emeralds</td></tr><tr><td>Block of Netherite</td><td>144 emeralds</td></tr><tr><td>Gold Ingot</td><td>3 for 1 emerald</td></tr><tr><td>Raw Gold</td><td>4 for 1 emerald</td></tr><tr><td>Gold Nugget</td><td>27 for 1 emerald</td></tr><tr><td>Block of Gold</td><td>3 emeralds</td></tr><tr><td>Lapis Lazuli</td><td>4 for 1 emerald</td></tr><tr><td>Block of Lapis Lazuli</td><td>4 for 9 emeralds</td></tr><tr><td>Redstone Dust</td><td>8 for 1 emerald</td></tr><tr><td>Block of Redstone</td><td>8 for 9 emeralds</td></tr><tr><td>Iron Ingot</td><td>4 for 1 emerald</td></tr><tr><td>Raw Iron</td><td>5 for 1 emerald</td></tr><tr><td>Iron Nugget</td><td>36 for 1 emerald</td></tr><tr><td>Block of Iron</td><td>4 for 9 emeralds</td></tr><tr><td>Copper Ingot</td><td>10 for 1 emerald</td></tr><tr><td>Raw Copper</td><td>12 for 1 emerald</td></tr><tr><td>Block of Copper</td><td>10 for 9 emeralds</td></tr><tr><td>Coal or Charcoal</td><td>15 for 1 emerald</td></tr><tr><td>Block of Coal</td><td>15 for 9 emeralds</td></tr><tr><td>Nether Quartz</td><td>12 for 1 emerald</td></tr><tr><td>Amethyst Shard</td><td>8 for 1 emerald</td></tr></table>
 
