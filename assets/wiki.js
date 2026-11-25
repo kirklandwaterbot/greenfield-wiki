@@ -233,7 +233,7 @@ document.addEventListener("click", e => {
 		for (const m of document.querySelectorAll(".loopmap")) {
 			const wrap = m.parentElement;
 			const w = parseFloat(m.style.width) || m.offsetWidth;
-			const z = Math.min(1, (wrap.clientWidth - 2) / w);
+			const z = Math.max(0.85, Math.min(1, (wrap.clientWidth - 2) / w)); // never so small it cannot be read: scroll instead
 			m.style.zoom = z < 0.999 ? String(z) : "";
 		}
 	};
