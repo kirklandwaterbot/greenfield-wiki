@@ -13,6 +13,41 @@
 	const searchInput = $(".tm-search input");
 	const suggest = $(".tm-suggest");
 	const opts = {unused: true, sidings: true, labels: true};
+	// light / dark themes for the canvas (the page's own colours switch with [data-theme] in trackmap.css)
+	const THEMES = {
+		light: {bg: "#f7f7f4", grid: "rgba(0,0,0,.055)", gridText: "rgba(0,0,0,.35)", stFill: "rgba(0,0,0,.045)", stStroke: "rgba(0,0,0,.14)",
+			stHoverFill: "rgba(51,102,204,.14)", stHoverStroke: "rgba(51,102,204,.6)", unused: "#959aa0", siding: "#8f959b", platform: "#222",
+			halo: "rgba(255,255,255,.92)", text: "#111", textOther: "#444", dotFill: "#fff", dotStroke: "#222", hoverTrack: "rgba(255,255,255,.85)",
+			casing: "rgba(0,0,0,.55)", casingFor: (lum, sat) => lum > 0.62 || (sat < 0.15 && lum > 0.12)},
+		dark: {bg: "#15181c", grid: "rgba(255,255,255,.06)", gridText: "rgba(255,255,255,.4)", stFill: "rgba(255,255,255,.05)", stStroke: "rgba(255,255,255,.16)",
+			stHoverFill: "rgba(110,160,255,.18)", stHoverStroke: "rgba(110,160,255,.7)", unused: "#8a9099", siding: "#6f767e", platform: "#e8eaed",
+			halo: "rgba(21,24,28,.9)", text: "#f1f3f5", textOther: "#c3c7cc", dotFill: "#15181c", dotStroke: "#e8eaed", hoverTrack: "rgba(0,0,0,.6)",
+			casing: "rgba(255,255,255,.6)", casingFor: (lum, sat) => lum < 0.22},
+	};
+	let themeName = "light";
+	try { themeName = localStorage.getItem("gf-trackmap-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch (e) { /* storage off */ }
+	let T = THEMES[themeName] || THEMES.light;
+	const luminance = c => {
+		const v = parseInt(String(c).replace("#", ""), 16) || 0;
+		const f = x => { x /= 255; return x <= 0.03928 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4); };
+		return 0.2126 * f((v >> 16) & 255) + 0.7152 * f((v >> 8) & 255) + 0.0722 * f(v & 255);
+	};
+	const lumCache = new Map();
+	const lum = c => { if (!lumCache.has(c)) lumCache.set(c, luminance(c)); return lumCache.get(c); };
+	const sat = c => {
+		const v = parseInt(String(c).replace("#", ""), 16) || 0, r = (v >> 16) & 255, g = (v >> 8) & 255, b = v & 255;
+		const mx = Math.max(r, g, b), mn = Math.min(r, g, b);
+		return mx ? (mx - mn) / mx : 0;
+	};
+	const needsCasing = c => T.casingFor(lum(c), sat(c));
+	function applyTheme(name) {
+		themeName = THEMES[name] ? name : "light";
+		T = THEMES[themeName];
+		document.documentElement.dataset.theme = themeName;
+		const b = document.querySelector(".tm-theme");
+		if (b) { b.textContent = themeName === "dark" ? "☀" : "☾"; b.title = themeName === "dark" ? "Light mode" : "Dark mode"; }
+		try { localStorage.setItem("gf-trackmap-theme", themeName); } catch (e) { /* storage off */ }
+	}
 	const links = new Map((window.GF_LINKS || []).map(([d, n, u]) => [`${d}|${n}`, u]));
 
 	let data = null; // whole upload
@@ -190,7 +225,7 @@
 	function render() {
 		pending = false;
 		ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-		ctx.fillStyle = "#f7f7f4";
+		ctx.fillStyle = T.bg;
 		ctx.fillRect(0, 0, W, H);
 		if (!dim) return;
 		const s = view.s;
@@ -211,8 +246,8 @@
 			for (const st of dim.stations) {
 				if (st.x1 < vx0 || st.x0 > vx1 || st.z1 < vz0 || st.z0 > vz1) continue;
 				const [x0, y0] = toScreen(st.x0, st.z0), [x1, y1] = toScreen(st.x1, st.z1);
-				ctx.fillStyle = st === hover ? "rgba(51,102,204,.14)" : "rgba(0,0,0,.045)";
-				ctx.strokeStyle = st === hover ? "rgba(51,102,204,.6)" : "rgba(0,0,0,.14)";
+				ctx.fillStyle = st === hover ? T.stHoverFill : T.stFill;
+				ctx.strokeStyle = st === hover ? T.stHoverStroke : T.stStroke;
 				roundRect(x0, y0, x1 - x0, y1 - y0, Math.min(8, (x1 - x0) / 4));
 				ctx.fill();
 				ctx.stroke();
@@ -239,12 +274,15 @@
 		}
 		ctx.globalAlpha = dimmed ? 0.35 : 1;
 		if (nGrey) {
-			ctx.strokeStyle = "#b9bcc0";
-			ctx.lineWidth = Math.max(1, w * 0.8);
+			// tracks with no line are dotted and thinner, so they never look like a grey line such as Silver or Gray
+			ctx.strokeStyle = T.unused;
+			ctx.lineWidth = Math.max(1.8, w * 0.6);
+			ctx.setLineDash([0.01, Math.max(3, w * 1.4)]);
 			ctx.stroke(grey);
+			ctx.setLineDash([]);
 		}
 		if (nSide) {
-			ctx.strokeStyle = "#9ea3a8";
+			ctx.strokeStyle = T.siding;
 			ctx.lineWidth = Math.max(1, w * 0.8);
 			ctx.setLineDash([Math.max(3, w * 2), Math.max(2, w * 1.5)]);
 			ctx.stroke(sidings);
@@ -263,7 +301,7 @@
 		}
 		if (nCase) {
 			ctx.globalAlpha = dimmed ? 0.35 : 1;
-			ctx.strokeStyle = "#222";
+			ctx.strokeStyle = T.platform;
 			ctx.lineWidth = w + Math.max(3, w * 0.8);
 			ctx.lineCap = "butt";
 			ctx.stroke(casing);
@@ -280,6 +318,16 @@
 				trackPath(byColor.get(key), t, (k - (n - 1) / 2) * w);
 			}
 		}
+		// a thin contrasting edge under colours that are hard to see on the background (yellows and greys in light mode, dark blues in dark mode)
+		ctx.lineWidth = w + Math.max(1.2, Math.min(3, w * 0.35));
+		for (const [key, path] of byColor) {
+			const c = key[0] === "d" ? key.slice(1) : key;
+			if (!needsCasing(c)) continue;
+			ctx.globalAlpha = key[0] === "d" ? 0.12 : 1;
+			ctx.strokeStyle = T.casing;
+			ctx.stroke(path);
+		}
+		ctx.globalAlpha = 1;
 		ctx.lineWidth = w;
 		for (const [key, path] of byColor) {
 			const dimPath = key[0] === "d";
@@ -295,6 +343,12 @@
 				const k = bands.findIndex(b => b.lines.includes(highlight));
 				if (k >= 0) trackPath(path, t, (k - (bands.length - 1) / 2) * w);
 			}
+			if (needsCasing(dim.lines[highlight].color)) {
+				ctx.lineWidth = w + Math.max(1.2, Math.min(3, w * 0.35));
+				ctx.strokeStyle = T.casing;
+				ctx.stroke(path);
+				ctx.lineWidth = w;
+			}
 			ctx.strokeStyle = dim.lines[highlight].color;
 			ctx.stroke(path);
 		}
@@ -303,7 +357,7 @@
 		if (hover && hover.pts) {
 			const path = new Path2D();
 			trackPath(path, hover, 0);
-			ctx.strokeStyle = "rgba(255,255,255,.85)";
+			ctx.strokeStyle = T.hoverTrack;
 			ctx.lineWidth = Math.max(2, w * 0.45);
 			ctx.stroke(path);
 		}
@@ -329,7 +383,7 @@
 			step = c;
 			if (c * s >= 90) break;
 		}
-		ctx.strokeStyle = "rgba(0,0,0,.055)";
+		ctx.strokeStyle = T.grid;
 		ctx.lineWidth = 1;
 		ctx.beginPath();
 		for (let x = Math.ceil(vx0 / step) * step; x <= vx1; x += step) {
@@ -343,7 +397,7 @@
 			ctx.lineTo(W, Math.round(py) + 0.5);
 		}
 		ctx.stroke();
-		ctx.fillStyle = "rgba(0,0,0,.35)";
+		ctx.fillStyle = T.gridText;
 		ctx.font = "10px system-ui, sans-serif";
 		ctx.textAlign = "left";
 		ctx.textBaseline = "top";
@@ -382,8 +436,8 @@
 			if (placed.some(b => b[0] < box[2] && b[2] > box[0] && b[1] < box[3] && b[3] > box[1])) continue;
 			placed.push(box);
 			if (dot) {
-				ctx.fillStyle = "#fff";
-				ctx.strokeStyle = "#222";
+				ctx.fillStyle = T.dotFill;
+				ctx.strokeStyle = T.dotStroke;
 				ctx.lineWidth = 1.5;
 				ctx.beginPath();
 				ctx.arc(cx, cy, big ? 4 : 3, 0, Math.PI * 2);
@@ -394,14 +448,14 @@
 			const mainY = bottom - boxH + 8;
 			ctx.font = mainFont;
 			ctx.lineWidth = 3.5;
-			ctx.strokeStyle = "rgba(255,255,255,.92)";
+			ctx.strokeStyle = T.halo;
 			ctx.strokeText(text, cx, mainY);
-			ctx.fillStyle = "#111";
+			ctx.fillStyle = T.text;
 			ctx.fillText(text, cx, mainY);
 			if (other) {
 				ctx.font = otherFont;
 				ctx.strokeText(other, cx, mainY + 14);
-				ctx.fillStyle = "#444";
+				ctx.fillStyle = T.textOther;
 				ctx.fillText(other, cx, mainY + 14);
 			}
 			st.label = box;
@@ -594,7 +648,9 @@
 		saveHash();
 	}
 
+	applyTheme(themeName);
 	document.querySelectorAll(".tm-controls button").forEach(b => b.addEventListener("click", () => {
+		if (b.dataset.theme !== undefined) { applyTheme(themeName === "dark" ? "light" : "dark"); draw(); return; }
 		if (b.dataset.fit !== undefined) fit(dim && dim.bbox);
 		else zoomAt(W / 2, H / 2, b.dataset.zoom === "1" ? 2 : 0.5);
 		saveHash();

@@ -40,3 +40,31 @@ a { color: #3366cc; text-decoration: none; }
 	.tm-updated { width: 100%; margin: 0; order: 9; font-size: .72rem; }
 	.tm-coords { display: none; }
 }
+
+/* legend swatches */
+.sw { display: inline-block; width: 22px; height: 6px; border-radius: 3px; }
+.sw-unused { height: 3px; background: radial-gradient(circle, #a9adb2 1.4px, transparent 1.6px) 0 50% / 6px 3px repeat-x; }
+.sw-siding { background: repeating-linear-gradient(90deg, #8f959b 0 6px, transparent 6px 10px); }
+
+/* dark mode */
+:root[data-theme="dark"] { color-scheme: dark; }
+[data-theme="dark"] body { color: #e8eaed; background: #15181c; }
+[data-theme="dark"] a { color: #8ab4f8; }
+[data-theme="dark"] .tm-top { background: #1d2126; border-bottom-color: #343a41; }
+[data-theme="dark"] .tm-brand { color: #e8eaed; }
+[data-theme="dark"] .tm-title { border-left-color: #343a41; }
+[data-theme="dark"] .tm-search input, [data-theme="dark"] .tm-dim { background: #15181c; color: #e8eaed; border-color: #4a5058; }
+[data-theme="dark"] .tm-suggest { background: #1d2126; border-color: #4a5058; }
+[data-theme="dark"] .tm-suggest a { color: #e8eaed; }
+[data-theme="dark"] .tm-suggest a:hover { background: #2a3038; }
+[data-theme="dark"] .tm-updated, [data-theme="dark"] .tm-status { color: #aab0b7; }
+[data-theme="dark"] .tm-map { background: #15181c; }
+[data-theme="dark"] .tm-tip, [data-theme="dark"] .tm-highlight { background: #1d2126; border-color: #4a5058; color: #e8eaed; }
+[data-theme="dark"] .tm-tip small, [data-theme="dark"] .muted, [data-theme="dark"] .tm-coords { color: #9aa0a6; }
+[data-theme="dark"] .tm-controls button { background: #1d2126; color: #e8eaed; border-bottom-color: #343a41; }
+[data-theme="dark"] .tm-controls button:hover { background: #2a3038; }
+[data-theme="dark"] .tm-legend { background: rgba(29,33,38,.92); border-color: #343a41; color: #d5d8dc; }
+[data-theme="dark"] .tm-highlight button { background: #343a41; color: #e8eaed; }
+[data-theme="dark"] .dot { border-color: #e8eaed; background: #15181c; }
+[data-theme="dark"] .sw-unused { background: radial-gradient(circle, #8a9099 1.4px, transparent 1.6px) 0 50% / 6px 3px repeat-x; }
+[data-theme="dark"] .sw-siding { background: repeating-linear-gradient(90deg, #6f767e 0 6px, transparent 6px 10px); }
