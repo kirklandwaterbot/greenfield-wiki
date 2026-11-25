@@ -201,9 +201,12 @@
 				seen.add(v.id);
 				const old = trains.get(v.id);
 				const legKey = `${v.station1}>${v.station2}`;
+				// (compare with the leg it was on before Object.assign below overwrites it: otherwise a train that moves on to
+				// its next stretch kept its old progress there and slid back from near the far end)
+				const oldLeg = old ? old.legKey : null;
 				const t = old || {display: null};
-				Object.assign(t, v, {received, legKey, sameLeg: old && old.legKey === legKey});
-				if (!old || old.legKey !== legKey) {
+				Object.assign(t, v, {received, legKey, sameLeg: oldLeg === legKey});
+				if (oldLeg !== legKey) {
 					t.displayFraction = v.fraction;
 				}
 				trains.set(v.id, t);
@@ -214,21 +217,7 @@
 					late >= LATE_MS ? `Running ${Math.round(late / 60000)} min late` : null;
 			});
 			[...trains.keys()].forEach(id => seen.has(id) || trains.delete(id));
-			// simulated trains keep to the timetable, so the only congestion is trains queueing: more than one train on
-			// the same stretch between two stations at once - all but the front one are held up
-			if (options.source) {
-				const legs = new Map();
-				trains.forEach(t => {
-					if (!t.atStation && t.station2) {
-						const list = legs.get(t.legKey) || [];
-						list.push(t);
-						legs.set(t.legKey, list);
-					}
-				});
-				legs.forEach(list => list.sort((a, b) => b.fraction - a.fraction).forEach((t, i) => {
-					if (i > 0) t.congestion = "Queued behind another train";
-				}));
-			}
+			// simulated trains keep to the timetable and never stop between stations, so they are never shown as held up
 		}
 	};
 
