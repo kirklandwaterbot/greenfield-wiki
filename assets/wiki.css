@@ -326,3 +326,13 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .tl-dest .plat { margin: 0; }
 .tl-dest .tl-chips img.chip-img { width: 1.15em; height: 1.15em; vertical-align: -.2em; }
 .tl-labels .tl-top, .tl-labels .tl-bottom { display: flex; flex-direction: column; gap: 1px; }
+
+.fare-zones td { vertical-align: top; }
+.fare-zones td.fz-fare { text-align: center; font-weight: 600; }
+.fz-swatch { display: inline-block; width: .8em; height: .8em; border-radius: 2px; vertical-align: -.05em; }
+.fare-finder { display: flex; flex-wrap: wrap; gap: .5em 1em; align-items: center; margin: .6em 0 1em; padding: .7em 1em; border: 1px solid #c8ccd1; border-radius: 4px; background: #f8f9fa; }
+.fare-finder select { max-width: 16em; margin-left: .3em; }
+.fare-finder .ff-out { flex-basis: 100%; font-size: 1.05em; }
+.fare-finder .ff-out b { font-size: 1.3em; }
+[data-theme="dark"] .fare-finder { background: #202326; border-color: #3a3f44; }
+.fare-zones td:first-child { white-space: nowrap; }

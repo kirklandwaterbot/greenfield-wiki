@@ -11,7 +11,7 @@ The '''Transitica Railway Network''' is the rail system of [[Transitica]], built
 
 {{line-list}}
 
-See also the full [[List of lines]] and [[List of stations]].
+See also the full [[List of lines]] and [[List of stations]], and [[Fares]] for what trips cost.
 
 ## History
 

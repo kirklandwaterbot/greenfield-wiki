@@ -1,9 +1,11 @@
 """Build pages/data/fare-zones.json.
-Usage: python3 tools/fare-zones.py <tracker rows .json> <stations .json> <out .json> [largest zone size, blocks]
+Usage: python3 tools/fare-zones.py <tracker rows .json> <stations .json> <out .json> <largest zone size, blocks> <track-map.json.gz>
   tracker rows: the Transitica Station Tracker's Stations!A:G rows ([Area, Station, Other names, Lines, X, Y, Z])
   stations: [[dim, x, z, zone, name], ...] for the overworld stations (what the wiki puts on the track map)
 Each tracker Area is one fare zone; an Area wider than the size limit is split at its biggest gaps, and the zones
-are then tiled into rectangles with straight cuts so neighbouring zones share a border."""
+are then tiled into rectangles with straight cuts so neighbouring zones share a border. Each zone only covers the
+ground near its tracks: the map is cut into cells, a cell is kept if a track in service (or a station) is in or next
+to it, and it belongs to the zone whose tile its middle is in. Neighbouring kept cells are merged into rectangles."""
 import json, math, collections, sys
 rows = json.load(open(sys.argv[1]))
 wz = [r for r in json.load(open(sys.argv[2])) if r[0] == 0]
@@ -84,10 +86,74 @@ def part(rect, pts):
     if ax == 0: part((x1, z1, c, z2), L); part((c, z1, x2, z2), R)
     else: part((x1, z1, x2, c), L); part((x1, c, x2, z2), R)
 part(root, st)
+# keep only the cells near tracks in service and stations
+import gzip
+CELL = 64
+tm = json.load(gzip.open(sys.argv[5]))
+dim = next(d for d in tm["dims"] if "overworld" in d["dimension"])
+used = set()
+def mark(x, z):
+    used.add((math.floor(x / CELL), math.floor(z / CELL)))
+for flags, y, lines, c in dim["tracks"]:
+    if not lines or flags & 2: continue
+    x = z = 0; prev = None
+    for i in range(0, len(c), 2):
+        x += c[i]; z += c[i + 1]
+        X, Z = x / 2, z / 2
+        if prev:
+            n = max(1, int(math.hypot(X - prev[0], Z - prev[1]) / (CELL / 3)))
+            for k in range(n + 1): mark(prev[0] + (X - prev[0]) * k / n, prev[1] + (Z - prev[1]) * k / n)
+        else: mark(X, Z)
+        prev = (X, Z)
+for p in st: mark(p['x'], p['z'])
+cells = {(cx + dx, cz + dz) for cx, cz in used for dx in (-1, 0, 1) for dz in (-1, 0, 1)}
+def tile_zone(x, z):
+    for r in rects:
+        if r[0] <= x < r[2] and r[1] <= z < r[3]: return r[4]
+    return min(rects, key=lambda r: max(r[0] - x, 0, x - r[2]) ** 2 + max(r[1] - z, 0, z - r[3]) ** 2)[4]
+zone_of = {c: tile_zone((c[0] + 0.5) * CELL, (c[1] + 0.5) * CELL) for c in cells}
+# runs along each row, then stack identical runs of neighbouring rows
+rows = collections.defaultdict(list)
+for (cx, cz), zi in zone_of.items(): rows[cz].append((cx, zi))
+runs = []
+for cz, lst in rows.items():
+    lst.sort(); start = prev = lst[0][0]; zi = lst[0][1]
+    for cx, zz in lst[1:] + [(None, None)]:
+        if cx is not None and cx == prev + 1 and zz == zi: prev = cx; continue
+        runs.append([start, prev + 1, cz, zi])
+        if cx is not None: start = prev = cx; zi = zz
+open_ = {}
+merged = []
+for x1, x2, cz, zi in sorted(runs, key=lambda r: (r[2], r[0])):
+    k = (x1, x2, zi)
+    if k in open_ and open_[k][3] == cz:
+        open_[k][3] = cz + 1
+    else:
+        r = [x1, cz, x2, cz + 1, zi]; merged.append(r); open_[k] = r
+tiles = rects
+rects = [[r[0] * CELL, r[1] * CELL, r[2] * CELL, r[3] * CELL, r[4]] for r in merged]
+# where to put each zone's name: the kept cell nearest the middle of its stations
+label = {}
+for zi in range(len(zones)):
+    P = [p for p in st if p['zone'] == zi]
+    mx, mz = sum(p['x'] for p in P) / len(P), sum(p['z'] for p in P) / len(P)
+    c = min((c for c, z in zone_of.items() if z == zi), key=lambda c: ((c[0] + 0.5) * CELL - mx) ** 2 + ((c[1] + 0.5) * CELL - mz) ** 2)
+    label[zi] = [round((c[0] + 0.5) * CELL), round((c[1] + 0.5) * CELL)]
+# fare position of each zone (MTR charges 2 + |dZone1| + |dZone2| + |dZone3|): its stations' middle on a hexagonal
+# grid of 1,000 blocks, so the fare between zones follows the straight-line distance between them
+S3 = math.sqrt(3) / 2
+hexes = []
+for zi in range(len(zones)):
+    P = [p for p in st if p['zone'] == zi]
+    mx, mz = sum(p['x'] for p in P) / len(P), sum(p['z'] for p in P) / len(P)
+    hexes.append([math.floor(a / 1000) for a in (mx, -mx / 2 + mz * S3, -mx / 2 - mz * S3)])
+lo = [min(h[a] for h in hexes) for a in range(3)]
+hexes = [[h[a] - lo[a] + 1 for a in range(3)] for h in hexes]
 # zone ids that ended up in >1 rect
-cnt = collections.Counter(r[4] for r in rects)
+cnt = collections.Counter(r[4] for r in tiles)
 print(len(zones), "zones", len(rects), "rects; split zones:", [zones[z]['name'] for z, c in cnt.items() if c > 1], file=sys.stderr)
 for z in zones: print(f"{z['name']:28} {z['n']}", file=sys.stderr)
-out = {"dim": "overworld", "note": "Fare zones: one per small city, several for big ones. Each rectangle is [x1, z1, x2, z2, zone]. Built by tools/fare-zones.py.",
-       "zones": [{"name": z["name"], "area": z["area"]} for z in zones], "rects": rects}
+out = {"dim": "overworld", "cell": CELL, "note": "Fare zones: one per small city, several for big ones. Each rectangle is [x1, z1, x2, z2, zone]; zones cover only the ground near their tracks. Built by tools/fare-zones.py.",
+       "zones": [{"name": z["name"], "area": z["area"], "label": label[i], "fare": hexes[i], "stations": z["n"]} for i, z in enumerate(zones)], "rects": rects}
+print(len(rects), "rectangles", file=sys.stderr)
 open(sys.argv[3], "w").write(json.dumps(out, ensure_ascii=False).replace("], [", "],\n["))

@@ -216,6 +216,29 @@
 		return out;
 	}
 
+	// fare zone fills and outlines, built once in world coordinates from the zone rectangles (all on a grid of fz.cell blocks)
+	let zoneShapesCache = null;
+	function zoneShapes() {
+		if (zoneShapesCache) return zoneShapesCache;
+		const C = fz.cell || 64, cellZone = new Map(), fill = new Map(), edge = new Map();
+		for (const [x1, z1, x2, z2, zi] of fz.rects) {
+			if (!fill.has(zi)) fill.set(zi, new Path2D());
+			fill.get(zi).rect(x1, z1, x2 - x1, z2 - z1);
+			for (let x = x1; x < x2; x += C) for (let z = z1; z < z2; z += C) cellZone.set(x + "," + z, zi);
+		}
+		// an edge wherever the cell next door is empty or in another zone (drawn by each side's zone)
+		for (const [k, zi] of cellZone) {
+			const [x, z] = k.split(",").map(Number);
+			if (!edge.has(zi)) edge.set(zi, new Path2D());
+			const p = edge.get(zi), inset = C * 0.02;
+			if (cellZone.get(x + "," + (z - C)) !== zi) { p.moveTo(x, z + inset); p.lineTo(x + C, z + inset); }
+			if (cellZone.get(x + "," + (z + C)) !== zi) { p.moveTo(x, z + C - inset); p.lineTo(x + C, z + C - inset); }
+			if (cellZone.get((x - C) + "," + z) !== zi) { p.moveTo(x + inset, z); p.lineTo(x + inset, z + C); }
+			if (cellZone.get((x + C) + "," + z) !== zi) { p.moveTo(x + C - inset, z); p.lineTo(x + C - inset, z + C); }
+		}
+		return (zoneShapesCache = {fill, edge});
+	}
+
 	function trackPath(path, t, offset) {
 		const p = t.pts, nr = t.nrm, s = view.s, ox = W / 2 - view.x * s, oz = H / 2 - view.z * s;
 		const step = s < 0.03 && p.length > 4 ? Math.max(2, Math.floor(0.6 / (s * 8)) * 2) : 2; // fewer points when far out
@@ -239,20 +262,17 @@
 		const [vx0, vz0] = toWorld(-20, -20), [vx1, vz1] = toWorld(W + 20, H + 20);
 		drawGrid(vx0, vz0, vx1, vz1);
 
-		// fare zones: rectangles that tile the map, each tinted in its zone's colour with a border between neighbours
+		// fare zones: the ground near each zone's tracks, tinted in the zone's colour, with a line where zones meet
 		if (opts.zones && fz.dims.includes(dim.index)) {
+			const z = zoneShapes();
 			ctx.save();
-			for (const r of fz.rects) {
-				if (r[2] < vx0 || r[0] > vx1 || r[3] < vz0 || r[1] > vz1) continue;
-				const [ax, ay] = toScreen(r[0], r[1]), [bx, by] = toScreen(r[2], r[3]);
-				ctx.globalAlpha = themeName === "dark" ? 0.2 : 0.16;
-				ctx.fillStyle = zoneColor(r[4]);
-				ctx.fillRect(ax, ay, bx - ax, by - ay);
-				ctx.globalAlpha = themeName === "dark" ? 0.7 : 0.6;
-				ctx.strokeStyle = zoneColor(r[4]);
-				ctx.lineWidth = 1.5;
-				ctx.strokeRect(ax + 0.75, ay + 0.75, bx - ax - 1.5, by - ay - 1.5);
-			}
+			ctx.setTransform(dpr * s, 0, 0, dpr * s, dpr * (W / 2 - view.x * s), dpr * (H / 2 - view.z * s));
+			ctx.globalAlpha = themeName === "dark" ? 0.2 : 0.16;
+			for (const [zi, path] of z.fill) { ctx.fillStyle = zoneColor(zi); ctx.fill(path); }
+			ctx.globalAlpha = themeName === "dark" ? 0.8 : 0.7;
+			ctx.lineWidth = 1.6 / s;
+			ctx.lineCap = "square";
+			for (const [zi, path] of z.edge) { ctx.strokeStyle = zoneColor(zi); ctx.stroke(path); }
 			ctx.restore();
 		}
 
@@ -477,22 +497,21 @@
 				ctx.fillText(name, px, py + 0.5);
 			}
 		}
-		// fare zone names: once per zone, in the middle of its biggest rectangle (kept on screen while that rectangle is)
-		if (opts.zones && fz.dims.includes(dim.index)) {
-			const big = new Map();
-			for (const r of fz.rects) { const area = (r[2] - r[0]) * (r[3] - r[1]); if (!big.has(r[4]) || big.get(r[4])[1] < area) big.set(r[4], [r, area]); }
+		// fare zone names: once per zone, near the middle of its stations
+		if (opts.zones && fz.dims.includes(dim.index) && s > 0.015) {
 			ctx.font = `700 12px system-ui, sans-serif`;
 			ctx.textAlign = "center"; ctx.textBaseline = "middle";
-			for (const [zi, [r]] of big) {
-				if (r[2] < vx0 || r[0] > vx1 || r[3] < vz0 || r[1] > vz1) continue;
-				const [ax, ay] = toScreen(Math.max(r[0], vx0), Math.max(r[1], vz0)), [bx, by] = toScreen(Math.min(r[2], vx1), Math.min(r[3], vz1));
-				const label = fz.names[zi] || "", tw = ctx.measureText(label).width + 12;
-				if (bx - ax < tw + 4 || by - ay < 22) continue;
-				const px = (ax + bx) / 2, py = (ay + by) / 2;
+			const placed = [];
+			fz.names.forEach((label, zi) => {
+				const at = fz.labels && fz.labels[zi];
+				if (!at || at[0] < vx0 || at[0] > vx1 || at[1] < vz0 || at[1] > vz1) return;
+				const [px, py] = toScreen(at[0], at[1]), tw = ctx.measureText(label).width + 12;
+				if (placed.some(([x, y, w]) => Math.abs(x - px) < (w + tw) / 2 + 4 && Math.abs(y - py) < 22)) return;
+				placed.push([px, py, tw]);
 				ctx.fillStyle = zoneColor(zi);
 				ctx.beginPath(); ctx.roundRect ? ctx.roundRect(px - tw / 2, py - 9, tw, 18, 9) : ctx.rect(px - tw / 2, py - 9, tw, 18); ctx.fill();
 				ctx.fillStyle = "#fff"; ctx.fillText(label, px, py + 0.5);
-			}
+			});
 		}
 
 		for (const st of dim.stations) st.label = null;
