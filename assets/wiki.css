@@ -456,7 +456,6 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .loopmap .lm-chips { display: inline-flex; gap: 2px; }
 .loopmap .lm-chips img.chip-img { width: 16px; height: 16px; vertical-align: middle; margin: 0; }
 .lm-details > summary { cursor: pointer; color: var(--link); margin: .3em 0; }
-.loopmap-wrap { clear: both; }
 .loopmap .lm-label > * { flex-shrink: 0; }
 .loopmap .lm-chips img.chip-img { flex-shrink: 0; }
 .loopmap .lm-join { transform: translateY(-50%); }
