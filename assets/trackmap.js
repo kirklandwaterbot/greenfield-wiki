@@ -14,7 +14,7 @@
 	const suggest = $(".tm-suggest");
 	const opts = {unused: true, sidings: true, labels: true, platforms: true, zones: false};
 	// fare zones and platform numbers, from the wiki (per dimension)
-	const zoneList = window.GF_ZONES || [], platList = window.GF_PLATFORMS || [];
+	const fz = window.GF_ZONES && !Array.isArray(window.GF_ZONES) ? window.GF_ZONES : {dims: [], names: [], rects: []}, platList = window.GF_PLATFORMS || [];
 	const zoneColor = z => `hsl(${(z * 137.508) % 360}, 70%, ${themeName === "dark" ? 58 : 45}%)`;
 	// light / dark themes for the canvas (the page's own colours switch with [data-theme] in trackmap.css)
 	const THEMES = {
@@ -237,16 +237,19 @@
 		const [vx0, vz0] = toWorld(-20, -20), [vx1, vz1] = toWorld(W + 20, H + 20);
 		drawGrid(vx0, vz0, vx1, vz1);
 
-		// fare zones: a wash of the zone's colour round every station, its number on top
-		if (opts.zones) {
-			const R = Math.max(260 * s, 14);
+		// fare zones: rectangles that tile the map, each tinted in its zone's colour with a border between neighbours
+		if (opts.zones && fz.dims.includes(dim.index)) {
 			ctx.save();
-			ctx.globalAlpha = themeName === "dark" ? 0.24 : 0.2;
-			for (const [d, x, z, zone] of zoneList) {
-				if (d !== dim.index || x < vx0 - 300 || x > vx1 + 300 || z < vz0 - 300 || z > vz1 + 300) continue;
-				const [px, py] = toScreen(x, z);
-				ctx.fillStyle = zoneColor(zone);
-				ctx.beginPath(); ctx.arc(px, py, R, 0, Math.PI * 2); ctx.fill();
+			for (const r of fz.rects) {
+				if (r[2] < vx0 || r[0] > vx1 || r[3] < vz0 || r[1] > vz1) continue;
+				const [ax, ay] = toScreen(r[0], r[1]), [bx, by] = toScreen(r[2], r[3]);
+				ctx.globalAlpha = themeName === "dark" ? 0.2 : 0.16;
+				ctx.fillStyle = zoneColor(r[4]);
+				ctx.fillRect(ax, ay, bx - ax, by - ay);
+				ctx.globalAlpha = themeName === "dark" ? 0.7 : 0.6;
+				ctx.strokeStyle = zoneColor(r[4]);
+				ctx.lineWidth = 1.5;
+				ctx.strokeRect(ax + 0.75, ay + 0.75, bx - ax - 1.5, by - ay - 1.5);
 			}
 			ctx.restore();
 		}
@@ -427,24 +430,21 @@
 				ctx.fillText(name, px, py + 0.5);
 			}
 		}
-		// fare zone numbers
-		if (opts.zones && s > 0.02) {
-			ctx.font = `700 11px system-ui, sans-serif`;
+		// fare zone names: once per zone, in the middle of its biggest rectangle (kept on screen while that rectangle is)
+		if (opts.zones && fz.dims.includes(dim.index)) {
+			const big = new Map();
+			for (const r of fz.rects) { const area = (r[2] - r[0]) * (r[3] - r[1]); if (!big.has(r[4]) || big.get(r[4])[1] < area) big.set(r[4], [r, area]); }
+			ctx.font = `700 12px system-ui, sans-serif`;
 			ctx.textAlign = "center"; ctx.textBaseline = "middle";
-			// far out: one label per zone, in the middle of its stations; close in: one per station
-			let spots = zoneList.filter(e => e[0] === dim.index);
-			if (s <= 0.15) {
-				const m = new Map();
-				for (const [d, x, z, zone] of spots) { const a = m.get(zone) || [d, 0, 0, zone, 0]; a[1] += x; a[2] += z; a[4]++; m.set(zone, a); }
-				spots = [...m.values()].map(([d, x, z, zone, n]) => [d, x / n, z / n, zone]);
-			}
-			for (const [, x, z, zone] of spots) {
-				if (x < vx0 || x > vx1 || z < vz0 || z > vz1) continue;
-				const [px, py] = toScreen(x, z);
-				const label = (s <= 0.15 ? "Zone " : "Z") + zone, tw = ctx.measureText(label).width + 8;
-				ctx.fillStyle = zoneColor(zone);
-				ctx.beginPath(); ctx.roundRect ? ctx.roundRect(px - tw / 2, py + 8, tw, 15, 7) : ctx.rect(px - tw / 2, py + 8, tw, 15); ctx.fill();
-				ctx.fillStyle = "#fff"; ctx.fillText(label, px, py + 16);
+			for (const [zi, [r]] of big) {
+				if (r[2] < vx0 || r[0] > vx1 || r[3] < vz0 || r[1] > vz1) continue;
+				const [ax, ay] = toScreen(Math.max(r[0], vx0), Math.max(r[1], vz0)), [bx, by] = toScreen(Math.min(r[2], vx1), Math.min(r[3], vz1));
+				const label = fz.names[zi] || "", tw = ctx.measureText(label).width + 12;
+				if (bx - ax < tw + 4 || by - ay < 22) continue;
+				const px = (ax + bx) / 2, py = (ay + by) / 2;
+				ctx.fillStyle = zoneColor(zi);
+				ctx.beginPath(); ctx.roundRect ? ctx.roundRect(px - tw / 2, py - 9, tw, 18, 9) : ctx.rect(px - tw / 2, py - 9, tw, 18); ctx.fill();
+				ctx.fillStyle = "#fff"; ctx.fillText(label, px, py + 0.5);
 			}
 		}
 
