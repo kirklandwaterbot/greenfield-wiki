@@ -232,3 +232,4 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .route.skipped li .stop { width: 10px; height: 10px; left: 9px; border-width: 2px; border-color: #a2a9b1; }
 .route.skipped li .name { font-size: .9rem; }
 .route.skipped li .name a { color: var(--muted); }
+.express-note{margin:.4em 0 .6em;padding:.35em .7em;border-left:4px solid #d4a017;background:rgba(212,160,23,.08);font-size:.95em}

@@ -227,6 +227,9 @@
 	// "X Express" and the X line, and these corridors. Such trains are drawn as a diamond.
 	const EXPRESS_CORRIDORS = [["Pink", "Purple"], ["Yellow", "Purple"], ["Blue", "Orange"], ["Azure", "Gray"], ["Helium (HE)", "Hydrogen (HY)"],
 		["Lithium (LI)", "Hydrogen (HY)"], ["Hydrogen (HY)", "Phi (Φ)"], ["M1", "Teal"]];
+	// stretches where a line runs express the whole way: [line, local line, from station, to station]
+	const EXPRESS_SECTIONS = [["Hydrogen (HY)", "Phi (Φ)", "Sayama-Minami", "Boston South Station"],
+		["Blue", "Orange", "Tranton Union Terminal", "Kalvin Hills"]];
 	let expressCache = {routes: null, legs: new Map()};
 	const baseName = name => String(name || "").split("|")[0].trim();
 	const expressLegs = () => {
@@ -261,6 +264,35 @@
 				const p = pos.get(a), q = pos.get(b);
 				return p && q ? Math.hypot(p.x - q.x, p.z - q.z) : 0;
 			};
+			// stated sections first: every leg inside them is express, and counts the local stops skipped
+			// between the two stations both lines serve that the leg lies between
+			const stationName = id => baseName(pos.get(id)?.name);
+			EXPRESS_SECTIONS.forEach(([line, partner, from, to]) => {
+				if (!byLine.has(line) || !byLine.has(partner)) return;
+				const served = new Set(byLine.get(line).flat());
+				const local = byLine.get(partner).reduce((a, b) => (b.length > a.length ? b : a), []);
+				byLine.get(line).forEach(stops => {
+					const iFrom = stops.findIndex(id => stationName(id) === from), iTo = stops.findIndex(id => stationName(id) === to);
+					if (iFrom < 0 || iTo < 0) return;
+					const span = new Set(stops.slice(Math.min(iFrom, iTo), Math.max(iFrom, iTo) + 1));
+					const shared = stops.filter(id => span.has(id) && local.includes(id));
+					const skippedBetween = (a, b) => {
+						const ia = local.indexOf(a), ib = local.indexOf(b);
+						return (ia < ib ? local.slice(ia + 1, ib) : local.slice(ib + 1, ia)).filter(id => !served.has(id)).length;
+					};
+					for (let i = 0; i + 1 < stops.length; i++) {
+						const a = stops[i], b = stops[i + 1];
+						if (!span.has(a) || !span.has(b)) continue;
+						// the shared stops either side of this leg
+						let lo = i, hi = i + 1;
+						while (lo > 0 && !shared.includes(stops[lo]) && span.has(stops[lo - 1])) lo--;
+						while (hi + 1 < stops.length && !shared.includes(stops[hi]) && span.has(stops[hi + 1])) hi++;
+						const info = {skipped: shared.includes(stops[lo]) && shared.includes(stops[hi]) ? skippedBetween(stops[lo], stops[hi]) : 0, partner};
+						legs.set(`${line}|${a}>${b}`, info);
+						legs.set(`${line}|${b}>${a}`, info);
+					}
+				});
+			});
 			pairs.forEach(([line, partner, own]) => {
 				const served = new Set(byLine.get(line).flat());
 				byLine.get(line).forEach(stops => {
@@ -277,6 +309,7 @@
 								for (let k = 1; k < pts.length; k++) along += dist(pts[k - 1], pts[k]);
 								if (along > 1.6 * dist(a, b)) continue;
 							}
+							if (legs.has(`${line}|${a}>${b}`)) break;
 							const info = {skipped: between.length, partner};
 							legs.set(`${line}|${a}>${b}`, info);
 							legs.set(`${line}|${b}>${a}`, info);
@@ -290,6 +323,7 @@
 		expressCache = {routes, legs};
 		return legs;
 	};
+	window.__gfExpressLegs = () => expressLegs();
 	const expressInfo = t => !t.atStation && t.station2 ? expressLegs().get(`${baseName(t.name)}|${t.station1}>${t.station2}`) || null : null;
 
 	// ---------------------------------------------------------------- geometry
@@ -478,7 +512,7 @@
 			`<b>${esc(line)}</b></div>` +
 			(dest ? `<div>to <b>${esc(dest)}</b></div>` : "") +
 			(where ? `<div>${where}</div>` : "") +
-			(expressInfo(t) ? `<div style="color:#ffd54f;font-weight:600">◆ Express: skipping ${expressInfo(t).skipped} station${expressInfo(t).skipped === 1 ? "" : "s"} the ${esc(expressInfo(t).partner)} line stops at</div>` : "") +
+			(expressInfo(t) ? `<div style="color:#ffd54f;font-weight:600">${expressInfo(t).skipped ? `◆ Express: skipping ${expressInfo(t).skipped} station${expressInfo(t).skipped === 1 ? "" : "s"} the ${esc(expressInfo(t).partner)} line stops at` : `◆ Express section`}</div>` : "") +
 			(t.congestion ? `<div style="color:#ff8a80;font-weight:600">⚠ ${esc(t.congestion)}</div>` : "") +
 			`<div style="opacity:.75">${t.atStation ? "Stopped" : kmh + " km/h"} · ${t.cars} car${t.cars === 1 ? "" : "s"}</div>`;
 		tooltip.style.display = "block";
