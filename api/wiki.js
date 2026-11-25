@@ -7,6 +7,7 @@ const zlib = require("zlib");
 const {GitHubStore, LocalStore} = require("../lib/store");
 const W = require("../lib/wiki");
 const {diffTable} = require("../lib/diff");
+const {getCache} = require("@vercel/functions");
 const config = require("../wiki.config.json");
 
 const REPO = process.env.WIKI_REPO || config.repo;
@@ -573,6 +574,64 @@ async function uploadTrackMap(req, res) {
 	return sendJson(res, 200, {ok: true, tracks});
 }
 
+// ======================= live trains (from the game, while the world is open) =======================
+// The Greenfield mod sends the trains' positions (signed with the track map key) every few seconds while the world is
+// open. They're kept in Vercel's runtime cache for a minute - nothing is written to the repo. The system map asks
+// /system-map/api/live; the reply to the game says whether anyone has asked lately, so it only sends often then.
+const LIVE_KEY = "gf-live-trains";
+const WATCH_KEY = "gf-live-watched";
+const LIVE_FRESH_MS = 20000;
+const LIVE_MAX_BYTES = 1024 * 1024;
+let liveCache = null;
+const cache = () => liveCache || (liveCache = getCache({namespace: "greenfield-wiki"}));
+
+function verifySigned(buffer, req) {
+	if (!config.trackMapPublicKey) return false;
+	const signature = Buffer.from(String(req.headers["x-greenfield-signature"] || ""), "base64");
+	try {
+		const key = crypto.createPublicKey({key: Buffer.from(config.trackMapPublicKey, "base64"), format: "der", type: "spki"});
+		return signature.length === 64 && crypto.verify(null, buffer, key, signature);
+	} catch (e) {
+		return false;
+	}
+}
+
+async function uploadLive(req, res) {
+	let gz;
+	try {
+		gz = await readRaw(req);
+	} catch (e) {
+		return sendJson(res, e.status || 400, {error: e.message});
+	}
+	if (!gz.length || gz.length > LIVE_MAX_BYTES) return sendJson(res, 413, {error: "Empty or too large."});
+	if (!verifySigned(gz, req)) return sendJson(res, 401, {error: "Bad signature."});
+	let data;
+	try {
+		data = JSON.parse(zlib.gunzipSync(gz).toString("utf8"));
+	} catch (e) {
+		return sendJson(res, 400, {error: "Unreadable."});
+	}
+	const now = Date.now();
+	const time = Number(data && data.time);
+	if (!time || !Array.isArray(data.vehicles) || Math.abs(now - time) > 120000) return sendJson(res, 400, {error: "Unexpected data (check the computer's clock)."});
+	const c = cache();
+	const current = await c.get(LIVE_KEY).catch(() => null);
+	if (!current || Number(current.time) < time) await c.set(LIVE_KEY, {time, received: now, vehicles: data.vehicles}, {ttl: 60, name: "live trains"});
+	const watched = Number(await c.get(WATCH_KEY).catch(() => null)) || 0;
+	return sendJson(res, 200, {ok: true, trains: data.vehicles.length, watched: now - watched < 90000});
+}
+
+async function liveTrains(res) {
+	const c = cache();
+	const now = Date.now();
+	const [live, watched] = await Promise.all([c.get(LIVE_KEY).catch(() => null), c.get(WATCH_KEY).catch(() => null)]);
+	if (!watched || now - Number(watched) > 20000) c.set(WATCH_KEY, now, {ttl: 300, name: "live trains watched"}).catch(() => null);
+	const fresh = live && now - Number(live.received || live.time) < LIVE_FRESH_MS;
+	return sendJson(res, 200, {code: 200, currentTime: now, text: "OK", version: 1,
+		data: fresh ? {live: true, time: Number(live.time), received: Number(live.received), vehicles: live.vehicles} : {live: false, vehicles: []}},
+	{"Cache-Control": "public, max-age=0, s-maxage=2"});
+}
+
 // ======================= entry =======================
 module.exports = async (req, res) => {
 	try {
@@ -580,6 +639,8 @@ module.exports = async (req, res) => {
 		const url = new URL(req.url, "http://x");
 		req.query = req.query || Object.fromEntries(url.searchParams);
 		if (req.method === "POST" && req.query.upload === "trackmap") return await uploadTrackMap(req, res);
+		if (req.method === "POST" && req.query.upload === "live") return await uploadLive(req, res);
+		if (req.query.special === "mtrmap" && req.query.name === "live") return await liveTrains(res);
 		if (req.query.special === "mtrmap") return await systemMapApi(req, res);
 		if (req.method === "POST") return await post(req, res);
 		const user = isLoggedIn(req);

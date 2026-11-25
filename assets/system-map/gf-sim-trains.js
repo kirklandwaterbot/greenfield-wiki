@@ -110,8 +110,33 @@
 		return out;
 	};
 
+	// Live trains: while the world is open the game sends the trains' positions to the wiki every few seconds
+	// (/system-map/api/live). When there are some, they're shown instead of the simulated ones.
+	let live = null, liveAt = 0, liveFetch = null;
+	const fetchLive = () => {
+		if (liveFetch || Date.now() - liveAt < 2500) return;
+		liveFetch = fetch("/system-map/api/live", {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(j => {
+			const was = !!live;
+			live = j && j.data && j.data.live ? j.data : null;
+			liveAt = Date.now();
+			window.gfLive = !!live;
+			if (was !== !!live) document.dispatchEvent(new CustomEvent("gf-live", {detail: !!live}));
+		}).catch(() => {
+		}).finally(() => liveFetch = null);
+	};
+	fetchLive();
+	setInterval(fetchLive, 2500);
+	// carry each moving train on by how long ago the game sent it
+	const liveNow = () => {
+		const age = Math.max(0, Math.min(10000, Date.now() - Number(live.received || live.time)));
+		return live.vehicles.map(v => {
+			if (v.atStation || !(v.speed > 0) || !(v.length > 0)) return v;
+			return {...v, fraction: Math.min(1, Number(v.fraction || 0) + v.speed * age / v.length)};
+		});
+	};
+
 	window.gfTrackerOptions = {
-		source: vehicles, visible: () => !!window.gfSim, button: false,
+		source: () => live ? liveNow() : window.gfSim ? vehicles() : [], visible: () => !!live || !!window.gfSim, button: false,
 		// stations with a lift, from the game's last upload
 		accessible: () => fetch("/system-map/api/accessible?dimension=0").then(r => r.ok ? r.json() : null).then(j => j && j.data || [])
 	};

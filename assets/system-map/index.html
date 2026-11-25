@@ -11,7 +11,7 @@
 <app-root></app-root>
 <script>try{window.gfSim=localStorage.getItem("gf-simulate")==="1"}catch(e){window.gfSim=false}</script>
 <div id="gf-bar"><a id="gf-wiki" href="/" title="Back to the Transitica Wiki"><img src="/assets/logo.svg" alt="" width="18" height="18"><span>Transitica Wiki</span></a><span id="gf-updated"></span>
-<button id="gf-sim" type="button" aria-pressed="false" title="Work out arrivals, departures and directions from the timetable"><span class="dot"></span><span class="label">Simulate trains</span></button><button id="gf-hide" type="button" aria-expanded="true" aria-controls="gf-bar" title="Hide this bar"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+<span id="gf-live" hidden title="The world is open: these are the trains running in the game right now"><span class="dot"></span>Live trains</span><button id="gf-sim" type="button" aria-pressed="false" title="Work out arrivals, departures and directions from the timetable"><span class="dot"></span><span class="label">Simulate trains</span></button><button id="gf-hide" type="button" aria-expanded="true" aria-controls="gf-bar" title="Hide this bar"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
 <div id="gf-note" hidden></div>
 <style>#gf-bar{position:fixed;left:10px;bottom:10px;z-index:1000;display:flex;align-items:center;gap:8px;padding:5px 6px 5px 10px;border-radius:10px;background:rgba(255,255,255,.94);color:#202122;font:13px system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.25);flex-wrap:wrap;max-width:calc(100vw - 20px)}
 #gf-wiki{display:flex;align-items:center;gap:7px;color:inherit;text-decoration:none}#gf-wiki:hover span{text-decoration:underline}#gf-updated{color:#54595d}
@@ -26,6 +26,10 @@ html.dark-theme #gf-sim[aria-pressed=true]{background:#123b30;border-color:#3cb4
 html.dark-theme #gf-sim[aria-pressed=true] .dot{background:#3cb48f;box-shadow:0 0 0 3px rgba(60,180,143,.25)}
 html.dark-theme #gf-note{background:#3a2f12;border-color:#a8841f;color:#f1e7cf}
 html.dark-theme #gf-wiki img{filter:brightness(1.15)}
+#gf-live{display:flex;align-items:center;gap:7px;font:600 13px system-ui,-apple-system,"Segoe UI",sans-serif;border:1px solid #14866d;background:#e8f2e8;color:#0b5c47;border-radius:8px;padding:6px 10px;min-height:32px}
+#gf-live[hidden],#gf-sim[hidden]{display:none}#gf-live .dot{width:9px;height:9px;border-radius:50%;background:#14866d;animation:gfpulse 1.6s ease-in-out infinite}
+@keyframes gfpulse{0%,100%{box-shadow:0 0 0 0 rgba(20,134,109,.45)}50%{box-shadow:0 0 0 5px rgba(20,134,109,0)}}
+html.dark-theme #gf-live{background:#123b30;border-color:#3cb48f;color:#bfeedd}html.dark-theme #gf-live .dot{background:#3cb48f}
 #gf-hide{display:flex;align-items:center;justify-content:center;width:28px;height:28px;padding:0;border:0;border-radius:7px;background:transparent;color:inherit;cursor:pointer}
 #gf-hide:hover{background:rgba(0,0,0,.07)}#gf-hide:focus-visible{outline:2px solid #36c;outline-offset:1px}#gf-hide svg{transition:transform .15s}
 html.dark-theme #gf-hide:hover{background:rgba(255,255,255,.1)}
@@ -39,6 +43,9 @@ const bar=document.getElementById("gf-bar"),hide=document.getElementById("gf-hid
 const fold=c=>{bar.classList.toggle("collapsed",c);hide.setAttribute("aria-expanded",String(!c));hide.title=c?"Show the wiki bar":"Hide this bar";if(c)note.hidden=true;};
 try{fold(localStorage.getItem("gf-bar-collapsed")==="1")}catch(e){}
 hide.addEventListener("click",()=>{const c=!bar.classList.contains("collapsed");fold(c);try{localStorage.setItem("gf-bar-collapsed",c?"1":"0")}catch(e){}});
+const livePill=document.getElementById("gf-live");
+const onLive=on=>{livePill.hidden=!on;btn.hidden=!!on;if(on)note.hidden=true;};
+document.addEventListener("gf-live",e=>onLive(!!e.detail));if(window.gfLive)onLive(true);
 btn.addEventListener("click",()=>{try{localStorage.setItem("gf-simulate",window.gfSim?"0":"1")}catch(e){}location.reload();});
 fetch("/system-map/api/updated").then(r=>r.ok?r.json():null).then(j=>{if(!j)return;
 if(j.generated){const m=Math.round((Date.now()-j.generated)/60000),t=m<1?"just now":m<60?m+" min ago":m<1440?Math.round(m/60)+" h ago":Math.round(m/1440)+" days ago";document.getElementById("gf-updated").textContent="· updated "+t;}

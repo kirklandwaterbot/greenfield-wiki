@@ -9,6 +9,7 @@
 		"node": ">=18"
 	},
 	"dependencies": {
+		"@vercel/functions": "^3.11.3",
 		"marked": "^18.2.1"
 	}
 }
