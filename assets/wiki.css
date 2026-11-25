@@ -441,3 +441,23 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .route-table tr.rt-back td { padding-top: 4px; padding-bottom: 4px; color: var(--muted); }
 .route-table tr.rt-back td.rt-ic { height: 30px; }
 .rt-caption { margin: .6em 0 0; }
+/* loop lines drawn as a loop */
+.loopmap-wrap { overflow-x: auto; margin: 1em 0; }
+.loopmap { position: relative; font-size: .88rem; }
+.loopmap svg { position: absolute; left: 0; top: 0; }
+.loopmap .lm-int { fill: var(--bg); stroke: var(--text); }
+.loopmap .lm-arrow { fill: var(--text); }
+.loopmap .lm-label { position: absolute; white-space: nowrap; display: flex; align-items: center; gap: 4px; line-height: 1.2; }
+.loopmap .lm-up { transform-origin: 0 50%; transform: translateY(-50%) rotate(-35deg); }
+.loopmap .lm-down { transform-origin: 0 50%; transform: translateY(-50%) rotate(35deg); }
+.loopmap .lm-left { transform: translateY(-50%); flex-direction: row-reverse; }
+.loopmap .lm-right { transform: translateY(-50%); }
+.loopmap .lm-end { font-weight: 700; }
+.loopmap .lm-chips { display: inline-flex; gap: 2px; }
+.loopmap .lm-chips img.chip-img { width: 16px; height: 16px; vertical-align: middle; margin: 0; }
+.lm-details > summary { cursor: pointer; color: var(--link); margin: .3em 0; }
+.loopmap-wrap { clear: both; }
+.loopmap .lm-label > * { flex-shrink: 0; }
+.loopmap .lm-chips img.chip-img { flex-shrink: 0; }
+.loopmap .lm-join { transform: translateY(-50%); }
+.loopmap .lm-below { width: 124px; flex-direction: column; text-align: center; white-space: normal; gap: 2px; }

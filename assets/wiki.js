@@ -226,3 +226,17 @@ document.addEventListener("click", e => {
 		try { localStorage.setItem("gf-theme", t); } catch (e) { /* storage off */ }
 	});
 })();
+
+// loop maps: shrink to fit the page width (they are drawn at full size and can be wider than the article)
+(function () {
+	const fit = () => {
+		for (const m of document.querySelectorAll(".loopmap")) {
+			const wrap = m.parentElement;
+			const w = parseFloat(m.style.width) || m.offsetWidth;
+			const z = Math.min(1, (wrap.clientWidth - 2) / w);
+			m.style.zoom = z < 0.999 ? String(z) : "";
+		}
+	};
+	if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fit); else fit();
+	window.addEventListener("resize", fit);
+})();
