@@ -2,13 +2,14 @@
 categories: [Transitica, Places]
 infobox:
   title: "Tranton"
-  Also called: "Tranton, Delaware County"
+  Also called: "Tranton County"
+  County of: "[[Greenfield]]"
   Transit services: "6"
   World: "[[Transitica]]"
 ---
 '''Tranton''' is a place in [[Transitica]].
 
-A bustling metropolis located northwest of Greenfield, often compared to New York City. It is the largest city in the county of Delaware, with a population of over 4.5 million people as of the 2020 census.
+A bustling metropolis located northwest of Greenfield, often compared to New York City. It makes up <a href="/wiki/Greenfield#Tranton_County">Tranton County</a>, one of the counties of [[Greenfield]], with a population of over 4.5 million people as of the 2020 census.
 
 Tranton was founded in 1683 by English colonists. Thanks to its location on the Atlantic Ocean and its access to major waterways, the city quickly grew into an important trading hub.
 

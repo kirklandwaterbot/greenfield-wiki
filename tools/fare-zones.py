@@ -2,12 +2,18 @@
 Usage: python3 tools/fare-zones.py <tracker rows .json> <stations .json> <out .json> <largest zone size, blocks> <track-map.json.gz>
   tracker rows: the Transitica Station Tracker's Stations!A:G rows ([Area, Station, Other names, Lines, X, Y, Z])
   stations: [[dim, x, z, zone, name], ...] for the overworld stations (what the wiki puts on the track map)
-Each tracker Area is one fare zone; an Area wider than the size limit is split at its biggest gaps, and the zones
+Each tracker Area (or Greenfield county, from pages/data/counties.json) is one fare zone; an Area wider than the size limit is split at its biggest gaps, and the zones
 are then tiled into rectangles with straight cuts so neighbouring zones share a border. Each zone only covers the
 ground near its tracks: the map is cut into cells, a cell is kept if a track in service (or a station) is in or next
 to it, and it belongs to the zone whose tile its middle is in. Neighbouring kept cells are merged into rectangles."""
 import json, math, collections, sys
 rows = json.load(open(sys.argv[1]))
+# Greenfield's counties (pages/data/counties.json) stand in for the tracker's Area for their stations
+import os
+_cpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pages", "data", "counties.json")
+if os.path.exists(_cpath):
+    _county = {n.strip().lower(): c["name"] for c in json.load(open(_cpath))["counties"] for n in c["stations"]}
+    rows = [[_county.get(r[1].strip().lower(), r[0])] + list(r[1:]) for r in rows]
 wz = [r for r in json.load(open(sys.argv[2])) if r[0] == 0]
 area_by_name = {}
 for r in rows: area_by_name.setdefault(r[1].strip(), []).append((int(r[4]), int(r[6]), r[0].strip()))
@@ -94,7 +100,7 @@ dim = next(d for d in tm["dims"] if "overworld" in d["dimension"])
 used = set()
 def mark(x, z):
     used.add((math.floor(x / CELL), math.floor(z / CELL)))
-for flags, y, lines, c in dim["tracks"]:
+for flags, y, lines, c, *_ in dim["tracks"]:
     if not lines or flags & 2: continue
     x = z = 0; prev = None
     for i in range(0, len(c), 2):

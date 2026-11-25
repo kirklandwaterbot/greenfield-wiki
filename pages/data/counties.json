@@ -1,0 +1,158 @@
+{
+ "city": "Greenfield",
+ "note": "Greenfield's counties: which county each station is in (fare zones follow them). Edited by hand; tools/fare-zones.py takes the Area column from the Station Tracker, with these counties in place of Greenfield and Tranton.",
+ "counties": [
+  {
+   "name": "Greenfield County",
+   "stations": [
+    "Greenfield Union Terminal",
+    "Market Street",
+    "Hall Street - Greenfield Courthouse",
+    "Bridge Street - Hunterspoint",
+    "Park Avenue",
+    "Komplex - Greenfield",
+    "Fort Franklin",
+    "Franklin University",
+    "Olympia",
+    "Mantro Mall",
+    "Lincoln Port",
+    "Greenfield Bus Terminal",
+    "Eagle Stadium",
+    "Eagle Island",
+    "Eagle Point",
+    "Old Georgetown",
+    "Georgetown",
+    "Veteran Boulevard",
+    "Raisewell Plaza",
+    "Baron's Bar",
+    "Longport Keys West",
+    "Downtown - Greenfield"
+   ]
+  },
+  {
+   "name": "Ashfield County",
+   "stations": [
+    "Ashfield Central",
+    "Ashfield Park",
+    "Ashfield East",
+    "Ashfield East Park",
+    "Ashfield East Waterfront",
+    "Ashfield Hospital",
+    "Ashfield Beach",
+    "Downtown Ashfield",
+    "Clinton",
+    "North Clinton",
+    "South Clinton",
+    "Genmar Stadium",
+    "Glenview",
+    "Glenview High"
+   ]
+  },
+  {
+   "name": "Melrose County",
+   "stations": [
+    "Melrose Mall",
+    "Melrose Parkway",
+    "Melrose West",
+    "Melrose South",
+    "Melrose East",
+    "Melrose North",
+    "Melrose Road",
+    "North Park",
+    "Ensen Center Arena"
+   ]
+  },
+  {
+   "name": "Westwood County",
+   "stations": [
+    "West Westwood",
+    "Westwood",
+    "Greenfield West",
+    "Gammapier",
+    "Zetapier",
+    "Deltapier",
+    "Westpoint",
+    "Ashfield West",
+    "Ashfield River"
+   ]
+  },
+  {
+   "name": "Dawson County",
+   "stations": [
+    "Dawson",
+    "Dawson East",
+    "Dawson Northeast",
+    "Whitestone",
+    "Whitestone Park",
+    "North Whitestone",
+    "Riverwood",
+    "Kennedy",
+    "Kennedy South",
+    "Kennedy Park",
+    "Ford Boulevard",
+    "Richmond",
+    "Vista Creek",
+    "Eastern Boulevard",
+    "Greenfield Eastern University",
+    "Longport Keys East"
+   ]
+  },
+  {
+   "name": "Los Llanos County",
+   "stations": [
+    "Los Llanos",
+    "Los Llanos Field",
+    "South Los Llanos",
+    "North Los Llanos",
+    "North Rio Pueblo",
+    "South Rio Pueblo",
+    "Sonora River",
+    "Rockwell Beach",
+    "Palma",
+    "Lannex",
+    "Dawson River",
+    "GIA Terminal 1",
+    "GIA Terminal 2",
+    "GIA Terminal 3",
+    "Short-Term Parking",
+    "Long-Term Parking",
+    "Greenfield East"
+   ]
+  },
+  {
+   "name": "Tranton County",
+   "stations": [
+    "Alcester East",
+    "Alcester West",
+    "Bridge View",
+    "Canary Town",
+    "Catskill City",
+    "Chevron Field West",
+    "Downtown North",
+    "Dunham Mile-Luton Village East",
+    "Dykewood",
+    "East City",
+    "Eastern Waterfront",
+    "Exeter & Downtown",
+    "Hedgebury-Luton Village West",
+    "Hickey Beach",
+    "Hickey Garden",
+    "Hogwards Upper",
+    "Kingham",
+    "Lexington Triangle",
+    "North Redding",
+    "Old Stanley",
+    "Oxstead",
+    "Portland",
+    "Portland Docks",
+    "Redding",
+    "Stalham",
+    "Thomas Collins International Airport",
+    "Tranton North East",
+    "Tranton Union Terminal",
+    "Upper Town",
+    "Vanderbilt"
+   ]
+  }
+ ]
+}

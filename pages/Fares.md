@@ -40,11 +40,11 @@ Every fare zone has three fare numbers, which place it on a grid of hexagons 1,0
 
 - a trip that starts and ends in the same zone costs '''$2''', however long it is;
 - a trip to a neighbouring zone usually costs '''$4 to $14''';
-- longer trips cost about $2 more for each kilometre between the middles of the two zones, the same in every direction. Greenfield 1 to Midtown Manhattan costs $13, and Greenfield 1 to Boston 1 costs $72.
+- longer trips cost about $2 more for each kilometre between the middles of the two zones, the same in every direction. Greenfield County to Midtown Manhattan costs $13, and Greenfield County to Boston 1 costs $72.
 
 ## Fare zones
 
-Each small city is a single fare zone, for example [[New Insta City]], [[Midtown Manhattan]], [[Tranton]] and [[Dustworks]]. Big cities and long lines are split into several zones. Greenfield has six zones, and zone 1 of a city is the one with its busiest station. A zone only covers the ground near its own tracks, and neighbouring zones meet at straight borders. The <a href="/map">track map</a> shows the zones when '''Fare zones''' is ticked.
+Each small city is a single fare zone, for example [[New Insta City]], [[Midtown Manhattan]] and [[Dustworks]]. [[Greenfield]] has one zone per county: <a href="/wiki/Greenfield#Counties">Greenfield, Ashfield, Melrose, Westwood, Dawson, Los Llanos and Tranton counties</a>. Other big cities and long lines are split into numbered zones, and zone 1 of a city is the one with its busiest station. A zone only covers the ground near its own tracks, and neighbouring zones meet at straight borders. The <a href="/map">track map</a> shows the zones when '''Fare zones''' is ticked.
 
 New stations get the fare zone of the area they are built in automatically. Each station's article also names its zone in the infobox.
 
