@@ -235,3 +235,12 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .express-note{margin:.4em 0 .6em;padding:.35em .7em;border-left:4px solid #d4a017;background:rgba(212,160,23,.08);font-size:.95em}
 .tp{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}.tp-cmd{user-select:all;white-space:nowrap;font-size:.85em}
 .tp-copy{font:inherit;font-size:.8em;padding:1px 7px;border:1px solid #a2a9b1;border-radius:4px;background:#f8f9fa;color:#202122;cursor:pointer}.tp-copy:hover{background:#eaecf0}
+
+/* platform numbers */
+.plat { display: inline-block; min-width: 1.5em; margin: 0 1px; padding: 0 4px; border: 1px solid #a2a9b1; border-radius: 3px; background: #f8f9fa; font-size: .75rem; font-weight: 700; line-height: 1.5; text-align: center; color: #202122; }
+.plats { white-space: nowrap; font-size: .75rem; color: var(--muted); margin-left: auto; }
+.route .plats + .km { margin-left: 0; }
+.loop-label .plats { margin-left: 4px; }
+.platforms td.plat-name { text-align: center; vertical-align: middle; }
+.platforms td.plat-name .plat { font-size: .95rem; min-width: 2em; }
+.platforms td.svc-line { white-space: nowrap; }
