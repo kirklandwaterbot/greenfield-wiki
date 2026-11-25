@@ -1,3 +1,0 @@
----
-redirect: "Foxtrot (FX) line"
----

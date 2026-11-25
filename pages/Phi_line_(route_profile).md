@@ -1,3 +1,0 @@
----
-redirect: "Phi (Φ) line"
----

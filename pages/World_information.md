@@ -4,20 +4,20 @@ infobox:
   title: "Transitica"
   Planet: "Overworld"
   Capital: "[[Greenfield]]"
-  Lines today: "70"
-  Stations today: "509"
+  Lines: "70"
+  Stations: "509"
   Transit agencies: "14"
 ---
-'''World information''' for [[Transitica]], from the [[Transitica route profiles]].
+'''World information''' for [[Transitica]].
 
 - '''Planet:''' Overworld
 - '''Content:''' Transitica, which looks like a Minecraft version of the contiguous United States, but with much more public transit built.
 - '''Capital and largest city:''' [[Greenfield]]
-- '''Today:''' 70 lines and 509 stations (see [[Transitica Railway Network]]), run by the [[Transit agencies]].
+- '''Network:''' 70 lines and 509 stations (see [[Transitica Railway Network]]), run by the [[Transit agencies]].
 
 ## Metropolitan areas and places
 
-Each place has its own page with the route profiles' full description. Transit services are as the route profiles listed them.
+Each place has its own page.
 
 <table class="wikitable"><tr><th>Place</th><th>About</th><th>Transit services</th></tr>
 <tr><td>[[Greenfield|Greenfield]]</td><td>Capital and largest city of Transitica, heavily inspired by Los Angeles.</td><td><a href="/wiki/Red_line" class="chip-link" title="Red line"><img class="chip-img" src="/images/bullet-red.png" alt="RD" loading="lazy"></a> <a href="/wiki/Blue_line" class="chip-link" title="Blue line"><img class="chip-img" src="/images/bullet-blue.png" alt="BL" loading="lazy"></a> <a href="/wiki/Yellow_line" class="chip-link" title="Yellow line"><img class="chip-img" src="/images/bullet-yellow.png" alt="YL" loading="lazy"></a> <a href="/wiki/Green_line" class="chip-link" title="Green line"><img class="chip-img" src="/images/bullet-green.png" alt="GR" loading="lazy"></a> <a href="/wiki/Emerald_line" class="chip-link" title="Emerald line"><img class="chip-img" src="/images/bullet-emerald.png" alt="EM" loading="lazy"></a> <a href="/wiki/Orange_line" class="chip-link" title="Orange line"><img class="chip-img" src="/images/bullet-orange.png" alt="OR" loading="lazy"></a> <a href="/wiki/Purple_line" class="chip-link" title="Purple line"><img class="chip-img" src="/images/bullet-purple.png" alt="PR" loading="lazy"></a> <a href="/wiki/Pink_line" class="chip-link" title="Pink line"><img class="chip-img" src="/images/bullet-pink.png" alt="PK" loading="lazy"></a> <a href="/wiki/Gray_line" class="chip-link" title="Gray line"><img class="chip-img" src="/images/bullet-gray.png" alt="GY" loading="lazy"></a> <a href="/wiki/Cyan_line" class="chip-link" title="Cyan line"><img class="chip-img" src="/images/bullet-cyan.png" alt="CY" loading="lazy"></a> <a href="/wiki/Teal_line" class="chip-link" title="Teal line"><img class="chip-img" src="/images/bullet-teal.png" alt="TL" loading="lazy"></a> <a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.png" alt="BR" loading="lazy"></a> <a href="/wiki/Maroon_line" class="chip-link" title="Maroon line"><img class="chip-img" src="/images/bullet-maroon.png" alt="MR" loading="lazy"></a> <a href="/wiki/Azure_line" class="chip-link" title="Azure line"><img class="chip-img" src="/images/bullet-azure.png" alt="AZ" loading="lazy"></a> <a href="/wiki/Silver_line" class="chip-link" title="Silver line"><img class="chip-img" src="/images/bullet-silver.png" alt="SL" loading="lazy"></a> <a href="/wiki/Indigo_line" class="chip-link" title="Indigo line"><img class="chip-img" src="/images/bullet-indigo.png" alt="IN" loading="lazy"></a></td></tr>
@@ -51,4 +51,3 @@ Each place has its own page with the route profiles' full description. Transit s
 
 - [[Transit agencies]]
 - [[Transitica airports]]
-- [[Transitica route profiles]]

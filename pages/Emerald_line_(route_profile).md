@@ -1,3 +1,0 @@
----
-redirect: "Emerald line"
----

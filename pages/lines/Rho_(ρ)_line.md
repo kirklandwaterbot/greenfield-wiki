@@ -2,27 +2,26 @@
 infobox:
   Operator: "[[TBDC Railways]]"
   Division: "TBDCR Division A (subway)"
-  Ideal rolling stock: "WMATA (Alstom) 6000 Series"
+  Rolling stock: "WMATA (Alstom) 6000 Series"
 ---
 {{route}}
 
 ## History
 
-In the [[Transitica route profiles]], an older planning document, this line was the '''TBDCR Rho Line''' (<img class="chip-img" src="/images/bullet-rho.png" alt="ρ" loading="lazy">), a subway line of the [[TBDC Railways]] (TBDCR Division A (subway)) with 2 stations between TBDC - Industry and TBDC Cruise Terminal.
+The line was first planned as the '''TBDCR Rho Line''' (<img class="chip-img" src="/images/bullet-rho.png" alt="ρ" loading="lazy">), a subway line of the [[TBDC Railways]] (TBDCR Division A (subway)) with 2 stations between TBDC - Industry and TBDC Cruise Terminal.
 
-## Route profile
+TBDC - Industry has since been renamed [[Industry]].
 
-The route profile still matches the line today: the same 2 stations, between the same termini. Some stations have been renamed since: TBDC - Industry → [[Industry]].
+## Rolling stock
 
-## Ideal rolling stock
-
-The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
-
-### WMATA (Alstom) 6000 Series
+The line's trains are modelled on the '''WMATA (Alstom) 6000 Series''' (see [[Transitica rolling stock]]).
 
 ![WMATA (Alstom) 6000 Series](/images/Transitica_WMATA_Alstom_6000_Series.jpg)
+
+The 6000 series are Washington Metro cars built by Alstom between 2006 and 2008. They have AC propulsion, LED signs and automated announcements, and run in married pairs across the system.
+
+In Transitica:
 
 - Cars: 2
 - Car Length: 22.86 m (75 ft)
 - Platform Length: 47 m (154.2 ft)
-

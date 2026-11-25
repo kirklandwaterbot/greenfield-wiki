@@ -27,7 +27,7 @@ The [[Transitica Railway Network]] links the world's cities, from [[Greenfield]]
 ## Did you know…
 
 - …that every station and line article on this wiki is written automatically from the in-game railway map, and updated whenever the map is republished?
-- …that the network was first planned in the [[Transitica route profiles]], where it was split between fourteen [[Transit agencies|transit agencies]]?
+- …that the network was first planned as the lines of fourteen [[Transit agencies|transit agencies]]?
 - …that you can add history, photos and trivia to any station by clicking **Edit** on its page?
 
 </div>

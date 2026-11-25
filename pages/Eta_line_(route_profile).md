@@ -1,3 +1,0 @@
----
-redirect: "Eta line"
----

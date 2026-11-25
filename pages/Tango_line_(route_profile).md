@@ -1,3 +1,0 @@
----
-redirect: "Tango (TG) line"
----

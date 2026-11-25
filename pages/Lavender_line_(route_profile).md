@@ -1,3 +1,0 @@
----
-redirect: "Lavender line"
----

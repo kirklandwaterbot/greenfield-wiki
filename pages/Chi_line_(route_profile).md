@@ -1,3 +1,0 @@
----
-redirect: "Chi (χ) line"
----

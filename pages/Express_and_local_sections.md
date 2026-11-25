@@ -1,9 +1,9 @@
 ---
 categories: [Transitica, Lists]
 ---
-On some corridors of [[Transitica]] one line runs '''express''', skipping stations, while another serves every stop ('''local'''). This page lists the express sections in the [[Transitica route profiles]], and the express services that run in the world today.
+On some corridors of [[Transitica]] one line runs '''express''', skipping stations, while another serves every stop ('''local'''). This page lists the express services.
 
-## Express services today
+## Express services
 
 ### <a href="/wiki/Green_Express_line" class="chip-link" title="Green Express line"><img class="chip-img" src="/images/bullet-green-express.png" alt="&lt;GR&gt;" loading="lazy"></a> [[Green Express line]]
 
@@ -38,29 +38,7 @@ Runs express between [[Kalvin Hills]] and [[Tranton Union Terminal]], skipping 2
 - between [[Thomas Collins International Airport]] and [[Catskill City]]: [[East City]], [[Hickey Beach]], [[Canary Town]], [[Redding]], [[Vanderbilt]], [[Tranton North East]], [[Portland Docks]], [[Portland]], [[Hogwards Upper]], [[Dykewood]], [[Hickey Garden]], [[Bridge View]], [[Downtown North]], [[Upper Town]]
 - between [[Lexington Triangle]] and [[Tranton Union Terminal]]: [[Exeter & Downtown]], [[Dunham Mile-Luton Village East]], [[Hedgebury-Luton Village West]], [[Chevron Field West]], [[Old Stanley]], [[Stalham]], [[Oxstead]], [[Kingham]]
 
-## In the route profiles
-
-The route profiles list these express/local sections. "Today" checks each skipped station against the lines as they run now.
-
-<table class="wikitable"><tr><th>Corridor</th><th>Line</th><th>Service</th><th>Skips</th><th>Today</th></tr>
-<tr><td rowspan="2">Park Avenue – Georgetown corridor</td><td><a href="/wiki/Pink_line" class="chip-link" title="Pink line"><img class="chip-img" src="/images/bullet-pink.png" alt="PK" loading="lazy"></a></td><td>Express</td><td>Veteran Blvd, Eagle Point, Raisewell Plaza and Eagle Island</td><td>Still skips 3; now stops at [[Eagle Island]]</td></tr>
-<tr><td><a href="/wiki/Purple_line" class="chip-link" title="Purple line"><img class="chip-img" src="/images/bullet-purple.png" alt="PR" loading="lazy"></a></td><td>Local</td><td>Serves all stops</td><td>Local</td></tr>
-<tr><td rowspan="2">Sonora River – GIA Short-Term Parking corridor</td><td><a href="/wiki/Yellow_line" class="chip-link" title="Yellow line"><img class="chip-img" src="/images/bullet-yellow.png" alt="YL" loading="lazy"></a></td><td>Express</td><td>North Los Llanos and North Rio Pueblo</td><td>No longer express: now stops at [[North Los Llanos]], [[North Rio Pueblo]]</td></tr>
-<tr><td><a href="/wiki/Purple_line" class="chip-link" title="Purple line"><img class="chip-img" src="/images/bullet-purple.png" alt="PR" loading="lazy"></a></td><td>Local</td><td>Serves all stops</td><td>Local</td></tr>
-<tr><td rowspan="2">Thomas Collins International Airport – Kalvin Hills corridor</td><td><a href="/wiki/Blue_line" class="chip-link" title="Blue line"><img class="chip-img" src="/images/bullet-blue.png" alt="BL" loading="lazy"></a></td><td>Express</td><td>Landport, Prospect Passage, Mount St and Beaver Blvd</td><td>Still skips 3 of them. 1 not in the world today</td></tr>
-<tr><td><a href="/wiki/Orange_line" class="chip-link" title="Orange line"><img class="chip-img" src="/images/bullet-orange.png" alt="OR" loading="lazy"></a></td><td>Local</td><td>Serves all stops</td><td>Local</td></tr>
-<tr><td rowspan="2">Unnamed corridor (along the Gray line)</td><td><a href="/wiki/Azure_line" class="chip-link" title="Azure line"><img class="chip-img" src="/images/bullet-azure.png" alt="AZ" loading="lazy"></a></td><td>Express</td><td>Lincoln Port, Greenfield Bus Terminal, Market Street, Park Avenue, Ashfield Park, Genmar Stadium, Clinton and Melrose West</td><td>Still skips them all</td></tr>
-<tr><td><a href="/wiki/Gray_line" class="chip-link" title="Gray line"><img class="chip-img" src="/images/bullet-gray.png" alt="GY" loading="lazy"></a></td><td>Local</td><td>Serves all stops</td><td>Local</td></tr>
-<tr><td rowspan="3">Oak Grove – Forest Hills West corridor</td><td><a href="/wiki/Helium_%28HE%29_line" class="chip-link" title="Helium (HE) line"><img class="chip-img" src="/images/bullet-helium.png" alt="HE" loading="lazy"></a></td><td>Express</td><td>Assembly, Haymarket, Downtown Crossing, Chinatown, Tufts Medical Center, Roxbury Crossing, Jackson Square, Stony Brook and Green Street</td><td>Still skips them all</td></tr>
-<tr><td><a href="/wiki/Lithium_%28LI%29_line" class="chip-link" title="Lithium (LI) line"><img class="chip-img" src="/images/bullet-lithium.png" alt="LI" loading="lazy"></a></td><td>Express</td><td>Roxbury Crossing, Jackson Square, Stony Brook and Green Street</td><td>Still skips them all</td></tr>
-<tr><td><a href="/wiki/Hydrogen_%28HY%29_line" class="chip-link" title="Hydrogen (HY) line"><img class="chip-img" src="/images/bullet-hydrogen.png" alt="HY" loading="lazy"></a></td><td>Local</td><td>Serves all stops</td><td>Local</td></tr>
-<tr><td rowspan="2">Sayama South – Boston South Station</td><td><a href="/wiki/Hydrogen_%28HY%29_line" class="chip-link" title="Hydrogen (HY) line"><img class="chip-img" src="/images/bullet-hydrogen.png" alt="HY" loading="lazy"></a></td><td>Express</td><td>Seishin (星心), Wickford Junction, TF Green Airport, South Attleboro, Attleboro, Mansfield, Sharon, Readville Junction, Hyde Park, Ruggles East, Framingham, West Natick, Natick Center, Wellesley Square, Wellesley Hills, Wellesley Farms, Auburndale, West Newton, Newtonville, Lansdowne, Boston Landing, Canton Junction, Canton Center, Stoughton, Needham Heights, Needham Center, Needham Junction, Hersey, West Roxbury, Highland, Bellevue, Roslindale Square, Fairmount, Blue Hill Avenue, Morton Street, Talbot Avenue, Four Corners/Geneva Avenue, Uphams Corner and Newmarket</td><td>Still skips them all</td></tr>
-<tr><td><a href="/wiki/Phi_%28%CE%A6%29_line" class="chip-link" title="Phi (Φ) line"><img class="chip-img" src="/images/bullet-phi.png" alt="Φ" loading="lazy"></a></td><td>Local</td><td>Serves all stops</td><td>Local</td></tr>
-<tr><td rowspan="2">Hastings Junction – Medford corridor</td><td><a href="/wiki/M1_line" class="chip-link" title="M1 line"><img class="chip-img" src="/images/bullet-m1.png" alt="M1" loading="lazy"></a></td><td>Express</td><td>Hastings, Hastings Riverside and Hastings West</td><td>Still skips them all</td></tr>
-<tr><td><a href="/wiki/Teal_line" class="chip-link" title="Teal line"><img class="chip-img" src="/images/bullet-teal.png" alt="TL" loading="lazy"></a></td><td>Local</td><td>Serves all stops</td><td>Local</td></tr>
-</table>
 
 ## See also
 
 - [[Interlined lines]]
-- [[Transitica route profiles]]

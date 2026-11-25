@@ -1,3 +1,0 @@
----
-redirect: "Omega (Ω) line"
----

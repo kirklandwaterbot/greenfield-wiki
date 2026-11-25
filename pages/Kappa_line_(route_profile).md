@@ -1,3 +1,0 @@
----
-redirect: "Kappa (κ) line"
----

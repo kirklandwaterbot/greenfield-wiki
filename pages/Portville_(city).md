@@ -4,9 +4,7 @@ infobox:
   title: "Portville (city)"
   World: "[[Transitica]]"
 ---
-<div class="mw-editnotice" style="overflow:hidden">This page comes from the <b>[[Transitica route profiles]]</b>, an older planning document for Transitica. It is <b>out of date</b>: some lines and stations have since been removed, renamed or merged (the Theta line, for example, no longer exists). The line and station articles show the network as it is today.</div>
-
-'''Portville''' is a place in [[Transitica]]. The [[Transitica route profiles]] describe it like this:
+'''Portville''' is a place in [[Transitica]].
 
 Portville is a small, but detailed city map with working cars, buses and trains The city is close to the sea with a big coral reef and small tropical islands and has over 50 various buildings. Most of them are furnished.
 
@@ -27,4 +25,3 @@ FEATURES:
 ## See also
 
 - [[Transitica]]
-- [[Transitica route profiles]]

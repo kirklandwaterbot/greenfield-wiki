@@ -2,30 +2,23 @@
 infobox:
   Operator: "[[Mineopolis Transport]]"
   Division: "MINEOT Underground (subway)"
-  Yard (route profile): "Western"
-  Ideal rolling stock: "CTA 5000 Series"
+  Rolling stock: "CTA 5000 Series"
 ---
 {{route}}
 
 ## History
 
-In the [[Transitica route profiles]], an older planning document, this line was the '''MINEOT Zeta Line''' (<img class="chip-img" src="/images/bullet-zeta.png" alt="ζ" loading="lazy">), a subway line of the [[Mineopolis Transport]] (MINEOT Underground (subway)) with 7 stations between TBDC - Downtown and Western Mineopolis.
+The line was first planned as the '''MINEOT Zeta Line''' (<img class="chip-img" src="/images/bullet-zeta.png" alt="ζ" loading="lazy">), a subway line of the [[Mineopolis Transport]] (MINEOT Underground (subway)) with 7 stations between TBDC - Downtown and Western Mineopolis.
 
-## Route profile
+## Rolling stock
 
-The route profile still matches the line today: the same 7 stations, between the same termini.
-
-### Operations in the route profile
-
-- '''Yard:''' Western (see [[Yards and depots]]).
-
-## Ideal rolling stock
-
-The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
-
-### CTA 5000 Series
+The line's trains are modelled on the '''CTA 5000 Series''' (see [[Transitica rolling stock]]).
 
 ![CTA 5000 Series](/images/Transitica_CTA_5000_Series.jpg)
+
+The 5000 series are 'L' cars built by Bombardier for the Chicago Transit Authority between 2009 and 2015. They have AC propulsion with regenerative braking, aisle-facing seats for more standing room, security cameras, and LED signs and automated announcements, and they run on most CTA lines.
+
+In Transitica:
 
 - Cars: 4
 - Car Length: 14.6 m (48 ft)
@@ -36,4 +29,3 @@ The route profile chose this real-world train for the line (see [[Transitica rol
 - Deceleration:
 - Electric system(s): TR, 600 V DC
 - Other Features:
-

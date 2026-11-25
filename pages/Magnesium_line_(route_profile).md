@@ -1,3 +1,0 @@
----
-redirect: "Magnesium (MG) line"
----

@@ -3,31 +3,29 @@ color: "#FFCE36"
 infobox:
   Operator: "[[Greenfield Transit Authority]]"
   Division: "GTA Subway"
-  Yard (route profile): "East and West Palma"
-  Ideal rolling stock: "MTA R179"
+  Rolling stock: "MTA R179"
 ---
 {{route}}
 
 ## History
 
-In the [[Transitica route profiles]], an older planning document, this line was the '''GTA Yellow Line''' (<img class="chip-img" src="/images/bullet-yellow.png" alt="YL" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 34 stations between World Trade Center and Greenfield Eastern University.
+The line was first planned as the '''GTA Yellow Line''' (<img class="chip-img" src="/images/bullet-yellow.png" alt="YL" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 34 stations between World Trade Center and Greenfield Eastern University.
 
-## Route profile
+大岳山 (Ōtake Mountain) has since been renamed [[Ōtakesan]]; 意江 (Iegō) has since been renamed [[Ie]]; 城苑川 (Joen River) has since been renamed [[Jōengawa]]; Komplex has since been renamed [[Komplex - Greenfield]]; GIA Short-Term Parking has since been renamed [[Short-Term Parking]].
 
-The route profile still matches the line today: the same 34 stations, between the same termini. Some stations have been renamed since: 大岳山 (Ōtake Mountain) → [[Ōtakesan]]; 意江 (Iegō) → [[Ie]]; 城苑川 (Joen River) → [[Jōengawa]]; Komplex → [[Komplex - Greenfield]]; GIA Short-Term Parking → [[Short-Term Parking]].
+## Operations
 
-### Operations in the route profile
-
-- '''Yard:''' East and West Palma (see [[Yards and depots]]).
 - '''Sonora River – GIA Short-Term Parking corridor:''' runs express, skipping North Los Llanos and North Rio Pueblo; shares the corridor with <a href="/wiki/Purple_line" class="chip-link" title="Purple line"><img class="chip-img" src="/images/bullet-purple.png" alt="PR" loading="lazy"></a> [[Purple line]] (local) (see [[Express and local sections]]).
 
-## Ideal rolling stock
+## Rolling stock
 
-The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
-
-### MTA R179
+The line's trains are modelled on the '''MTA R179''' (see [[Transitica rolling stock]]).
 
 ![MTA R179](/images/Transitica_MTA_R179.jpg)
+
+The R179 is a B Division car built by Bombardier in Plattsburgh, New York, delivered from 2016 to 2019. It replaced the R32 and R42 fleets on the J, Z, A and C, with FIND-style information displays, automated announcements and CBTC-ready equipment.
+
+In Transitica:
 
 - Cars: 3
 - Car Length: 18.3 m (60 ft)
@@ -38,4 +36,3 @@ The route profile chose this real-world train for the line (see [[Transitica rol
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 600 V DC
 - Other Features: FIND, CBTC
-

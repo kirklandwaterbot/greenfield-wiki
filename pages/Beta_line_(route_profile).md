@@ -1,3 +1,0 @@
----
-redirect: "Beta (β) line"
----

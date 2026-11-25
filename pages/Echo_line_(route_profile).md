@@ -1,3 +1,0 @@
----
-redirect: "Echo (EC) line"
----

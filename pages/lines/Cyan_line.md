@@ -2,31 +2,29 @@
 infobox:
   Operator: "[[Greenfield Transit Authority]]"
   Division: "GTA Commuter Rail"
-  Yard (route profile): "Greenfield Central, Chevron Field West"
-  Ideal rolling stock: "LIRR M9"
+  Rolling stock: "LIRR M9"
 ---
 {{route}}
 
 ## History
 
-In the [[Transitica route profiles]], an older planning document, this line was the '''GTA Cyan Line''' (<img class="chip-img" src="/images/bullet-cyan.png" alt="CY" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 40 stations between Waterton South and Porto Industrial.
+The line was first planned as the '''GTA Cyan Line''' (<img class="chip-img" src="/images/bullet-cyan.png" alt="CY" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 40 stations between Waterton South and Porto Industrial.
 
-## Route profile
+Oxstead South has since been renamed [[Oxstead]]; Sayama South (佐山南) has since been renamed [[Sayama-Minami]].
 
-The route profile still matches the line today: 40 stations between [[Waterton South]] and [[Porto Industrial]]. Its station table in the document is incomplete, though: it lists only 31 of them, leaving out [[Waterton South]], [[Waterton East]], [[Waterton Park]], [[Waterton Airport]], [[Kitamori]], [[Karitsuki]], [[Castelo do Porto]], [[Rua do Parque]], [[Porto Industrial]]. Stations renamed since: Oxstead South → [[Oxstead]]; Sayama South (佐山南) → [[Sayama-Minami]].
+## Operations
 
-### Operations in the route profile
+- '''Shared track''' with <a href="/wiki/Sapphire_line" class="chip-link" title="Sapphire line"><img class="chip-img" src="/images/bullet-sapphire.png" alt="SA" loading="lazy"></a> [[Sapphire line]] between Clark & Lake and Adams & Wabash (see [[Interlined lines]]).
 
-- '''Yards:''' Greenfield Central, Chevron Field West (see [[Yards and depots]]).
-- '''Shared track''' with <a href="/wiki/Ruby_line" class="chip-link" title="Ruby line"><img class="chip-img" src="/images/bullet-ruby.png" alt="RB" loading="lazy"></a> [[Ruby line]] and <a href="/wiki/Sapphire_line" class="chip-link" title="Sapphire line"><img class="chip-img" src="/images/bullet-sapphire.png" alt="SA" loading="lazy"></a> [[Sapphire line]] between Clark & Lake and Adams & Wabash (see [[Interlined lines]]).
+## Rolling stock
 
-## Ideal rolling stock
-
-The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
-
-### LIRR M9
+The line's trains are modelled on the '''LIRR M9''' (see [[Transitica rolling stock]]).
 
 ![LIRR M9](/images/Transitica_LIRR_M9.jpg)
+
+The M9 is the Long Island Rail Road's newest electric multiple unit, built by Kawasaki and in service since 2019. The married pairs run on 750 V DC third rail and have digital information screens, USB charging points, accessible toilets and security cameras.
+
+In Transitica:
 
 - Cars: 3
 - Car Length: 25.9 m (85 ft)
@@ -37,4 +35,3 @@ The route profile chose this real-world train for the line (see [[Transitica rol
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 750 V DC
 - Other Features:
-

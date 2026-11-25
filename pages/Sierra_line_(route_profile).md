@@ -1,3 +1,0 @@
----
-redirect: "Sierra (SR) line"
----

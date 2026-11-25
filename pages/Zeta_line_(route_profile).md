@@ -1,3 +1,0 @@
----
-redirect: "Zeta (ζ) line"
----

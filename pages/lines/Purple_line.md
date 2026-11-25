@@ -3,32 +3,30 @@ color: "#9900FF"
 infobox:
   Operator: "[[Greenfield Transit Authority]]"
   Division: "GTA Subway"
-  Yard (route profile): "East and West Palma"
-  Ideal rolling stock: "MTA R143"
+  Rolling stock: "MTA R143"
 ---
 {{route}}
 
 ## History
 
-In the [[Transitica route profiles]], an older planning document, this line was the '''GTA Purple Line''' (<img class="chip-img" src="/images/bullet-purple.png" alt="PR" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 35 stations between Tranton Union Terminal and Sea Beach.
+The line was first planned as the '''GTA Purple Line''' (<img class="chip-img" src="/images/bullet-purple.png" alt="PR" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 35 stations between Tranton Union Terminal and Sea Beach.
 
-## Route profile
+旧南鶴川駅 (Kyū Minami-Tsurukawa Eki) has since been renamed [[Kyū-Minami-Tsurukawa]]; Bridge Street has since been renamed [[Bridge Street - Hunterspoint]]; GIA Short-Term Parking has since been renamed [[Short-Term Parking]]; GIA Long-Term Parking has since been renamed [[Long-Term Parking]]; Grant - Main Streets has since been renamed [[Grant - Main Sts]].
 
-The route profile still matches the line today: the same 35 stations, between the same termini. Some stations have been renamed since: 旧南鶴川駅 (Kyū Minami-Tsurukawa Eki) → [[Kyū-Minami-Tsurukawa]]; Bridge Street → [[Bridge Street - Hunterspoint]]; GIA Short-Term Parking → [[Short-Term Parking]]; GIA Long-Term Parking → [[Long-Term Parking]]; Grant - Main Streets → [[Grant - Main Sts]].
+## Operations
 
-### Operations in the route profile
-
-- '''Yard:''' East and West Palma (see [[Yards and depots]]).
 - '''Park Avenue – Georgetown corridor:''' runs local, serving all stops; shares the corridor with <a href="/wiki/Pink_line" class="chip-link" title="Pink line"><img class="chip-img" src="/images/bullet-pink.png" alt="PK" loading="lazy"></a> [[Pink line]] (express) (see [[Express and local sections]]).
 - '''Sonora River – GIA Short-Term Parking corridor:''' runs local, serving all stops; shares the corridor with <a href="/wiki/Yellow_line" class="chip-link" title="Yellow line"><img class="chip-img" src="/images/bullet-yellow.png" alt="YL" loading="lazy"></a> [[Yellow line]] (express) (see [[Express and local sections]]).
 
-## Ideal rolling stock
+## Rolling stock
 
-The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
-
-### MTA R143
+The line's trains are modelled on the '''MTA R143''' (see [[Transitica rolling stock]]).
 
 ![MTA R143](/images/Transitica_MTA_R143.jpg)
+
+The R143 is a 60-foot B Division car built by Kawasaki in 2001–2003 for the BMT Canarsie Line (the L). It was the first New York subway car built for CBTC signalling, which lets trains on the L run closer together, and it has AC propulsion, automated announcements and LED displays.
+
+In Transitica:
 
 - Cars: 3
 - Car Length: 18.3 m (60 ft)
@@ -39,4 +37,3 @@ The route profile chose this real-world train for the line (see [[Transitica rol
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 600 V DC
 - Other Features: FIND, CBTC
-

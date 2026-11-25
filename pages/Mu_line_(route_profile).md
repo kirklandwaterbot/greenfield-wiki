@@ -1,3 +1,0 @@
----
-redirect: "Mu (μ) line"
----

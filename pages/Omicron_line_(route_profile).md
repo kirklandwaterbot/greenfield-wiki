@@ -1,3 +1,0 @@
----
-redirect: "Omicron (ο) line"
----

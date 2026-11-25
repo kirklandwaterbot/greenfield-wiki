@@ -2,32 +2,30 @@
 infobox:
   Operator: "[[Greenfield Transit Authority]]"
   Division: "GTA Commuter Rail"
-  Yard (route profile): "North Clinton"
-  Ideal rolling stock: "MNR M8"
+  Rolling stock: "MNR M8"
 ---
 {{route}}
 
 ## History
 
-In the [[Transitica route profiles]], an older planning document, this line was the '''GTA Indigo Line''' (<img class="chip-img" src="/images/bullet-indigo.png" alt="IN" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 15 stations between Grand Central - 42 St and Palma.
+The line was first planned as the '''GTA Indigo Line''' (<img class="chip-img" src="/images/bullet-indigo.png" alt="IN" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 15 stations between Grand Central - 42 St and Palma.
 
-## Route profile
+8 Ave - 50 St has since been renamed [[8 Av - 50th Street]].
 
-The route profile still matches the line today: the same 16 stations, between the same termini. Some stations have been renamed since: 8 Ave - 50 St → [[8 Av - 50th Street]].
+## Operations
 
-### Operations in the route profile
-
-- '''Yard:''' North Clinton (see [[Yards and depots]]).
 - '''Shared track''' with <a href="/wiki/Maroon_line" class="chip-link" title="Maroon line"><img class="chip-img" src="/images/bullet-maroon.png" alt="MR" loading="lazy"></a> [[Maroon line]] between Ashfield Park and Grand Central - 42 Street (see [[Interlined lines]]).
 - '''Shared track''' with <a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.png" alt="BR" loading="lazy"></a> [[Brown line]] between Ashfield East and Palma (see [[Interlined lines]]).
 
-## Ideal rolling stock
+## Rolling stock
 
-The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
-
-### MNR M8
+The line's trains are modelled on the '''MNR M8''' (see [[Transitica rolling stock]]).
 
 ![MNR M8](/images/Transitica_MNR_M8.jpg)
+
+The M8 is an electric multiple unit built by Kawasaki for Metro-North's New Haven Line, delivered from 2010 to 2015. It can run on 750 V DC third rail in New York and on 12.5 kV and 25 kV AC overhead lines in Connecticut, and it has automated announcements, electronic signs and accessible toilets.
+
+In Transitica:
 
 - Cars: 3
 - Car Length: 25.9 m (85 ft)
@@ -38,4 +36,3 @@ The route profile chose this real-world train for the line (see [[Transitica rol
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 750 V DC; OW
 - Other Features:
-

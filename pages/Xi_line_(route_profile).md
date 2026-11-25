@@ -1,3 +1,0 @@
----
-redirect: "Xi (Ξ) line"
----

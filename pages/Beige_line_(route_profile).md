@@ -1,3 +1,0 @@
----
-redirect: "Beige line"
----

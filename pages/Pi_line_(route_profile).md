@@ -1,3 +1,0 @@
----
-redirect: "Pi (π) line"
----

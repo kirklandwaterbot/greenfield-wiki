@@ -1,27 +1,26 @@
 ---
 infobox:
   Operator: "[[Seogyeong Mass Rapid Transit]]"
-  Ideal rolling stock: "Seoul Metro 5000 Series (5th generation)"
+  Rolling stock: "Seoul Metro 5000 Series (5th generation)"
 ---
 {{route}}
 
 ## History
 
-In the [[Transitica route profiles]], an older planning document, this line was the '''SMRT Chromium Line''' (<img class="chip-img" src="/images/bullet-chromium.png" alt="CR" loading="lazy">), a subway line of the [[Seogyeong Mass Rapid Transit]] with 4 stations between 지초 (Jicho) and 펀랜드 (Funland).
+The line was first planned as the '''SMRT Chromium Line''' (<img class="chip-img" src="/images/bullet-chromium.png" alt="CR" loading="lazy">), a subway line of the [[Seogyeong Mass Rapid Transit]] with 4 stations between 지초 (Jicho) and 펀랜드 (Funland).
 
-## Route profile
+펀랜드 (Funland) has since been renamed [[Funland - Seogyeong]].
 
-The route profile still matches the line today: the same 4 stations, between the same termini. Some stations have been renamed since: 펀랜드 (Funland) → [[Funland - Seogyeong]].
+## Rolling stock
 
-## Ideal rolling stock
-
-The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
-
-### Seoul Metro 5000 Series (5th generation)
+The line's trains are modelled on the '''Seoul Metro 5000 Series (5th generation)''' (see [[Transitica rolling stock]]).
 
 ![Seoul Metro 5000 Series (5th generation)](/images/Transitica_Seoul_Metro_5000_Series_5th_generation.jpg)
+
+The newest generation of 5000 series trains runs on Seoul Subway Line 5. The eight-car trains run on 1,500 V DC overhead lines and have digital information displays and security cameras.
+
+In Transitica:
 
 - Cars: 4
 - Car Length: 19.5 m
 - Platform Length: 90 m
-

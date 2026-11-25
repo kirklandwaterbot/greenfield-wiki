@@ -12,7 +12,10 @@
 	const coords = $(".tm-coords");
 	const searchInput = $(".tm-search input");
 	const suggest = $(".tm-suggest");
-	const opts = {unused: true, sidings: true, labels: true};
+	const opts = {unused: true, sidings: true, labels: true, platforms: true, zones: false};
+	// fare zones and platform numbers, from the wiki (per dimension)
+	const zoneList = window.GF_ZONES || [], platList = window.GF_PLATFORMS || [];
+	const zoneColor = z => `hsl(${(z * 137.508) % 360}, 70%, ${themeName === "dark" ? 58 : 45}%)`;
 	// light / dark themes for the canvas (the page's own colours switch with [data-theme] in trackmap.css)
 	const THEMES = {
 		light: {bg: "#f7f7f4", grid: "rgba(0,0,0,.055)", gridText: "rgba(0,0,0,.35)", stFill: "rgba(0,0,0,.045)", stStroke: "rgba(0,0,0,.14)",
@@ -234,6 +237,20 @@
 		const [vx0, vz0] = toWorld(-20, -20), [vx1, vz1] = toWorld(W + 20, H + 20);
 		drawGrid(vx0, vz0, vx1, vz1);
 
+		// fare zones: a wash of the zone's colour round every station, its number on top
+		if (opts.zones) {
+			const R = Math.max(260 * s, 14);
+			ctx.save();
+			ctx.globalAlpha = themeName === "dark" ? 0.24 : 0.2;
+			for (const [d, x, z, zone] of zoneList) {
+				if (d !== dim.index || x < vx0 - 300 || x > vx1 + 300 || z < vz0 - 300 || z > vz1 + 300) continue;
+				const [px, py] = toScreen(x, z);
+				ctx.fillStyle = zoneColor(zone);
+				ctx.beginPath(); ctx.arc(px, py, R, 0, Math.PI * 2); ctx.fill();
+			}
+			ctx.restore();
+		}
+
 		const w = Math.min(12, Math.max(1.6, s * 1.5)); // width of one line on a track, in pixels
 		const visible = [];
 		for (const t of dim.tracks) {
@@ -394,6 +411,41 @@
 			ctx.strokeStyle = T.hoverTrack;
 			ctx.lineWidth = Math.max(2, w * 0.45);
 			ctx.stroke(path);
+		}
+
+		// platform numbers when close in
+		if (opts.platforms && s > 0.9) {
+			ctx.font = `700 ${Math.min(13, 8 + s * 1.2)}px system-ui, sans-serif`;
+			ctx.textAlign = "center"; ctx.textBaseline = "middle";
+			for (const [d, x, z, name, color] of platList) {
+				if (d !== dim.index || x < vx0 || x > vx1 || z < vz0 || z > vz1) continue;
+				const [px, py] = toScreen(x + 0.5, z + 0.5);
+				const tw = ctx.measureText(name).width + 6, th = Math.min(16, 11 + s);
+				ctx.fillStyle = T.bg; ctx.strokeStyle = color; ctx.lineWidth = 1.5;
+				ctx.beginPath(); ctx.roundRect ? ctx.roundRect(px - tw / 2, py - th / 2, tw, th, 3) : ctx.rect(px - tw / 2, py - th / 2, tw, th); ctx.fill(); ctx.stroke();
+				ctx.fillStyle = T.text || (themeName === "dark" ? "#eaecf0" : "#202122");
+				ctx.fillText(name, px, py + 0.5);
+			}
+		}
+		// fare zone numbers
+		if (opts.zones && s > 0.02) {
+			ctx.font = `700 11px system-ui, sans-serif`;
+			ctx.textAlign = "center"; ctx.textBaseline = "middle";
+			// far out: one label per zone, in the middle of its stations; close in: one per station
+			let spots = zoneList.filter(e => e[0] === dim.index);
+			if (s <= 0.15) {
+				const m = new Map();
+				for (const [d, x, z, zone] of spots) { const a = m.get(zone) || [d, 0, 0, zone, 0]; a[1] += x; a[2] += z; a[4]++; m.set(zone, a); }
+				spots = [...m.values()].map(([d, x, z, zone, n]) => [d, x / n, z / n, zone]);
+			}
+			for (const [, x, z, zone] of spots) {
+				if (x < vx0 || x > vx1 || z < vz0 || z > vz1) continue;
+				const [px, py] = toScreen(x, z);
+				const label = (s <= 0.15 ? "Zone " : "Z") + zone, tw = ctx.measureText(label).width + 8;
+				ctx.fillStyle = zoneColor(zone);
+				ctx.beginPath(); ctx.roundRect ? ctx.roundRect(px - tw / 2, py + 8, tw, 15, 7) : ctx.rect(px - tw / 2, py + 8, tw, 15); ctx.fill();
+				ctx.fillStyle = "#fff"; ctx.fillText(label, px, py + 16);
+			}
 		}
 
 		for (const st of dim.stations) st.label = null;

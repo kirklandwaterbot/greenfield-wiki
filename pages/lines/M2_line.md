@@ -1,27 +1,26 @@
 ---
 infobox:
   Operator: "[[Mattupolis Metro]]"
-  Ideal rolling stock: "Vancouver Skytrain (Hyundai Rotem) EMU"
+  Rolling stock: "Vancouver Skytrain (Hyundai Rotem) EMU"
 ---
 {{route}}
 
 ## History
 
-In the [[Transitica route profiles]], an older planning document, this line was the '''MTM Mattupolis 2 Line''' (<img class="chip-img" src="/images/bullet-m2.png" alt="M2" loading="lazy">), a subway line of the [[Mattupolis Metro]] with 10 stations between West End and South Mattupolis.
+The line was first planned as the '''MTM Mattupolis 2 Line''' (<img class="chip-img" src="/images/bullet-m2.png" alt="M2" loading="lazy">), a subway line of the [[Mattupolis Metro]] with 10 stations between West End and South Mattupolis.
 
-## Route profile
+Commercial - Highland has since been renamed [[Commerical - Highland]]; Southampton has since been renamed [[Southhampton]].
 
-The route profile still matches the line today: the same 10 stations, between the same termini. Some stations have been renamed since: Commercial - Highland → [[Commerical - Highland]]; Southampton → [[Southhampton]].
+## Rolling stock
 
-## Ideal rolling stock
-
-The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
-
-### Vancouver Skytrain (Hyundai Rotem) EMU
+The line's trains are modelled on the '''Vancouver Skytrain (Hyundai Rotem) EMU''' (see [[Transitica rolling stock]]).
 
 ![Vancouver Skytrain (Hyundai Rotem) EMU](/images/Transitica_Vancouver_Skytrain_Hyundai_Rotem_EMU.jpg)
+
+The Hyundai Rotem EMU runs on Vancouver's Canada Line, in service since 2009. Unlike the rest of SkyTrain it uses conventional rotary motors rather than linear induction, but it is also fully driverless.
+
+In Transitica:
 
 - Cars: 2
 - Car Length: 20.5 m (67.3 ft)
 - Platform Length: 40 m (131.2 ft)
-

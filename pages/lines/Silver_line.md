@@ -2,30 +2,25 @@
 infobox:
   Operator: "[[Greenfield Transit Authority]]"
   Division: "GTA Commuter Rail"
-  Yard (route profile): "Greenfield Central"
-  Ideal rolling stock: "LIRR M3"
+  Rolling stock: "LIRR M3"
 ---
 {{route}}
 
 ## History
 
-In the [[Transitica route profiles]], an older planning document, this line was the '''GTA Silver Line''' (<img class="chip-img" src="/images/bullet-silver.png" alt="SL" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 19 stations between Tranton Union Terminal and 狩槻 (Kariki).
+The line was first planned as the '''GTA Silver Line''' (<img class="chip-img" src="/images/bullet-silver.png" alt="SL" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 19 stations between Tranton Union Terminal and 狩槻 (Kariki).
 
-## Route profile
+Dunham Mile has since been renamed [[Dunham Mile-Luton Village East]]; 東神居 (East Kamii) has since been renamed [[Higashi-Kamui]]; 意江 (Iegō) has since been renamed [[Ie]]; 都新地前 (Miyako Shinchi) has since been renamed [[Miyako-Shinchimae]]; 京慧中央 (Kyokei Central) has since been renamed [[Kyōkei-Chūō]]; 西国洲 (Nishikokushu) has since been renamed [[Saigokushū]]; 狩槻 (Kariki) has since been renamed [[Karitsuki]].
 
-The route profile still matches the line today: the same 19 stations. Some stations have been renamed since: Dunham Mile → [[Dunham Mile-Luton Village East]]; 東神居 (East Kamii) → [[Higashi-Kamui]]; 意江 (Iegō) → [[Ie]]; 都新地前 (Miyako Shinchi) → [[Miyako-Shinchimae]]; 京慧中央 (Kyokei Central) → [[Kyōkei-Chūō]]; 西国洲 (Nishikokushu) → [[Saigokushū]]; 狩槻 (Kariki) → [[Karitsuki]].
+## Rolling stock
 
-### Operations in the route profile
-
-- '''Yard:''' Greenfield Central (see [[Yards and depots]]).
-
-## Ideal rolling stock
-
-The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
-
-### LIRR M3
+The line's trains are modelled on the '''LIRR M3''' (see [[Transitica rolling stock]]).
 
 ![LIRR M3](/images/Transitica_LIRR_M3.jpg)
+
+The M3 is an electric multiple unit built by Budd and General Electric for the Long Island Rail Road in the mid-1980s. The married pairs, powered from 750 V DC third rail, ran for almost 40 years before being replaced by the M9.
+
+In Transitica:
 
 - Cars: 3
 - Car Length: 25.9 m (85 ft)
@@ -36,4 +31,3 @@ The route profile chose this real-world train for the line (see [[Transitica rol
 - Deceleration: 1.3 m/(h*s) (3 mph/s)
 - Electric system(s): TR, 750 V DC
 - Other Features:
-

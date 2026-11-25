@@ -1,34 +1,31 @@
 ---
 infobox:
   Operator: "[[Mattupolis Metro]]"
-  Yard (route profile): "Hastings"
-  Ideal rolling stock: "Vancouver Skytrain (Alstom) Mark V"
+  Rolling stock: "Vancouver Skytrain (Alstom) Mark V"
 ---
 {{route}}
 
 ## History
 
-In the [[Transitica route profiles]], an older planning document, this line was the '''MTM Mattupolis 1 Line''' (<img class="chip-img" src="/images/bullet-m1.png" alt="M1" loading="lazy">), a subway line of the [[Mattupolis Metro]] with 11 stations between Northeast Mattupolis and Medford.
+The line was first planned as the '''MTM Mattupolis 1 Line''' (<img class="chip-img" src="/images/bullet-m1.png" alt="M1" loading="lazy">), a subway line of the [[Mattupolis Metro]] with 11 stations between Northeast Mattupolis and Medford.
 
-## Route profile
+Southampton has since been renamed [[Southhampton]].
 
-The route profile still matches the line today: the same 11 stations, between the same termini. Some stations have been renamed since: Southampton → [[Southhampton]].
+## Operations
 
-### Operations in the route profile
-
-- '''Yard:''' Hastings (see [[Yards and depots]]).
 - '''Hastings Junction – Medford corridor:''' runs express, skipping Hastings, Hastings Riverside and Hastings West; shares the corridor with <a href="/wiki/Teal_line" class="chip-link" title="Teal line"><img class="chip-img" src="/images/bullet-teal.png" alt="TL" loading="lazy"></a> [[Teal line]] (local) (see [[Express and local sections]]).
 - '''Shared track''' with <a href="/wiki/M3_line" class="chip-link" title="M3 line"><img class="chip-img" src="/images/bullet-m3.png" alt="M3" loading="lazy"></a> [[M3 line]] between Mattupolis Pacific Central and North Mattupolis (see [[Interlined lines]]).
 
-## Ideal rolling stock
+## Rolling stock
 
-The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
-
-### Vancouver Skytrain (Alstom) Mark V
+The line's trains are modelled on the '''Vancouver Skytrain (Alstom) Mark V''' (see [[Transitica rolling stock]]).
 
 ![Vancouver Skytrain (Alstom) Mark V](/images/Transitica_Vancouver_Skytrain_Alstom_Mark_V.jpg)
+
+The Mark V is the newest SkyTrain car for Vancouver's Expo and Millennium lines, built by Alstom as a five-car train. Like the earlier Mark II and Mark III it is fully driverless and uses linear induction motors, and it adds more open walk-through space.
+
+In Transitica:
 
 - Cars: 2
 - Car Length: 17.35 m (56.9 ft)
 - Platform Length: 40 m (131.2 ft)
-

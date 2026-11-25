@@ -1,27 +1,24 @@
 ---
 infobox:
   Operator: "[[Seogyeong Mass Rapid Transit]]"
-  Ideal rolling stock: "Seoul Metro 4000 series (fifth generation)"
+  Rolling stock: "Seoul Metro 4000 series (fifth generation)"
 ---
 {{route}}
 
 ## History
 
-In the [[Transitica route profiles]], an older planning document, this line was the '''SMRT Vanadium Line''' (<img class="chip-img" src="/images/bullet-vanadium.png" alt="VD" loading="lazy">), a subway line of the [[Seogyeong Mass Rapid Transit]] with 3 stations between 서경서부 (Seogyeong West) and 서경공항 (Seogyeong City Airport).
+The line was first planned as the '''SMRT Vanadium Line''' (<img class="chip-img" src="/images/bullet-vanadium.png" alt="VD" loading="lazy">), a subway line of the [[Seogyeong Mass Rapid Transit]] with 3 stations between 서경서부 (Seogyeong West) and 서경공항 (Seogyeong City Airport).
 
-## Route profile
+## Rolling stock
 
-The route profile still matches the line today: the same 3 stations, between the same termini.
-
-## Ideal rolling stock
-
-The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
-
-### Seoul Metro 4000 series (fifth generation)
+The line's trains are modelled on the '''Seoul Metro 4000 series (fifth generation)''' (see [[Transitica rolling stock]]).
 
 ![Seoul Metro 4000 series (fifth generation)](/images/Transitica_Seoul_Metro_4000_series_fifth_generation.jpg)
+
+The newest generation of 4000 series trains runs on Seoul Subway Line 4. They run on both the DC and AC sections of the line and have digital information displays and security cameras.
+
+In Transitica:
 
 - Cars: 4
 - Car Length: 19.5
 - Platform Length: 90 m
-

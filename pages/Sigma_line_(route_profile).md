@@ -1,3 +1,0 @@
----
-redirect: "Sigma (Σ) line"
----

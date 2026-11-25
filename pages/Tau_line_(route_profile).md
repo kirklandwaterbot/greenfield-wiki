@@ -1,3 +1,0 @@
----
-redirect: "Tau (τ) line"
----

@@ -1,9 +1,7 @@
 ---
-categories: [Transitica route profiles, Rolling stock]
+categories: [Transitica, Rolling stock]
 ---
-<div class="mw-editnotice" style="overflow:hidden">This page comes from the <b>[[Transitica route profiles]]</b>, an older planning document for Transitica. It is <b>out of date</b>: some lines and stations have since been removed, renamed or merged (the Theta line, for example, no longer exists). The line and station articles show the network as it is today.</div>
-
-The [[Transitica route profiles]] listed an '''ideal rolling stock''' for every line: a real-world train it should look and run like.
+Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the real-world train its trains are modelled on. Each line's article describes its train.
 
 ## Notes on acronyms
 
@@ -31,8 +29,6 @@ The [[Transitica route profiles]] listed an '''ideal rolling stock''' for every 
 <tr><td><a href="/wiki/Gray_line" class="chip-link" title="Gray line"><img class="chip-img" src="/images/bullet-gray.png" alt="GY" loading="lazy"></a> [[Gray line|Gray line]]</td><td>MTA R262</td><td>3</td><td>15.5 m (51 ft)</td><td>60 m (197 ft)</td></tr>
 <tr><td><a href="/wiki/Beige_line" class="chip-link" title="Beige line"><img class="chip-img" src="/images/bullet-beige.png" alt="BG" loading="lazy"></a> [[Beige line|Beige line]]</td><td>MTA R188</td><td>3</td><td>15.65 m (51 ft 4 in)</td><td>60 m (197 ft)</td></tr>
 <tr><td><a href="/wiki/Azure_line" class="chip-link" title="Azure line"><img class="chip-img" src="/images/bullet-azure.png" alt="AZ" loading="lazy"></a> [[Azure line|Azure line]]</td><td>MTA R110A</td><td>3</td><td>15.65 m (51 ft 4 in)</td><td>60 m (197 ft)</td></tr>
-<tr><td><a href="/wiki/Turquoise_line" class="chip-link" title="Turquoise line"><img class="chip-img" src="/images/bullet-turquoise.png" alt="TQ" loading="lazy"></a> [[Turquoise line|Turquoise line]]</td><td>MTA R142</td><td>3</td><td>15.65 m (51 ft 4 in)</td><td>60 m (197 ft)</td></tr>
-<tr><td><a href="/wiki/Lavender_line" class="chip-link" title="Lavender line"><img class="chip-img" src="/images/bullet-lavender.png" alt="LV" loading="lazy"></a> [[Lavender line|Lavender line]]</td><td>MTA R142A</td><td>3</td><td>15.65 m (51 ft 4 in)</td><td>60 m (197 ft)</td></tr>
 <tr><td><a href="/wiki/Cyan_line" class="chip-link" title="Cyan line"><img class="chip-img" src="/images/bullet-cyan.png" alt="CY" loading="lazy"></a> [[Cyan line|Cyan line]]</td><td>LIRR M9</td><td>3</td><td>25.9 m (85 ft)</td><td>80 m (262.5 ft)</td></tr>
 <tr><td><a href="/wiki/Teal_line" class="chip-link" title="Teal line"><img class="chip-img" src="/images/bullet-teal.png" alt="TL" loading="lazy"></a> [[Teal line|Teal line]]</td><td>MNR M9A</td><td>3</td><td>25.9 m (85 ft)</td><td>80 m (262.5 ft)</td></tr>
 <tr><td><a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.png" alt="BR" loading="lazy"></a> [[Brown line|Brown line]]</td><td>LIRR (Bombardier) M7</td><td>3</td><td>25.9 m (85 ft)</td><td>80 m (262.5 ft)</td></tr>
@@ -57,7 +53,6 @@ The [[Transitica route profiles]] listed an '''ideal rolling stock''' for every 
 <tr><td><a href="/wiki/Upsilon_%28%CF%85%29_line" class="chip-link" title="Upsilon (υ) line"><img class="chip-img" src="/images/bullet-upsilon.png" alt="υ" loading="lazy"></a> [[Upsilon (υ) line|Upsilon line]]</td><td>JR East (Tokyu Car, Kawasaki) E531 Series</td><td>8</td><td>20 m (65.6 ft)</td><td>169 m (554.5 ft)</td></tr>
 <tr><td><a href="/wiki/Phi_%28%CE%A6%29_line" class="chip-link" title="Phi (Φ) line"><img class="chip-img" src="/images/bullet-phi.png" alt="Φ" loading="lazy"></a> [[Phi (Φ) line|Phi line]]</td><td>JR East (Kawasaki, Tokyu Car, J-TREC) E721-0 Series</td><td>7</td><td>20 m (65.6 ft)</td><td>151 m (495.4 ft)</td></tr>
 <tr><td><a href="/wiki/Chi_%28%CF%87%29_line" class="chip-link" title="Chi (χ) line"><img class="chip-img" src="/images/bullet-chi.png" alt="χ" loading="lazy"></a> [[Chi (χ) line|Chi line]]</td><td>JR East (Kawasaki, Tokyu Car) E231-0 Series</td><td>2</td><td>20 m (65.6 ft)</td><td>33 m (108.3 ft)</td></tr>
-<tr><td><a href="/wiki/Theta_line" class="chip-link" title="Theta line"><img class="chip-img" src="/images/bullet-theta.png" alt="θ" loading="lazy"></a> [[Theta line|Theta line]]</td><td>JR East E233-8500 Series</td><td></td><td>20 m (65.6 ft)</td><td>110 m (360.9 ft)</td></tr>
 <tr><td><a href="/wiki/Eta_line" class="chip-link" title="Eta line"><img class="chip-img" src="/images/bullet-eta.png" alt="η" loading="lazy"></a> [[Eta line|Eta line]]</td><td>JR East E233-8000 Series</td><td>5</td><td>20 m (65.6 ft)</td><td>105 m (344.5 ft)</td></tr>
 <tr><td><a href="/wiki/Psi_%28%CE%A8%29_line" class="chip-link" title="Psi (Ψ) line"><img class="chip-img" src="/images/bullet-psi.png" alt="Ψ" loading="lazy"></a> [[Psi (Ψ) line|Psi line]]</td><td>JR Central 315 Series</td><td>2</td><td>20.1 m (65.9 ft)</td><td>52 m (170.6 ft)</td></tr>
 <tr><td><a href="/wiki/Echo_%28EC%29_line" class="chip-link" title="Echo (EC) line"><img class="chip-img" src="/images/bullet-echo.png" alt="EC" loading="lazy"></a> [[Echo (EC) line|Echo line]]</td><td>MUNI Siemens S200</td><td>2</td><td>23 m (74 ft)</td><td>40 m (131.2 ft)</td></tr>
@@ -269,7 +264,6 @@ The [[Transitica route profiles]] listed an '''ideal rolling stock''' for every 
 
 ### MTA R142
 
-<a href="/wiki/Turquoise_line" class="chip-link" title="Turquoise line"><img class="chip-img" src="/images/bullet-turquoise.png" alt="TQ" loading="lazy"></a> [[Turquoise line|Turquoise line]]
 
 ![MTA R142](/images/Transitica_MTA_R142.jpg)
 
@@ -284,7 +278,6 @@ The [[Transitica route profiles]] listed an '''ideal rolling stock''' for every 
 
 ### MTA R142A
 
-<a href="/wiki/Lavender_line" class="chip-link" title="Lavender line"><img class="chip-img" src="/images/bullet-lavender.png" alt="LV" loading="lazy"></a> [[Lavender line|Lavender line]]
 
 ![MTA R142A](/images/Transitica_MTA_R142A.jpg)
 
@@ -591,7 +584,6 @@ The [[Transitica route profiles]] listed an '''ideal rolling stock''' for every 
 
 ### JR East E233-8500 Series
 
-<a href="/wiki/Theta_line" class="chip-link" title="Theta line"><img class="chip-img" src="/images/bullet-theta.png" alt="θ" loading="lazy"></a> [[Theta line|Theta line]]
 
 ![JR East E233-8500 Series](/images/Transitica_JR_East_E233_8500_Series.jpg)
 

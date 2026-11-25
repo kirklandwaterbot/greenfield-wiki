@@ -6,15 +6,11 @@ infobox:
   Operator: "[[TBDC Railways]]"
   World: "[[Transitica]]"
 ---
-<div class="mw-editnotice" style="overflow:hidden">This page comes from the <b>[[Transitica route profiles]]</b>, an older planning document for Transitica. It is <b>out of date</b>: some lines and stations have since been removed, renamed or merged (the Theta line, for example, no longer exists). The line and station articles show the network as it is today.</div>
-
-'''TheBuildingDuck City''' is a place in [[Transitica]]. The [[Transitica route profiles]] describe it like this:
+'''TheBuildingDuck City''' is a place in [[Transitica]].
 
 West of Mineopolis. A small city whose mayor is a big fan of ducks.
 
 ## Transit services
-
-As listed in the [[Transitica route profiles]]:
 
 - Total Services (6)
 - Commuter Rail Services (2): <a href="/wiki/Lambda_%28%CE%BB%29_line" class="chip-link" title="Lambda (λ) line"><img class="chip-img" src="/images/bullet-lambda.png" alt="λ" loading="lazy"></a> <a href="/wiki/Sigma_%28%CE%A3%29_line" class="chip-link" title="Sigma (Σ) line"><img class="chip-img" src="/images/bullet-sigma.png" alt="Σ" loading="lazy"></a>
@@ -24,4 +20,3 @@ As listed in the [[Transitica route profiles]]:
 
 - [[TBDC Railways]]
 - [[Transitica]]
-- [[Transitica route profiles]]

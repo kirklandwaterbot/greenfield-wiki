@@ -1,3 +1,0 @@
----
-redirect: "Silicon (SI) line"
----

@@ -2,27 +2,26 @@
 infobox:
   Operator: "[[XIXth Century City Transit]]"
   Division: "19CT Sub-Surface Lines (commuter rail)"
-  Ideal rolling stock: "JR East (JR East Niitsu, Kawasaki, Tokyu Car, J-TREC) E223-0 Series"
+  Rolling stock: "JR East (JR East Niitsu, Kawasaki, Tokyu Car, J-TREC) E223-0 Series"
 ---
 {{route}}
 
 ## History
 
-In the [[Transitica route profiles]], an older planning document, this line was the '''19CT Magnesium Line''' (<img class="chip-img" src="/images/bullet-magnesium.png" alt="MG" loading="lazy">), a commuter rail line of the [[XIXth Century City Transit]] (19CT Sub-Surface Lines (commuter rail)) with 3 stations between Anhalter Bahnhof 🚆 and Berlin - Friedenau.
+The line was first planned as the '''19CT Magnesium Line''' (<img class="chip-img" src="/images/bullet-magnesium.png" alt="MG" loading="lazy">), a commuter rail line of the [[XIXth Century City Transit]] (19CT Sub-Surface Lines (commuter rail)) with 3 stations between Anhalter Bahnhof 🚆 and Berlin - Friedenau.
 
-## Route profile
+Anhalter Bahnhof has since been renamed [[Anhalter Bahnof]].
 
-The route profile still matches the line today: the same 3 stations, between the same termini. Some stations have been renamed since: Anhalter Bahnhof → [[Anhalter Bahnof]].
+## Rolling stock
 
-## Ideal rolling stock
-
-The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
-
-### JR East (JR East Niitsu, Kawasaki, Tokyu Car, J-TREC) E223-0 Series
+The line's trains are modelled on the '''JR East (JR East Niitsu, Kawasaki, Tokyu Car, J-TREC) E223-0 Series''' (see [[Transitica rolling stock]]).
 
 ![JR East (JR East Niitsu, Kawasaki, Tokyu Car, J-TREC) E223-0 Series](/images/Transitica_JR_East_JR_East_Niitsu_Kawasaki_Tokyu_Car_J_TREC_E223_0_Seri.jpg)
+
+This is a JR East commuter electric multiple unit of the E200-series family, with VVVF inverter control and LCD information screens above the doors.
+
+In Transitica:
 
 - Cars: 7
 - Car Length: 20 m (65.6 ft)
 - Platform Length: 138 m (452.8 ft)
-

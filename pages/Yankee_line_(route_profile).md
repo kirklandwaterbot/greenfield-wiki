@@ -1,3 +1,0 @@
----
-redirect: "Yankee (YK) line"
----

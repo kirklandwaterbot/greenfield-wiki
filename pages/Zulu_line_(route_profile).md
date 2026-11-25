@@ -1,3 +1,0 @@
----
-redirect: "Zulu (ZU) line"
----

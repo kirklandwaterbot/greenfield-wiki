@@ -2,32 +2,24 @@
 infobox:
   Operator: "[[ShmarLink]]"
   Division: "Shmar Outer (commuter rail)"
-  Yard (route profile): "Shmar Union West, Brentwood"
-  Ideal rolling stock: "Seoul Metro 2000 Series (3rd generation)"
+  Rolling stock: "Seoul Metro 2000 Series (3rd generation)"
 ---
 {{route}}
 
 ## History
 
-In the [[Transitica route profiles]], an older planning document, this line was the '''SML Zulu Line''' (<img class="chip-img" src="/images/bullet-zulu.png" alt="ZU" loading="lazy">), a commuter rail line of the [[ShmarLink]] (Shmar Outer (commuter rail)) with 16 stations between Shmar Union Station 🚆 and 서경 (Seogyeong) 🚆.
+The line was first planned as the '''SML Zulu Line''' (<img class="chip-img" src="/images/bullet-zulu.png" alt="ZU" loading="lazy">), a commuter rail line of the [[ShmarLink]] (Shmar Outer (commuter rail)) with 16 stations between Shmar Union Station 🚆 and 서경 (Seogyeong) 🚆.
 
-## Route profile
+## Rolling stock
 
-The route profile still matches the line today: the same 16 stations, between the same termini.
-
-### Operations in the route profile
-
-- '''Yards:''' Shmar Union West, Brentwood (see [[Yards and depots]]).
-
-## Ideal rolling stock
-
-The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
-
-### Seoul Metro 2000 Series (3rd generation)
+The line's trains are modelled on the '''Seoul Metro 2000 Series (3rd generation)''' (see [[Transitica rolling stock]]).
 
 ![Seoul Metro 2000 Series (3rd generation)](/images/Transitica_Seoul_Metro_2000_Series_3rd_generation.jpg)
+
+The third generation of Seoul Metro's 2000 series are the newer cars on Seoul Subway Line 2, the circular line. They run as ten-car trains on 1,500 V DC overhead lines with VVVF inverter control, digital information displays and security cameras.
+
+In Transitica:
 
 - Cars: 9
 - Car Length: 19.5 m (64 ft)
 - Platform Length: 172 m (564.3 ft)
-

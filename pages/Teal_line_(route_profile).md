@@ -1,3 +1,0 @@
----
-redirect: "Teal line"
----

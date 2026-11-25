@@ -1,3 +1,0 @@
----
-redirect: "Hydrogen (HY) line"
----

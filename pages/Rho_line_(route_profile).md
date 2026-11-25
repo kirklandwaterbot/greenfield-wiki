@@ -1,3 +1,0 @@
----
-redirect: "Rho (ρ) line"
----

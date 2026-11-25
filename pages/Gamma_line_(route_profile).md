@@ -1,3 +1,0 @@
----
-redirect: "Gamma (Γ) line"
----

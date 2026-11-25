@@ -1,27 +1,24 @@
 ---
 infobox:
   Operator: "[[Mattupolis Metro]]"
-  Ideal rolling stock: "Vancouver Skytrain (Bombardier) Innovia Metro Mark III"
+  Rolling stock: "Vancouver Skytrain (Bombardier) Innovia Metro Mark III"
 ---
 {{route}}
 
 ## History
 
-In the [[Transitica route profiles]], an older planning document, this line was the '''MTM Mattupolis 4 Line''' (<img class="chip-img" src="/images/bullet-m4.png" alt="M4" loading="lazy">), a subway line of the [[Mattupolis Metro]] with 6 stations between Mattupolis Pacific Central and Granby.
+The line was first planned as the '''MTM Mattupolis 4 Line''' (<img class="chip-img" src="/images/bullet-m4.png" alt="M4" loading="lazy">), a subway line of the [[Mattupolis Metro]] with 6 stations between Mattupolis Pacific Central and Granby.
 
-## Route profile
+## Rolling stock
 
-The route profile still matches the line today: the same 6 stations, between the same termini.
-
-## Ideal rolling stock
-
-The route profile chose this real-world train for the line (see [[Transitica rolling stock]]):
-
-### Vancouver Skytrain (Bombardier) Innovia Metro Mark III
+The line's trains are modelled on the '''Vancouver Skytrain (Bombardier) Innovia Metro Mark III''' (see [[Transitica rolling stock]]).
 
 ![Vancouver Skytrain (Bombardier) Innovia Metro Mark III](/images/Transitica_Vancouver_Skytrain_Bombardier_Innovia_Metro_Mark_III.jpg)
+
+The Innovia Metro Mark III is the third generation of SkyTrain cars for Vancouver's Expo and Millennium lines, built by Bombardier from 2016. The trains are fully driverless, use linear induction motors, and are walk-through from end to end.
+
+In Transitica:
 
 - Cars: 2
 - Car Length: 17.025 m (55.9 ft)
 - Platform Length: 40 m (131.2 ft)
-

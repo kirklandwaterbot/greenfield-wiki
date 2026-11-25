@@ -1,3 +1,0 @@
----
-redirect: "Nu (ν) line"
----
