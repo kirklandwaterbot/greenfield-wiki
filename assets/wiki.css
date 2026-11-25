@@ -233,3 +233,5 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .route.skipped li .name { font-size: .9rem; }
 .route.skipped li .name a { color: var(--muted); }
 .express-note{margin:.4em 0 .6em;padding:.35em .7em;border-left:4px solid #d4a017;background:rgba(212,160,23,.08);font-size:.95em}
+.tp{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}.tp-cmd{user-select:all;white-space:nowrap;font-size:.85em}
+.tp-copy{font:inherit;font-size:.8em;padding:1px 7px;border:1px solid #a2a9b1;border-radius:4px;background:#f8f9fa;color:#202122;cursor:pointer}.tp-copy:hover{background:#eaecf0}

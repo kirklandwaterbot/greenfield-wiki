@@ -184,3 +184,18 @@
 		apply();
 	});
 })();
+
+// "Copy" next to a /tp command (station infoboxes)
+document.addEventListener("click", e => {
+	const btn = e.target.closest && e.target.closest(".tp-copy");
+	if (!btn) return;
+	const code = btn.parentElement.querySelector(".tp-cmd");
+	if (!code) return;
+	const text = code.textContent.trim();
+	const done = ok => { btn.textContent = ok ? "Copied" : "Select and copy"; setTimeout(() => btn.textContent = "Copy", 1500); };
+	if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => done(true), () => done(false));
+	else {
+		const r = document.createRange(); r.selectNodeContents(code); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+		try { done(document.execCommand("copy")); } catch (err) { done(false); }
+	}
+});
