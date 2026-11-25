@@ -43,6 +43,8 @@ The cars use Alstom OPTONIX IGBT–VVVF propulsion, and an on-board computer wat
 
 ### In Transitica
 
+The Orange line was built to the same short-car loading gauge as the Staten Island Railway, so when Staten Island ordered the R211S to replace its R44s, the GTA asked Kawasaki to build a matching batch at the Yonkers plant. The cars arrived by barge, just as Staten Island's did, and were cut down to three-car sets for the line's platforms; the GTA chose pulse-code cab signalling, like Staten Island, because the line was not yet resignalled for CBTC.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

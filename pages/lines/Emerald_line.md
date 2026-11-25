@@ -42,6 +42,8 @@ The R160B is the Kawasaki-built half of the order. All 660 cars are in five-car 
 
 ### In Transitica
 
+The Emerald line's cars came from the Kawasaki half of the 2002 R160 order. While the Alstom-built cars for the Green line were delayed, Kawasaki delivered on time, so the Emerald line, which shares tracks with the Green line, received new trains first, in 2006, and briefly ran its R160Bs on Green line services until the R160As arrived.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

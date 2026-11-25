@@ -31,6 +31,8 @@ Unlike the rest of SkyTrain, the Canada Line trains use ordinary rotary electric
 
 ### In Transitica
 
+The M2 line was built separately like Vancouver's Canada Line, under a public–private partnership, and its two-car trains came from Hyundai Rotem in 2009.
+
 How the line's trains are set up in the game:
 
 - Cars: 2

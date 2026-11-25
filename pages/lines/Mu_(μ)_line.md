@@ -32,6 +32,8 @@ The E231 is wider than earlier JR commuter trains (2.95 m against 2.8 m), with s
 
 ### In Transitica
 
+When JR East refurbished its Chūō–Sōbu E231-0 sets between 2015 and 2020 and removed their six-door cars, MINEOT bought the surplus sets for the Mu line. They arrived as six-car trains still carrying the yellow Chūō–Sōbu stripe, which MINEOT repainted in the Mu line's colour.
+
 How the line's trains are set up in the game:
 
 - Cars: 6

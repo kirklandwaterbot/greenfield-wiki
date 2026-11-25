@@ -33,6 +33,8 @@ The 315 series uses silicon-carbide (SiC) traction inverters, which JR Central s
 
 ### In Transitica
 
+SKMRC bought the Psi line's trains from Nippon Sharyo in 2022, two-car sets on the specification of JR Central's 315 series, chosen for the energy savings of its silicon-carbide drives.
+
 How the line's trains are set up in the game:
 
 - Cars: 2

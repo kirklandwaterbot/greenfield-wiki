@@ -38,6 +38,8 @@ The 3200s run as married pairs, with fluted stainless-steel sides, fibreglass en
 
 ### In Transitica
 
+The Delta line opened in 1993, the same year as Chicago's Orange Line to Midway, and MINEOT equipped it with the same train: 3200-series cars from Morrison-Knudsen at Hornell, with bodies from Brazil. Like Chicago's, they were rebuilt at the agency's own shops in the late 2010s with new air conditioning and LED signs.
+
 How the line's trains are set up in the game:
 
 - Cars: 4

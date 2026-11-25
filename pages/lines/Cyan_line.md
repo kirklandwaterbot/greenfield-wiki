@@ -38,6 +38,8 @@ The cars run as married pairs. Compared with the M7 they have wider seats, close
 
 ### In Transitica
 
+The Cyan line's M9s came from the Long Island Rail Road's 2013 order with Kawasaki. The GTA took some of the option cars, built in Yonkers, Lincoln and Kobe, but they were delayed by the same testing defects and the pandemic, so the line's first M9 only carried passengers in 2019. For years they were so rare on the line that riders called them "unicorns", just as on Long Island.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

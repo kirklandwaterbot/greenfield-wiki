@@ -43,6 +43,8 @@ The cars use Alstom OPTONIX IGBT–VVVF propulsion, and an on-board computer wat
 
 ### In Transitica
 
+The Pink line's trains came out of the same R211 contract as New York's: when the MTA exercised its first big option in 2022, the GTA added its own R211A cars to the Kawasaki order so it could share the design and testing costs. They were built in Lincoln, Nebraska alongside New York's cars and arrived in Greenfield in three-car sets, with the Pink line's bullet in the LED route signs, to replace the line's older stock.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

@@ -34,6 +34,8 @@ Like the A650s, the HR4000s are 75-foot cars run as married pairs on 750 V DC th
 
 ### In Transitica
 
+The Tango line is built to LA Metro's subway standard, and MARTA ordered its trains on LA's HR4000 contract with CRRC. They were delayed by the same construction problems and the 2021 forced-labour law, and like LA Metro, MARTA decided not to buy any more of them.
+
 How the line's trains are set up in the game:
 
 - Cars: 8

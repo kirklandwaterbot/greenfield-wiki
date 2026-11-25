@@ -39,6 +39,8 @@ The 1996 Stock looks much like the Northern line's 1995 Stock, but it is a diffe
 
 ### In Transitica
 
+The Nitrogen line opened alongside London's Jubilee Line Extension, and 19CT ordered the same 1996 Stock from GEC Alsthom-Metro-Cammell. Its trains were finished at Washwood Heath in Birmingham in 1997–1998, and like the Jubilee line's they were later resignalled for automatic operation.
+
 How the line's trains are set up in the game:
 
 - Cars: 2

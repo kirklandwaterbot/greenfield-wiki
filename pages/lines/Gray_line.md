@@ -35,6 +35,8 @@ The R262 is based on the R211 for the lettered lines: a blue front with LED head
 
 ### In Transitica
 
+The Gray line is the GTA's newest subway line, and it is waiting for the R262, the next generation of New York's numbered-line cars. The GTA plans to join the MTA's R262 procurement when the contract is awarded in 2028; until then the line's three-car trains follow the R262 design, with a blue front, a blue and gold stripe and 58-inch doors.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

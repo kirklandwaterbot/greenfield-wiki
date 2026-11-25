@@ -30,6 +30,8 @@ The 703 series is based on JR East's E721 series, with the same low floor and AC
 
 ### In Transitica
 
+When the Aoimori Railway ordered the 703 series from J-TREC in 2013, TBDCR ordered a matching three-car version for the Sigma line.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

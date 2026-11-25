@@ -43,6 +43,8 @@ The cars use Alstom OPTONIX IGBT–VVVF propulsion, and an on-board computer wat
 
 ### In Transitica
 
+When the GTA planned its first open-gangway service, it asked to join New York City Transit's R211T trial instead of designing its own train. In 2023 the authority signed a rider to the MTA contract for extra R211T cars from Kawasaki's Lincoln, Nebraska plant, built straight after New York's 20 trial cars. They were delivered as short three-car trains to suit the Red line's 60 m platforms, and the line became the first in Greenfield where riders could walk the length of the train.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

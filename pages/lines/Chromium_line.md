@@ -33,6 +33,8 @@ Line 5 trains run as eight-car sets on 1,500 V DC overhead lines. The line has h
 
 ### In Transitica
 
+SMRT ordered the Chromium line's trains from Dawonsys at the same time as Seoul Metro's Line 5 fifth batch, and was caught up in the same delivery delays.
+
 How the line's trains are set up in the game:
 
 - Cars: 4

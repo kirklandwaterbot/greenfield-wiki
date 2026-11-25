@@ -29,6 +29,8 @@ The second batch is a sister design of the Dawonsys-built Line 2 trains (the 200
 
 ### In Transitica
 
+Seogyeong Mass Rapid Transit took part in the same 2021 tender as Seoul Metro's Line 3 replacement trains, and its Titanium line order also went to Dawonsys. Its trains share the Seoul batch's brake problems and long test running before entering service.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

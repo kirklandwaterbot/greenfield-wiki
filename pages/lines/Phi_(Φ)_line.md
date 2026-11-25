@@ -35,6 +35,8 @@ The E721 has a floor only 950 mm above the rail, much lower than older JR region
 
 ### In Transitica
 
+SKMRC bought E721-series trains from the same builders JR East used, and runs them as seven-car trains.
+
 How the line's trains are set up in the game:
 
 - Cars: 7

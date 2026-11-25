@@ -36,6 +36,8 @@ The cars run as married pairs, and each car has a full driving cab. Odd-numbered
 
 ### In Transitica
 
+The GTA's commuter lines use 750 V DC third rail like the Long Island Rail Road's, so when the Long Island Rail Road ordered the M7 in 1999, the GTA took a share of the Bombardier contract for the Brown line. The cars were built at La Pocatière and Plattsburgh and arrived from 2002 in the LIRR's black-and-yellow front, cut down to three-car trains for the line's platforms.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

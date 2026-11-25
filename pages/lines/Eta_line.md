@@ -33,6 +33,8 @@ The E233 was JR East's first train built with its key equipment doubled up (such
 
 ### In Transitica
 
+SKMRC ordered the Eta line's trains from J-TREC in 2014, built straight after JR East's E233-8000 for the Nambu Line, as part of its switch to JR East's newest commuter design.
+
 How the line's trains are set up in the game:
 
 - Cars: 5

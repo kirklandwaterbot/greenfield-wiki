@@ -34,6 +34,8 @@ The E233 was JR East's first train built with its key equipment doubled up (such
 
 ### In Transitica
 
+19CT wanted the Silicon line's trains to be able to run through onto a subway line in the future, so it ordered the same narrow-bodied design as the E233-2000 built for the Jōban Line's through service onto the Tokyo Metro Chiyoda Line, with an emergency door in the cab, from Tokyu Car in 2009.
+
 How the line's trains are set up in the game:
 
 - Cars: 5

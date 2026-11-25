@@ -39,6 +39,8 @@ The new cars run as six-car trains with three pairs of doors per side, more room
 
 ### In Transitica
 
+When the real MBTA ordered new Orange Line cars from CNR (now CRRC) in 2014, the Transitica MBTA added cars for the Hydrogen line, built at the same new factory in Springfield, Massachusetts. They went through the same troubles: the 2021 derailment and the 2022 brake, battery and cable problems, before settling down as six-car trains.
+
 How the line's trains are set up in the game:
 
 - Cars: 6

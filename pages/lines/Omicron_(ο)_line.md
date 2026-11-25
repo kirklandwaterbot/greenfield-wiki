@@ -32,6 +32,8 @@ The cars are much stronger in a crash than earlier Metro cars, with stainless-st
 
 ### In Transitica
 
+TBDC Railways' Division A is built to Washington Metro standards, and in 2010 TBDCR joined WMATA's 7000-series order with Kawasaki for the Omicron line. Its cars were assembled in Lincoln, Nebraska, and in October 2021, after the Blue Line derailment in Washington, TBDCR also took every 7000-series car out of service to check the axles.
+
 How the line's trains are set up in the game:
 
 - Cars: 2

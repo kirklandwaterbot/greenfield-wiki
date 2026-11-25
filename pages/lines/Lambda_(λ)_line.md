@@ -34,6 +34,8 @@ The E231 is wider than earlier JR commuter trains (2.95 m against 2.8 m), with s
 
 ### In Transitica
 
+The Lambda line's trains are former Chūō–Sōbu Line E231-0 sets that JR East rebuilt as the E231-3000 for the Kawagoe and Hachikō lines. MINEOT bought the same conversion from JR East's workshops in 2018, six-car sets fitted for driver-only operation like the Kawagoe Line's.
+
 How the line's trains are set up in the game:
 
 - Cars: 6

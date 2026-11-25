@@ -32,6 +32,8 @@ The S200 can serve both Muni Metro's high-platform subway stations, with level b
 
 ### In Transitica
 
+ShmarLink's inner light rail serves both street stops and high-platform stations, like San Francisco's Muni Metro, so it added S200 cars to Muni's Siemens order, built at Florin near Sacramento, and fitted them with the same fold-out steps.
+
 How the line's trains are set up in the game:
 
 - Cars: 2

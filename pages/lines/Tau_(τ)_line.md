@@ -31,6 +31,8 @@ The E233 was JR East's first train built with its key equipment doubled up (such
 
 ### In Transitica
 
+The Tau line's E233-6000 sets were built by J-TREC in 2014, alongside the Yokohama Line's 28 trains, as SKMRC replaced its older stock with JR East's latest commuter design.
+
 How the line's trains are set up in the game:
 
 - Cars: 5

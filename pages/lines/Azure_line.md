@@ -41,6 +41,8 @@ The R110A and R110B were the first New York subway cars with recorded announceme
 
 ### In Transitica
 
+The Azure line was the GTA's test line. In 1993, when New York's New Technology Test Trains went into service, Kawasaki built an extra short R110A set at Kobe for the GTA to try out AC propulsion, wide doors and recorded announcements in Greenfield. Like New York's, it suffered brake problems, but the GTA kept it running on the short Azure line, where its three wide doors per side suit the line's crowded stations.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

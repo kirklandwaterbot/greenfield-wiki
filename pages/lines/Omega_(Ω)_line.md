@@ -29,6 +29,8 @@ The new cars are semi-permanently paired and normally run as four-car trains, wi
 
 ### In Transitica
 
+The Weston City Transportation System's Omega line copied Baltimore's Metro SubwayLink, and in 2017 Weston City joined Maryland's order with Hitachi Rail, with its five-car trains built at Hagerstown together with Baltimore's.
+
 How the line's trains are set up in the game:
 
 - Cars: 5

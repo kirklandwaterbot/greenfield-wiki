@@ -36,6 +36,8 @@ Each Mark V is a single five-car train about 85 m long, walk-through from end to
 
 ### In Transitica
 
+Mattupolis Metro's M1 line runs on linear induction motors like Vancouver's Expo Line, so in 2020 Mattupolis joined TransLink's order for Alstom's Mark V.
+
 How the line's trains are set up in the game:
 
 - Cars: 2

@@ -33,6 +33,8 @@ The HR5000s will be 75-foot cars run as married pairs on 750 V DC third rail, ma
 
 ### In Transitica
 
+After the HR4000's problems, MARTA followed LA Metro to Hyundai Rotem and added cars for the new Yankee line to LA's HR5000 order. The Yankee line's eight-car trains follow the HR5000 design.
+
 How the line's trains are set up in the game:
 
 - Cars: 8

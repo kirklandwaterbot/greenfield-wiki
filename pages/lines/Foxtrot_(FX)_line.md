@@ -37,6 +37,8 @@ Each car holds about 15 more riders than the cars it replaces, with four wheelch
 
 ### In Transitica
 
+Transitica's MARTA built its heavy-rail lines to Boston's Red Line dimensions, and in 2016, when the real MBTA added 120 cars to its CRRC Red Line order, MARTA ordered cars for the Foxtrot line from the same Springfield factory. They suffered the same delays as Boston's 1900-series and run as eight-car trains.
+
 How the line's trains are set up in the game:
 
 - Cars: 8

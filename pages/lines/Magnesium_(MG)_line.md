@@ -34,6 +34,8 @@ The E233 was JR East's first train built with its key equipment doubled up (such
 
 ### In Transitica
 
+The Magnesium line's trains were part of the very first E233 batch: when JR East ordered the E233-0 for the Chūō Rapid Line in 2006, 19CT added seven-car sets to the order. They entered service a few months after Tokyo's, replacing 19CT's own orange 201-series trains.
+
 How the line's trains are set up in the game:
 
 - Cars: 7

@@ -42,6 +42,8 @@ The R160A is the Alstom-built half of the order. It comes in both four-car and f
 
 ### In Transitica
 
+The GTA joined the giant R160 order of 2002, the largest subway car order of its time, taking a share of the Alstom-built R160A cars from Hornell, New York. Alstom's early delays held up the Green line too: its first cars arrived months late in 2008, after New York's own. The line's three-car sets carry FIND displays showing the Green line's stops, and were later fitted for CBTC like New York's Queens Boulevard trains.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

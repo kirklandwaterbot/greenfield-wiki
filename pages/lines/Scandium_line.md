@@ -32,6 +32,8 @@ The E233 was JR East's first train built with its key equipment doubled up (such
 
 ### In Transitica
 
+For the Scandium line the MBTA bought the same E233-5000 that JR East built for Tokyo's Keiyō Line at its Niitsu factory in 2010, with its five-car sets built right after the Keiyō Line's.
+
 How the line's trains are set up in the game:
 
 - Cars: 5

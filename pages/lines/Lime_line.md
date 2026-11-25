@@ -32,6 +32,8 @@ The cars run as semi-permanently coupled married pairs, usually in four- or six-
 
 ### In Transitica
 
+Dustworks Rail's Lime line was built to the same standards as Miami's Metrorail, and in 2012 Dustworks joined Miami-Dade's order with AnsaldoBreda (later Hitachi Rail Italy), with its two-car trains assembled at the Medley, Florida plant.
+
 How the line's trains are set up in the game:
 
 - Cars: 2

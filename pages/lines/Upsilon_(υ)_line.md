@@ -33,6 +33,8 @@ The E531 is a dual-voltage version of the DC-only E231. The Jōban Line changes 
 
 ### In Transitica
 
+SKMRC wanted the Upsilon line's trains to be able to run on both DC and AC power, so it ordered the dual-voltage E531 that JR East built for it, as eight-car sets.
+
 How the line's trains are set up in the game:
 
 - Cars: 8

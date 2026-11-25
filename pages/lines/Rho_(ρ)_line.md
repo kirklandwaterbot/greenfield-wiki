@@ -34,6 +34,8 @@ The 6000s have AC propulsion, 64 seats per car with more standing room than olde
 
 ### In Transitica
 
+TBDCR ordered the Rho line's Alstom 6000-series cars on WMATA's 2002 contract, with bodies from Barcelona and assembly at Hornell. When couplers failed on two Washington trains in 2020, TBDCR also grounded its 6000s for most of 2021.
+
 How the line's trains are set up in the game:
 
 - Cars: 2

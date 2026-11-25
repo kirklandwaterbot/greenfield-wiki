@@ -34,6 +34,8 @@ The 8A has seats that can turn to face forward or sideways, priority seats at th
 
 ### In Transitica
 
+When Kintetsu began replacing its 1960s trains with the 8A series in 2024, the MBTA ordered six-car sets from Kinki Sharyo for the Helium line, built right after Kintetsu's first batch.
+
 How the line's trains are set up in the game:
 
 - Cars: 6

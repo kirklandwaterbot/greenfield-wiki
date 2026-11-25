@@ -31,6 +31,8 @@ Line 4 changes from 1,500 V DC inside Seoul to Korail's 25 kV 60 Hz AC on the Gw
 
 ### In Transitica
 
+SMRT bought the newest dual-voltage 4000-series trains, ordered alongside Seoul Metro's fifth batch from Woojin Industrial Systems.
+
 How the line's trains are set up in the game:
 
 - Cars: 4

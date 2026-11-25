@@ -29,6 +29,8 @@ The 71-911 was the first fully low-floor tram built in the former Soviet Union. 
 
 ### In Transitica
 
+Manisyk Light Rail ordered 71-911 "City Star" trams from PC Transport Systems for the Sulfur line, built at the Tver Carriage Works like those for Moscow and Rostov-on-Don.
+
 How the line's trains are set up in the game:
 
 - Cars: 4

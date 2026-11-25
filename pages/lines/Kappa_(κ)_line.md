@@ -33,6 +33,8 @@ The E231 is wider than earlier JR commuter trains (2.95 m against 2.8 m), with s
 
 ### In Transitica
 
+MINEOT's Overground lines are electrified at 1,500 V DC on Japanese-gauge track, and the agency has long bought its trains from JR East. The Kappa line's train is the E231 prototype: when JR East retired the ten-car set from the Chūō–Sōbu Line in 2020, MINEOT bought three of its cars, and they run as the Kappa line's only train.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

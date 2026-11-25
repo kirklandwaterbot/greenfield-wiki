@@ -33,6 +33,8 @@ Mark II cars come as permanently coupled, articulated pairs about 33.4 m long, s
 
 ### In Transitica
 
+The M3 line's Bombardier Mark II trains were ordered when Vancouver's Millennium Line opened in 2002, and run as two-car trains.
+
 How the line's trains are set up in the game:
 
 - Cars: 2

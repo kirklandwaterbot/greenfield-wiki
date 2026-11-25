@@ -38,6 +38,8 @@ The 7000s have AC propulsion from Siemens with regenerative braking, a smoother 
 
 ### In Transitica
 
+The Gamma line's 7000-series cars were ordered when the CTA's contract with CRRC Sifang America was signed in 2016. MINEOT took cars from the option, built at the same factory on Chicago's South Side, and they arrived after Chicago's passenger trials of 2021, replacing the line's old 2600-series cars.
+
 How the line's trains are set up in the game:
 
 - Cars: 4

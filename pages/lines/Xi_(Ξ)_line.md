@@ -34,6 +34,8 @@ The 9200 is based on Keisei's 3050 series (a version of the Keisei 3000 series),
 
 ### In Transitica
 
+MINEOT bought the Xi line's single train from Nippon Sharyo in 2013 on the same specification as the Chiba New Town Railway's 9200 series, itself based on Keisei's 3050. The line runs through onto neighbouring companies' tracks, so a Keisei-standard train meant it could share their equipment and drivers.
+
 How the line's trains are set up in the game:
 
 - Cars: 7

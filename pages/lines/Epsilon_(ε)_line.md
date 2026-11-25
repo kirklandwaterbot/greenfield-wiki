@@ -36,6 +36,8 @@ They were the first Chicago 'L' cars since 1914 with sliding doors instead of fo
 
 ### In Transitica
 
+The Epsilon line's trains were Boeing-Vertol 2400-series cars built at Ridley Park in the late 1970s, the first 'L'-style cars with sliding doors. Chicago retired its 2400s in 2014, but MINEOT kept its batch on the Epsilon line, making Mineopolis the last place they ran in passenger service.
+
 How the line's trains are set up in the game:
 
 - Cars: 4

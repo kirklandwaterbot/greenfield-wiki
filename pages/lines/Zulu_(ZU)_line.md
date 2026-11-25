@@ -34,6 +34,8 @@ Inside the Dawonsys cars, each seat is 480 mm wide instead of the old 435 mm. Th
 
 ### In Transitica
 
+ShmarLink's outer commuter line, the Zulu line, is built to Seoul Line 2 standards, and ShmarLink ordered its nine-car trains in the same 2016 tender as Seoul Metro's new Line 2 trains, built by Dawonsys.
+
 How the line's trains are set up in the game:
 
 - Cars: 9

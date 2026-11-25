@@ -42,6 +42,8 @@ It was the first New York subway fleet built for communications-based train cont
 
 ### In Transitica
 
+The Purple line was the GTA's first CBTC line, so the authority looked to the R143, the first New York car built for CBTC, when the BMT Canarsie Line's trains were delivered. Between 2001 and 2003 the GTA took a share of Kawasaki's option cars, built in Yonkers and Kobe, and like the L they were the first automatic trains in Greenfield, running in three-car sets with LED screens in place of printed advertising cards.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

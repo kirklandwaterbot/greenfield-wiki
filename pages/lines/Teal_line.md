@@ -37,6 +37,8 @@ Like the M9, the cars run as married pairs. Compared with the M7 they have wider
 
 ### In Transitica
 
+The Teal line is waiting for the M9A. Like Metro-North, the GTA turned down its M9 options in 2018 and kept its older cars running, then joined the joint Metro-North and LIRR order that went to Alstom in June 2025. The line's trains follow the M9A design, with USB ports at every seat and Gorilla Glass windows, built at Hornell and Plattsburgh.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

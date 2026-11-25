@@ -39,6 +39,8 @@ The cars run as married pairs, and each car has a full driving cab. Odd-numbered
 
 ### In Transitica
 
+For the Maroon line the GTA bought Metro-North's version, the M7A, rather than the LIRR's, with third-rail shoes like those on the Hudson and Harlem lines. Its cars were added to Metro-North's 336-car order and delivered from 2004 in the blue-and-white livery, and they cannot run on the Brown line's third rail.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

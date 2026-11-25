@@ -40,6 +40,8 @@ Each set had two powered cab cars with an unpowered trailer between them. The ca
 
 ### In Transitica
 
+The Blue line's R110B came from the same experiment: alongside New York's B Division test train, Bombardier built one more three-car set at La Pocatière in 1992 for the GTA. The GTA was the only other operator of the design, and while New York retired its R110Bs in 2002 after a fire and frequent breakdowns, Greenfield kept its set as the Blue line's train.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

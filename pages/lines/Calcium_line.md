@@ -32,6 +32,8 @@ The E231 is wider than earlier JR commuter trains (2.95 m against 2.8 m), with s
 
 ### In Transitica
 
+The MBTA ordered the Calcium line's trains in 2003 on the design of the narrow-bodied E231-800, built for the Chūō–Sōbu Line's through service onto the Tokyo Metro Tōzai Line. Its two-car sets have the emergency doors in the cab ends needed for tunnel evacuation.
+
 How the line's trains are set up in the game:
 
 - Cars: 2

@@ -34,6 +34,8 @@ The 2024 Stock is walk-through from end to end, with open gangways between the c
 
 ### In Transitica
 
+19CT's Deep Tube Lines were built to London's tube loading gauge, and in 2018 the agency joined Transport for London's "New Tube for London" order with Siemens for the Carbon line. Its trains are being built at the new Goole factory alongside the Piccadilly line's, and the Carbon line is due to get walk-through, air-conditioned trains at about the same time as London.
+
 How the line's trains are set up in the game:
 
 - Cars: 4

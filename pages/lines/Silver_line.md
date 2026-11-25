@@ -34,6 +34,8 @@ The cars run as married pairs, with stainless-steel bodies and fibreglass ends, 
 
 ### In Transitica
 
+The Silver line is the GTA's oldest commuter service, and its trains are hand-me-downs. When the Long Island Rail Road began replacing its Budd M3s with M9s in 2018, the GTA bought a batch of M3s second-hand instead of sending them for scrap, overhauled them and put them to work on the Silver line's loop, where their DC motors and simple equipment keep them running.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

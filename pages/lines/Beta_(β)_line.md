@@ -36,6 +36,8 @@ The 2600s are the fourth series of the CTA's "High Performance" family. They run
 
 ### In Transitica
 
+MINEOT's Underground was built to Chicago 'L' dimensions, and when the CTA ordered 600 Budd 2600-series cars in the early 1980s, Mineopolis added its own cars to the order. They were built at Budd's Red Lion plant in Philadelphia, the last cars Budd built for the 'L', and like Chicago's they were rebuilt by Alstom at Hornell around 2000. They still run on the Beta line as four-car trains.
+
 How the line's trains are set up in the game:
 
 - Cars: 4

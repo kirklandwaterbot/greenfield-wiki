@@ -37,6 +37,8 @@ The R188's main feature is its CBTC equipment, which works with the automated si
 
 ### In Transitica
 
+The Beige line opened with CBTC from the start, so the GTA chose the R188 built for New York's 7 line, the only fleet designed around the Flushing Line's automatic signalling. Kawasaki built the line's cars new at Yonkers in 2013–2016, at the same time as it was converting R142As for the 7, and they arrived in short three-car sets that cannot run coupled to the GTA's other trains.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

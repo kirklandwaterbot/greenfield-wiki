@@ -35,6 +35,8 @@ The cars have stainless-steel bodies with red trim and 50 seats. They were the f
 
 ### In Transitica
 
+The Sierra line's trains are Bombardier 1800-series cars, built in 1993–1994 at Barre, Vermont, at the same time as Boston's. MARTA ordered them for the Sierra line's opening, and as Boston's oldest Red Line cars wait for replacement by the 1900-series, MARTA's run as long sixteen-car trains.
+
 How the line's trains are set up in the game:
 
 - Cars: 16

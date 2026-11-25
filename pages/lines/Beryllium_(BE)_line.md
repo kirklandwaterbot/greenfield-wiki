@@ -30,6 +30,8 @@ Each six-car set has three powered and three trailer cars, with Toyo Denki IGBT 
 
 ### In Transitica
 
+The Transitica MBTA bought the Beryllium line's trains from Nippon Sharyo on the specification of the Nagoya Municipal Subway's N3000. They were delivered from 2012 in four-car sets, with blue seats and information screens like Nagoya's.
+
 How the line's trains are set up in the game:
 
 - Cars: 4

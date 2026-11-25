@@ -38,6 +38,8 @@ Although it looks very like the Jubilee line's 1996 Stock, the 1995 Stock has ne
 
 ### In Transitica
 
+19CT copied London Underground's private finance deal for the Northern line: Alstom designed, built and financed the Oxygen line's 1995 Stock and still maintains it under a long-term contract. The trains were assembled at Washwood Heath between 1998 and 2001 and, like the Northern line's, were refurbished by Alstom in the 2010s.
+
 How the line's trains are set up in the game:
 
 - Cars: 2

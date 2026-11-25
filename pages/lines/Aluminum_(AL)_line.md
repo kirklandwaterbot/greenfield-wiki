@@ -34,6 +34,8 @@ The E233 was JR East's first train built with its key equipment doubled up (such
 
 ### In Transitica
 
+19CT's Sub-Surface Lines run on 1,500 V DC overhead wires and narrow-gauge track, so the agency turned to JR East. When the Keihin–Tōhoku Line's E233-1000 order was being built in 2007, 19CT added five-car sets for the Aluminum line from the same builders, Niitsu, Kawasaki and Tokyu Car.
+
 How the line's trains are set up in the game:
 
 - Cars: 5

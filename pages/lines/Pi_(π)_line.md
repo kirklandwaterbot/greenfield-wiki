@@ -32,6 +32,8 @@ The 5000s were the first Metrorail cars with three-phase AC traction motors and 
 
 ### In Transitica
 
+The Pi line's trains are CAF 5000-series cars, bought alongside WMATA's in 2001. Washington found them its least reliable cars and retired them in 2018, but TBDCR kept its small batch on the short Pi line, where it still runs two-car trains with carpeted floors.
+
 How the line's trains are set up in the game:
 
 - Cars: 2

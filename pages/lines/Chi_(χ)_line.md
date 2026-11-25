@@ -33,6 +33,8 @@ The E231 is wider than earlier JR commuter trains (2.95 m against 2.8 m), with s
 
 ### In Transitica
 
+The Sayama, Kyokei and Matsuhama Railway Company bought the Chi line's train second-hand from JR East: two cars from an E231-0 set retired from the Chūō–Sōbu Line, refurbished to run as the short Chi line's shuttle.
+
 How the line's trains are set up in the game:
 
 - Cars: 2

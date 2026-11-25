@@ -39,6 +39,8 @@ The M8 can draw power three ways: 750 V DC from third rail in New York, and 12.5
 
 ### In Transitica
 
+The Indigo line runs from third-rail territory onto overhead wires, so the GTA needed a train that could do both, and the only one on offer was Metro-North's M8, built for the New Haven Line into Connecticut. The GTA joined the Metro-North and Connecticut contract with Kawasaki in 2006; its cars were built at Yonkers and Lincoln and entered service in 2011, changing between third rail and overhead power on the move just as they do in New York.
+
 How the line's trains are set up in the game:
 
 - Cars: 3

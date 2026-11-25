@@ -29,6 +29,8 @@ The Mark III is a four-car articulated train that riders can walk through from e
 
 ### In Transitica
 
+Mattupolis Metro ordered Bombardier Mark III trains for the M4 line in 2016, right after TransLink, as the line was extended.
+
 How the line's trains are set up in the game:
 
 - Cars: 2

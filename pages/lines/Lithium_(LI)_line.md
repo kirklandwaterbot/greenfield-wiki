@@ -34,6 +34,8 @@ The 323 series has three pairs of wide doors per side instead of the four on old
 
 ### In Transitica
 
+The MBTA wanted three doors per side on the Lithium line to suit platform screen doors, so it ordered JR West's 323 series, built by Kawasaki and Kinki Sharyo for the Osaka Loop Line, and runs them as long fifteen-car trains.
+
 How the line's trains are set up in the game:
 
 - Cars: 15

@@ -34,6 +34,8 @@ As a former Keisei 3700, the 9800 has a stainless-steel body, three pairs of doo
 
 ### In Transitica
 
+The Nu line's train has an unusual history: it is a former Keisei 3700 that ran as the Chiba New Town Railway's 9800 series. MINEOT runs through services onto lines owned by a separate track company, much like the Hokusō Line, and when that company needed a train in 2017 it leased one from Keisei, just as Chiba New Town did, repainting it for the Nu line.
+
 How the line's trains are set up in the game:
 
 - Cars: 7

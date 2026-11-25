@@ -32,6 +32,8 @@ The 5000s were the CTA's first cars with AC propulsion (Bombardier MITRAC IGBT d
 
 ### In Transitica
 
+When Bombardier was building 714 5000-series cars for the CTA at Plattsburgh, MINEOT added an order for the Zeta line. The cars arrived in 2012, soon after Chicago's Pink Line got its first, and riders had the same complaint as in Chicago about the side-facing seats.
+
 How the line's trains are set up in the game:
 
 - Cars: 4

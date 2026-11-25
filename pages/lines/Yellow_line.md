@@ -39,6 +39,8 @@ The R179 is closely based on the R160. Each car has three FIND displays with LED
 
 ### In Transitica
 
+The Yellow line's R179s were ordered from Bombardier as an extension of New York's 2012 contract, built in La Pocatière and Plattsburgh and delivered in three-car sets. They shared every one of the R179's troubles: the cracked-weld delay, the 2019 delivery stop and the 2020 withdrawals over doors and couplers, during which the Yellow line ran on borrowed cars. Like the MTA, the GTA later shut Bombardier out of its next subway car order.
+
 How the line's trains are set up in the game:
 
 - Cars: 3
