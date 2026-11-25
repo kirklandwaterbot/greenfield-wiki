@@ -427,3 +427,9 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .route-table .rt-osi:first-child { margin-top: 0; }
 .route-table .rt-tr > a + .rt-osi, .route-table .rt-tr > .chip-link + .rt-osi { margin-top: 2px; }
 .route-table .rt-walk { font-weight: 700; }
+.ib-station tr.ibs-walk td { padding: 8px 10px; }
+.ib-station .ibs-walk-name { font-weight: 600; }
+.ib-station .ibs-walk-lines { margin-top: 4px; display: flex; flex-wrap: wrap; gap: 4px; font-weight: 400; }
+.ib-station .ibs-walk-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.ib-station .ibs-walk-dist { white-space: nowrap; color: var(--muted); font-size: .85em; font-weight: 400; }
+.ib-station tr.ibs-walk + tr.ibs-walk td { border-top: 1px solid var(--border-light); }
