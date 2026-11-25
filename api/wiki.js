@@ -142,7 +142,7 @@ async function getMapData(snapshot) {
 	const track = getTrackData(snapshot);
 	if (track.data && Array.isArray(track.data.dims) && track.data.dims.some(d => d.stationsAndRoutes)) {
 		if (mapCache.key !== "game:" + track.data.hash) {
-			mapCache = {at: Date.now(), key: "game:" + track.data.hash, dims: track.data.dims.filter(d => d.stationsAndRoutes).map(d => ({index: d.index, data: d.stationsAndRoutes, accessible: d.accessible}))};
+			mapCache = {at: Date.now(), key: "game:" + track.data.hash, dims: track.data.dims.filter(d => d.stationsAndRoutes).map(d => ({index: d.index, data: d.stationsAndRoutes, accessible: d.accessible, tracks: d.tracks}))};
 		}
 		return mapCache;
 	}

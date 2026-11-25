@@ -192,10 +192,22 @@ document.addEventListener("click", e => {
 	const code = btn.parentElement.querySelector(".tp-cmd");
 	if (!code) return;
 	const text = code.textContent.trim();
-	const done = ok => { btn.textContent = ok ? "Copied" : "Select and copy"; setTimeout(() => btn.textContent = "Copy", 1500); };
+	const icon = btn.innerHTML; const done = ok => { btn.classList.add(ok ? "done" : "fail"); btn.title = ok ? "Copied" : "Select the command and copy it"; setTimeout(() => { btn.classList.remove("done", "fail"); btn.title = "Copy the command"; btn.innerHTML = icon; }, 1500); if (ok) btn.innerHTML = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>'; };
 	if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => done(true), () => done(false));
 	else {
 		const r = document.createRange(); r.selectNodeContents(code); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
 		try { done(document.execCommand("copy")); } catch (err) { done(false); }
 	}
+});
+
+// infobox track layout: [hide] / [show]
+document.addEventListener("click", e => {
+	const b = e.target.closest && e.target.closest(".tl-toggle");
+	if (!b) return;
+	const row = b.closest("tr") && b.closest("tr").nextElementSibling;
+	if (!row) return;
+	const hide = !row.hidden;
+	row.hidden = hide;
+	b.textContent = hide ? "[show]" : "[hide]";
+	b.setAttribute("aria-expanded", String(!hide));
 });

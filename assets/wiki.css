@@ -233,8 +233,8 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .route.skipped li .name { font-size: .9rem; }
 .route.skipped li .name a { color: var(--muted); }
 .express-note{margin:.4em 0 .6em;padding:.35em .7em;border-left:4px solid #d4a017;background:rgba(212,160,23,.08);font-size:.95em}
-.tp{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}.tp-cmd{user-select:all;white-space:nowrap;font-size:.85em}
-.tp-copy{font:inherit;font-size:.8em;padding:1px 7px;border:1px solid #a2a9b1;border-radius:4px;background:#f8f9fa;color:#202122;cursor:pointer}.tp-copy:hover{background:#eaecf0}
+.tp{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}.tp-cmd{user-select:all;white-space:nowrap;font-size:.85em}
+.tp-copy{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;padding:0;border:1px solid transparent;border-radius:4px;background:none;color:#54595d;cursor:pointer;flex:none}.tp-copy:hover{background:#eaecf0;border-color:#c8ccd1;color:#202122}.tp-copy.done{color:#14866d}.tp-copy.fail{color:#d33}
 
 /* platform numbers */
 .plat { display: inline-block; min-width: 1.5em; margin: 0 1px; padding: 0 4px; border: 1px solid #a2a9b1; border-radius: 3px; background: #f8f9fa; font-size: .75rem; font-weight: 700; line-height: 1.5; text-align: center; color: #202122; }
@@ -272,7 +272,22 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .ibs-svc td.svc .chip.big { font-size: 1rem; min-width: 2.2em; line-height: 2.2; border-radius: 1.2em; }
 .ibs-svc .svc-name { font-size: .78rem; line-height: 1.25; }
 .ibs-svc .svc-pat { font-size: .75rem; color: #202122; }
-.ibs-svc .nb-chips { margin: 2px 0; }
-.ibs-svc .nb-chips img.chip-img { width: 1.25em; height: 1.25em; }
-.ibs-svc .nb-chips .chip { font-size: .65rem; }
+.ibs-svc .nb-name { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2px 5px; line-height: 1.35; }
+.ibs-svc .nb-chips { display: inline-flex; align-items: center; gap: 2px; line-height: 0; }
+.ibs-svc .nb-chips a { display: inline-flex; line-height: 0; }
+.ibs-svc .nb-chips img.chip-img { width: 18px; height: 18px; margin: 0; vertical-align: middle; display: block; }
+.ibs-svc .nb-chips .chip { font-size: .65rem; line-height: 1.5; }
+.ibs-svc td { overflow: visible; }
 .ibs-svc .nb-to { font-style: italic; font-size: .75rem; color: #202122; }
+
+/* track layout (infobox) */
+.ib-station .tl-bar { position: relative; }
+.ib-station .tl-toggle { position: absolute; right: 6px; top: 3px; background: none; border: 0; color: #fff; font: inherit; font-weight: 400; font-size: .8rem; cursor: pointer; padding: 0; }
+.ib-station .tl-legend { text-align: right; font-size: .8rem; padding: 2px 4px 0; }
+.ib-station .tl-legend a { color: #6b4ba1; }
+.tl-wrap { display: flex; align-items: stretch; gap: 10px; padding: 4px 8px 10px; }
+.tl-diagrams { display: flex; flex-direction: column; gap: 6px; flex: none; }
+.tl-level { font-size: .72rem; color: #54595d; }
+.tl-svg { display: block; }
+.tl-labels { display: flex; flex-direction: column; justify-content: space-between; font-size: .8rem; line-height: 1.35; min-width: 0; }
+.tl-north { display: inline-flex; align-items: center; gap: 2px; font-size: .72rem; font-weight: 700; color: #202122; }
