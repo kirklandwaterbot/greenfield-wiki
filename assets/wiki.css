@@ -399,3 +399,24 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .routemap .rm-l, .routemap .rm-r { height: 20px; overflow: visible; }
 .tl-buffer { stroke: #202122; }
 [data-theme="dark"] .tl-buffer { stroke: #eaecf0; }
+/* line routes as a table, with the routemap drawn down the first column */
+.route-table { border-collapse: collapse; margin: 1em 0; }
+.route-table th, .route-table td { padding: 6px 10px; vertical-align: middle; }
+.route-table td.rt-ic, .route-table th.rt-ic { padding: 0 6px; position: relative; border-top-color: transparent; border-bottom-color: transparent; }
+.route-table td.rt-ic { height: 36px; }
+.route-table .rt-cell { position: absolute; top: 0; bottom: 0; left: 6px; }
+.route-table .rt-cell { min-width: 20px; }
+.route-table .rt-seg { position: absolute; display: block; }
+.route-table .rt-mid { position: absolute; top: calc(50% - 10px); overflow: visible; }
+.route-table .rm-hst { fill: #fff; }
+.route-table .rt-end .rt-name { font-weight: 700; }
+.route-table .rt-tr { line-height: 22px; }
+.route-table .rt-tr .chip-img { height: 18px; }
+.route-table .rt-km { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+.route-table .rt-toggle { display: none; }
+.route-table tr.rt-passed { display: none; }
+.route-table tr.rt-skip td, .route-table tr.rt-passed td { padding-top: 3px; padding-bottom: 3px; }
+.route-table tr.rt-skip td.rt-ic, .route-table tr.rt-passed td.rt-ic { height: 26px; }
+.route-table .rt-skip-label { cursor: pointer; color: var(--muted); font-size: .85rem; font-style: italic; }
+.route-table .rt-skip-label::before { content: "▸ "; font-style: normal; }
+.route-table tr.rt-passed .rt-name, .route-table tr.rt-passed .rt-name a { color: var(--muted); font-size: .88rem; }
