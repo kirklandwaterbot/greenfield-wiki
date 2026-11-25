@@ -75,7 +75,7 @@
 		const CELL = 64;
 		const grid = new Map();
 		const all = [Infinity, Infinity, -Infinity, -Infinity];
-		for (const [flags, y, lineIdx, c] of d.tracks) {
+		for (const [flags, y, lineIdx, c, sidingIdx, depotIdx] of d.tracks) {
 			const n = c.length / 2;
 			if (n < 2) continue;
 			const pts = new Float32Array(c.length);
@@ -103,7 +103,7 @@
 			}
 			// line indices; a negative one, -(i + 1), is a line that only sometimes runs here (a free track at a station)
 			const regular = lineIdx.filter(i => i >= 0), free = lineIdx.filter(i => i < 0).map(i => -i - 1);
-			const t = {id: tracks.length, platform: !!(flags & 1), siding: !!(flags & 2), dir: flags & 12, y, lines: regular, free, pts, nrm, bbox: [minX, minZ, maxX, maxZ], len: 0};
+			const t = {id: tracks.length, platform: !!(flags & 1), siding: !!(flags & 2), dir: flags & 12, sidingLines: (sidingIdx || []).filter(i => i >= 0), sidingNamed: (sidingIdx || []).filter(i => i < 0).map(i => -i - 1), depot: depotIdx != null && d.depots ? d.depots[depotIdx] : null, y, lines: regular, free, pts, nrm, bbox: [minX, minZ, maxX, maxZ], len: 0};
 			for (let i = 2; i < pts.length; i += 2) t.len += Math.hypot(pts[i] - pts[i - 2], pts[i + 1] - pts[i - 1]);
 			tracks.push(t);
 			all[0] = Math.min(all[0], minX);
@@ -302,12 +302,20 @@
 		ctx.lineJoin = "round";
 		const dimmed = highlight != null;
 		// tracks without a line, and sidings
-		const grey = new Path2D(), sidings = new Path2D();
+		const grey = new Path2D(), sidings = new Path2D(), lineSidings = new Map(); // sidings of a line: dashed in its colour
 		let nGrey = 0, nSide = 0;
 		for (const t of visible) {
 			if (t.lines.length || t.free.length) continue;
 			if (t.siding) {
 				if (!opts.sidings) continue;
+				const own = t.sidingLines.length ? t.sidingLines : t.sidingNamed, L = own.length ? dim.lines[own[0]] : null;
+				if (L) {
+					// a yard with no trains assigned yet (only its name says which line): paler
+					const key = (dimmed && !own.includes(highlight) ? "d" : t.sidingLines.length ? "" : "p") + L.color;
+					if (!lineSidings.has(key)) lineSidings.set(key, new Path2D());
+					trackPath(lineSidings.get(key), t, 0);
+					continue;
+				}
 				trackPath(sidings, t, 0);
 				nSide++;
 			} else {
@@ -332,6 +340,15 @@
 			ctx.stroke(sidings);
 			ctx.setLineDash([]);
 		}
+		for (const [key, path] of lineSidings) {
+			ctx.globalAlpha = key[0] === "d" ? 0.25 : key[0] === "p" ? 0.5 : 1;
+			ctx.strokeStyle = key[0] === "d" || key[0] === "p" ? key.slice(1) : key;
+			ctx.lineWidth = Math.max(1.4, w * 0.9);
+			ctx.setLineDash([Math.max(3, w * 2), Math.max(2, w * 1.5)]);
+			ctx.stroke(path);
+			ctx.setLineDash([]);
+		}
+		ctx.globalAlpha = dimmed ? 0.35 : 1;
 
 		// free tracks: lines that only sometimes use the track, dashed in the line's colour
 		const freeByColor = new Map();
@@ -666,7 +683,10 @@
 			html = `<b>${kind}</b> <small>Y ${obj.y} · ${Math.round(obj.len)} blocks</small>` +
 				(obj.lines.length ? `<div class="tip-lines">${obj.lines.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
 				(obj.free.length ? `<div class="tip-lines"><div class="muted">Free track, used by:</div>${obj.free.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
-				(!obj.lines.length && !obj.free.length ? `<div class="muted">No line runs here</div>` : "");
+				(obj.siding && obj.depot ? `<div class="muted">Yard: ${esc(obj.depot)}</div>` : "") +
+				(obj.siding && obj.sidingLines.length ? `<div class="tip-lines"><div class="muted">Keeps trains for:</div>${obj.sidingLines.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
+				(obj.siding && !obj.sidingLines.length && obj.sidingNamed.length ? `<div class="tip-lines"><div class="muted">Named for (no trains assigned yet):</div>${obj.sidingNamed.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
+				(!obj.lines.length && !obj.free.length && !(obj.siding && (obj.sidingLines.length || obj.sidingNamed.length)) ? `<div class="muted">${obj.siding ? "No line keeps trains here" : "No line runs here"}</div>` : "");
 		} else {
 			const other = otherNames(obj.name);
 			html = `<b>${esc(mainName(obj.name))}</b>${other.length ? `<div class="muted">${other.map(esc).join(" / ")}</div>` : ""}` +
@@ -776,8 +796,8 @@
 				location.href = url;
 				return;
 			}
-		} else if (obj.lines.length === 1) {
-			{ const li = obj.lines.length ? obj.lines[0] : obj.free[0]; setHighlight(highlight === li ? null : li); }
+		} else if (obj.lines.length === 1 || (!obj.lines.length && obj.siding && (obj.sidingLines.length || obj.sidingNamed.length))) {
+			{ const li = obj.lines.length ? obj.lines[0] : obj.free.length ? obj.free[0] : obj.sidingLines.length ? obj.sidingLines[0] : obj.sidingNamed[0]; setHighlight(highlight === li ? null : li); }
 		}
 		hover = obj;
 		showTip(obj, px, py);
