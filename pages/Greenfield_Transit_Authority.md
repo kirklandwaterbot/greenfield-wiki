@@ -5,9 +5,9 @@ infobox:
   Abbreviation: "GTA"
   Area: "[[Greenfield]]"
   Divisions: "2"
-  Lines: "19"
+  Lines: "20"
 ---
-The '''Greenfield Transit Authority''' ('''GTA''') is a transit agency in [[Transitica]], serving [[Greenfield]]. It runs 19 lines (commuter rail, subway).
+The '''Greenfield Transit Authority''' ('''GTA''') is a transit agency in [[Transitica]], serving [[Greenfield]]. It runs 20 lines (commuter rail, subway).
 
 See [[Transit agencies]] for every agency.
 
@@ -27,6 +27,7 @@ See [[Transit agencies]] for every agency.
 <tr><td><a href="/wiki/Azure_line" class="chip-link" title="Azure line"><img class="chip-img big" src="/images/bullet-azure.png" alt="AZ" loading="lazy"></a></td><td>[[Azure line]]</td><td>Subway</td><td>8</td><td>[[Longport Keys West]] – [[Shin-Tsurukawa]]</td></tr>
 <tr><td><a href="/wiki/Green_Express_line" class="chip-link" title="Green Express line"><img class="chip-img big" src="/images/bullet-green-express.png" alt="&lt;GR&gt;" loading="lazy"></a></td><td>[[Green Express line]]</td><td>Subway</td><td>15</td><td>[[Shmar Union Station]] – [[Ashfield East Park]]</td></tr>
 <tr><td><a href="/wiki/Orange_Express_line" class="chip-link" title="Orange Express line"><img class="chip-img big" src="/images/bullet-orange-express.png" alt="&lt;OR&gt;" loading="lazy"></a></td><td>[[Orange Express line]]</td><td>Subway</td><td>23</td><td>[[Ashfield East Park]] – [[Northwestern Mineopolis]]</td></tr>
+<tr><td><a href="/wiki/Gold_line" class="chip-link" title="Gold line"><img class="chip-img big" src="/images/bullet-gold.png" alt="GD" loading="lazy"></a></td><td>[[Gold line]]</td><td>Subway</td><td>8</td><td>Loop via [[Glenview High]]</td></tr>
 </table>
 
 ## GTA Commuter Rail
