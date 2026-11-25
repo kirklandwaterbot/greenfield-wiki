@@ -383,7 +383,7 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .routemap .rm-l { display: flex; justify-content: flex-end; align-items: center; gap: 6px; }
 .routemap .rm-end .name { font-weight: 700; }
 .routemap .tr { display: inline-flex; gap: 2px; }
-.routemap .tr .chip-img { height: 16px; }
+.routemap .tr img.chip-img { width: 16px; height: 16px; }
 .routemap .km { color: var(--muted); font-size: .78rem; margin-left: 4px; }
 .routemap .plats { margin-left: 0; }
 .routemap .rm-skip-label { cursor: pointer; }
@@ -411,7 +411,7 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .route-table .rm-hst { fill: #fff; }
 .route-table .rt-end .rt-name { font-weight: 700; }
 .route-table .rt-tr { line-height: 22px; }
-.route-table .rt-tr .chip-img { height: 18px; }
+.route-table .rt-tr img.chip-img { width: 20px; height: 20px; vertical-align: middle; }
 .route-table .rt-km { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
 .route-table .rt-toggle { display: none; }
 .route-table tr.rt-passed { display: none; }
@@ -420,3 +420,6 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .route-table .rt-skip-label { cursor: pointer; color: var(--muted); font-size: .85rem; font-style: italic; }
 .route-table .rt-skip-label::before { content: "▸ "; font-style: normal; }
 .route-table tr.rt-passed .rt-name, .route-table tr.rt-passed .rt-name a { color: var(--muted); font-size: .88rem; }
+.route-table td.rt-ic { border-top-style: hidden; border-bottom-style: hidden; }
+.route-table tr:first-child th.rt-ic { border-bottom-style: hidden; }
+.route-table .rm-int { fill: var(--bg); stroke: var(--text); }
