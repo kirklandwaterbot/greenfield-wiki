@@ -101,6 +101,13 @@
 				nrm[i * 2] = -dz / l;
 				nrm[i * 2 + 1] = dx / l;
 			}
+			// side-by-side lines keep the same side on every piece of track whichever way the piece was built: normals point
+			// to the same side for every track running the same general way (otherwise short pieces drawn the other way round
+			// swap the colours over and the line looks like a chequerboard)
+			{
+				const ddx = pts[c.length - 2] - pts[0], ddz = pts[c.length - 1] - pts[1];
+				if (ddx < -1e-6 || (Math.abs(ddx) <= 1e-6 && ddz < 0)) for (let i = 0; i < nrm.length; i++) nrm[i] = -nrm[i];
+			}
 			// line indices; a negative one, -(i + 1), is a line that only sometimes runs here (a free track at a station)
 			const regular = lineIdx.filter(i => i >= 0), free = lineIdx.filter(i => i < 0).map(i => -i - 1);
 			const t = {id: tracks.length, platform: !!(flags & 1), siding: !!(flags & 2), dir: flags & 12, sidingLines: (sidingIdx || []).filter(i => i >= 0), sidingNamed: (sidingIdx || []).filter(i => i < 0).map(i => -i - 1), depot: depotIdx != null && d.depots ? d.depots[depotIdx] : null, y, lines: regular, free, pts, nrm, bbox: [minX, minZ, maxX, maxZ], len: 0};
