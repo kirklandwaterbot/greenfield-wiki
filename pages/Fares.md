@@ -18,11 +18,12 @@ infobox:
 
 ### Ticket machine
 
-The ticket machine has 15 top-up buttons. Each costs twice as many emeralds as the one before, and gives $1 more per emerald. The machine also has an '''Everything''' button, and it gives refunds.
+The ticket machine has 15 top-up buttons. Each costs twice as many emeralds as the one before, and gives $1 more per emerald. The machine also has an '''Everything''' button, boxes for exact amounts, and refunds.
 
 <table class="wikitable"><tr><th>Emeralds</th><th>Adds</th><th>Per emerald</th></tr><tr><td>1</td><td>$10</td><td>$10</td></tr><tr><td>2</td><td>$22</td><td>$11</td></tr><tr><td>4</td><td>$48</td><td>$12</td></tr><tr><td>8</td><td>$104</td><td>$13</td></tr><tr><td>16</td><td>$224</td><td>$14</td></tr><tr><td>32</td><td>$480</td><td>$15</td></tr><tr><td>64</td><td>$1,024</td><td>$16</td></tr><tr><td>128</td><td>$2,176</td><td>$17</td></tr><tr><td>256</td><td>$4,608</td><td>$18</td></tr><tr><td>512</td><td>$9,728</td><td>$19</td></tr><tr><td>1,024</td><td>$20,480</td><td>$20</td></tr><tr><td>2,048</td><td>$43,008</td><td>$21</td></tr><tr><td>4,096</td><td>$90,112</td><td>$22</td></tr><tr><td>8,192</td><td>$188,416</td><td>$23</td></tr><tr><td>16,384</td><td>$393,216</td><td>$24</td></tr></table>
 
 - '''Everything''': hands over every valuable the machine accepts in one go, whatever the mix. It pays at the rate of the biggest button that amount covers, for example $16 an emerald for 100 emeralds' worth, or $24 an emerald for a full inventory of blocks of emerald. Part emeralds count too.
+- '''Exact amounts''': type a number of emeralds to add exactly that much of what you carry. It pays at the rate of the biggest button that number covers, for example 100 emeralds for $1,600. Or type a dollar amount to refund exactly that much, at 1 emerald per $10, rounded to the nearest emerald, so $104 gives 10 emeralds. The machine shows the result before you press the button.
 - '''Refunds''': $10 of balance comes back as 1 emerald, rounded to the nearest whole emerald. The buttons refund $10, $100, $1,000, $10,000 or the whole balance. Refunds pay the one-emerald rate, so topping up with a big button and refunding can't make money.
 - '''Change''': when the items handed over are worth more than the button, the difference comes back in emeralds.
 - '''Blocks of emerald''': any change or refund of 9 emeralds or more is paid in blocks of emerald, with single emeralds for the rest.
