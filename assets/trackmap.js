@@ -109,7 +109,8 @@
 				if (ddx < -1e-6 || (Math.abs(ddx) <= 1e-6 && ddz < 0)) for (let i = 0; i < nrm.length; i++) nrm[i] = -nrm[i];
 			}
 			// line indices; a negative one, -(i + 1), is a line that only sometimes runs here (a free track at a station)
-			const regular = lineIdx.filter(i => i >= 0), free = lineIdx.filter(i => i < 0).map(i => -i - 1);
+			// free tracks are drawn like any other track: in the colours of every line that uses them
+			const regular = [...new Set(lineIdx.map(i => i < 0 ? -i - 1 : i))], free = [];
 			const t = {id: tracks.length, platform: !!(flags & 1), siding: !!(flags & 2), dir: flags & 12, sidingLines: (sidingIdx || []).filter(i => i >= 0), sidingNamed: (sidingIdx || []).filter(i => i < 0).map(i => -i - 1), depot: depotIdx != null && d.depots ? d.depots[depotIdx] : null, y, lines: regular, free, pts, nrm, bbox: [minX, minZ, maxX, maxZ], len: 0};
 			for (let i = 2; i < pts.length; i += 2) t.len += Math.hypot(pts[i] - pts[i - 2], pts[i + 1] - pts[i - 1]);
 			tracks.push(t);
