@@ -18,7 +18,7 @@ See [[Transit agencies]] for every agency.
 <tr><td><a href="/wiki/Gamma_%28%CE%93%29_line" class="chip-link" title="Gamma (Γ) line"><img class="chip-img big" src="/images/bullet-gamma.png" alt="Γ" loading="lazy"></a></td><td>[[Gamma (Γ) line]]</td><td>Subway</td><td>10</td><td>[[Southern Mineopolis]] – [[Marina]]</td></tr>
 <tr><td><a href="/wiki/Delta_%28%CE%B4%29_line" class="chip-link" title="Delta (δ) line"><img class="chip-img big" src="/images/bullet-delta.png" alt="δ" loading="lazy"></a></td><td>[[Delta (δ) line]]</td><td>Subway</td><td>8</td><td>[[Omega Stadium]] – [[Western Mineopolis]]</td></tr>
 <tr><td><a href="/wiki/Epsilon_%28%CE%B5%29_line" class="chip-link" title="Epsilon (ε) line"><img class="chip-img big" src="/images/bullet-epsilon.png" alt="ε" loading="lazy"></a></td><td>[[Epsilon (ε) line]]</td><td>Subway</td><td>4</td><td>[[Farncombe]] – [[Omega Stadium]]</td></tr>
-<tr><td><a href="/wiki/Zeta_%28%CE%B6%29_line" class="chip-link" title="Zeta (ζ) line"><img class="chip-img big" src="/images/bullet-zeta.png" alt="ζ" loading="lazy"></a></td><td>[[Zeta (ζ) line]]</td><td>Subway</td><td>7</td><td>[[Western Mineopolis]] – [[Downtown station (2)]]</td></tr>
+<tr><td><a href="/wiki/Zeta_%28%CE%B6%29_line" class="chip-link" title="Zeta (ζ) line"><img class="chip-img big" src="/images/bullet-zeta.png" alt="ζ" loading="lazy"></a></td><td>[[Zeta (ζ) line]]</td><td>Subway</td><td>7</td><td>[[Western Mineopolis]] – [[Downtown - TheBuildingDuck City]]</td></tr>
 </table>
 
 ## MINEOT Overground (commuter rail)
