@@ -12,7 +12,7 @@
 		const fa = d.zones[a.zone][1], fb = d.zones[b.zone][1];
 		return 2 + Math.abs(fa[0] - fb[0]) + Math.abs(fa[1] - fb[1]) + Math.abs(fa[2] - fb[2]);
 	};
-	const chips = s => s.lines.map(l => d.lines[l][1]).join("");
+	const chips = s => s.lines.map(l => d.lines[l][1].replace(' loading="lazy"', "")).join("");
 	const zonePill = s => `<span class="ff-zone">${esc(d.zones[s.zone][0])}</span>`;
 	const out = box.querySelector(".ff-out");
 	const pickers = [];
