@@ -437,3 +437,7 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .rs-specs th { text-align: left; white-space: nowrap; }
 .rs-specs tr:first-child th { text-align: center; }
 .rs-source { color: var(--muted); font-size: .85rem; font-style: italic; }
+.route-table .rt-arrow { position: absolute; fill: var(--text); z-index: 1; }
+.route-table tr.rt-back td { padding-top: 4px; padding-bottom: 4px; color: var(--muted); }
+.route-table tr.rt-back td.rt-ic { height: 30px; }
+.rt-caption { margin: .6em 0 0; }
