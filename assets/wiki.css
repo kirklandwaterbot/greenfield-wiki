@@ -330,9 +330,42 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .fare-zones td { vertical-align: top; }
 .fare-zones td.fz-fare { text-align: center; font-weight: 600; }
 .fz-swatch { display: inline-block; width: .8em; height: .8em; border-radius: 2px; vertical-align: -.05em; }
-.fare-finder { display: flex; flex-wrap: wrap; gap: .5em 1em; align-items: center; margin: .6em 0 1em; padding: .7em 1em; border: 1px solid #c8ccd1; border-radius: 4px; background: #f8f9fa; }
-.fare-finder select { max-width: 16em; margin-left: .3em; }
+.fare-zones td:first-child { white-space: nowrap; }
+
+.fare-finder { display: flex; flex-wrap: wrap; gap: .6em .8em; align-items: flex-end; margin: .6em 0 1em; padding: .8em 1em; border: 1px solid #c8ccd1; border-radius: 4px; background: #f8f9fa; }
+.ff-picker { position: relative; flex: 1 1 18em; min-width: 14em; }
+.ff-label { display: block; font-size: .8em; font-weight: 600; color: #54595d; margin-bottom: .2em; }
+.ff-field { display: flex; align-items: center; gap: .4em; border: 1px solid #a2a9b1; border-radius: 3px; background: #fff; padding: 0 .4em; }
+.ff-field:focus-within { border-color: #36c; box-shadow: inset 0 0 0 1px #36c; }
+.ff-input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: inherit; padding: .4em 0; color: inherit; }
+.ff-picked { display: flex; align-items: center; gap: 2px; white-space: nowrap; }
+.ff-picked img.chip-img, .ff-list img.chip-img { width: 1.15em; height: 1.15em; }
+.ff-zone { display: inline-block; font-size: .75em; padding: .05em .45em; border-radius: 1em; background: #eaf3ff; color: #2a4b8d; border: 1px solid #c8d8f5; margin-left: .3em; white-space: nowrap; }
+.ff-swap { align-self: flex-end; height: 2.1em; padding: 0 .6em; border: 1px solid #a2a9b1; border-radius: 3px; background: #fff; cursor: pointer; font-size: 1.1em; }
+.ff-swap:hover { background: #eaecf0; }
+.ff-panel { position: absolute; z-index: 20; left: 0; right: 0; top: 100%; margin-top: 2px; background: #fff; border: 1px solid #a2a9b1; border-radius: 3px; box-shadow: 0 4px 14px rgba(0,0,0,.18); }
+.ff-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .4em .6em; padding: .45em .6em; border-bottom: 1px solid #eaecf0; font-size: .82em; }
+.ff-sort button { font: inherit; padding: .1em .55em; border: 1px solid #c8ccd1; background: #fff; cursor: pointer; margin-left: -1px; }
+.ff-sort button:first-of-type { border-radius: 3px 0 0 3px; margin-left: .3em; }
+.ff-sort button:last-of-type { border-radius: 0 3px 3px 0; }
+.ff-sort button.on { background: #36c; border-color: #36c; color: #fff; }
+.ff-tools select { font: inherit; max-width: 11em; }
+.ff-count { margin-left: auto; color: #72777d; }
+.ff-list { list-style: none; margin: 0; padding: 0; max-height: 19em; overflow-y: auto; }
+.ff-list li { display: flex; align-items: center; justify-content: space-between; gap: .6em; padding: .35em .6em; cursor: pointer; border-bottom: 1px solid #f3f4f6; }
+.ff-list li.active { background: #eaf3ff; }
+.ff-list li.chosen .ff-name { font-weight: 600; }
+.ff-list li.ff-more { color: #72777d; cursor: default; font-size: .85em; }
+.ff-name small { color: #72777d; margin-left: .4em; }
+.ff-meta { display: flex; align-items: center; gap: 2px; white-space: nowrap; }
+.ff-fare { margin-left: .5em; min-width: 3em; text-align: right; }
 .fare-finder .ff-out { flex-basis: 100%; font-size: 1.05em; }
 .fare-finder .ff-out b { font-size: 1.3em; }
 [data-theme="dark"] .fare-finder { background: #202326; border-color: #3a3f44; }
-.fare-zones td:first-child { white-space: nowrap; }
+[data-theme="dark"] .ff-field, [data-theme="dark"] .ff-panel, [data-theme="dark"] .ff-swap, [data-theme="dark"] .ff-sort button { background: #101418; border-color: #54595d; color: #eaecf0; }
+[data-theme="dark"] .ff-sort button.on { background: #6d8af0; border-color: #6d8af0; color: #101418; }
+[data-theme="dark"] .ff-list li { border-color: #27292d; }
+[data-theme="dark"] .ff-list li.active { background: #1f2a44; }
+[data-theme="dark"] .ff-zone { background: #1f2a44; color: #b6cbf5; border-color: #34497a; }
+[data-theme="dark"] .ff-tools { border-color: #27292d; }
+[data-theme="dark"] .ff-label { color: #a2a9b1; }
