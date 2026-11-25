@@ -221,6 +221,77 @@
 		}
 	};
 
+
+	// ---------------------------------------------------------------- express running
+	// A train runs express on a stretch where it passes stations that the line it shares the corridor with stops at:
+	// "X Express" and the X line, and these corridors. Such trains are drawn as a diamond.
+	const EXPRESS_CORRIDORS = [["Pink", "Purple"], ["Yellow", "Purple"], ["Blue", "Orange"], ["Azure", "Gray"], ["Helium (HE)", "Hydrogen (HY)"],
+		["Lithium (LI)", "Hydrogen (HY)"], ["Hydrogen (HY)", "Phi (Φ)"], ["M1", "Teal"]];
+	let expressCache = {routes: null, legs: new Map()};
+	const baseName = name => String(name || "").split("|")[0].trim();
+	const expressLegs = () => {
+		const m = map();
+		const routes = m?.mapDataService?.routes;
+		if (!routes || routes === expressCache.routes) {
+			return expressCache.legs;
+		}
+		const legs = new Map();
+		try {
+			const pos = new Map((m.mapDataService.stations || []).map(st => [st.id, st]));
+			const byLine = new Map();
+			routes.forEach(r => {
+				const stops = [];
+				(r.routePlatforms || []).forEach(p => {
+					const id = p.station && p.station.id;
+					if (id && stops[stops.length - 1] !== id) stops.push(id);
+				});
+				const name = baseName(r.name);
+				if (!byLine.has(name)) byLine.set(name, []);
+				byLine.get(name).push(stops);
+			});
+			const pairs = [];
+			byLine.forEach((_, name) => {
+				const base = /^(.*?)\s+Express$/i.exec(name);
+				if (base && byLine.has(base[1])) pairs.push([name, base[1], true]);
+			});
+			EXPRESS_CORRIDORS.forEach(([a, b]) => {
+				if (byLine.has(a) && byLine.has(b)) pairs.push([a, b, false], [b, a, false]);
+			});
+			const dist = (a, b) => {
+				const p = pos.get(a), q = pos.get(b);
+				return p && q ? Math.hypot(p.x - q.x, p.z - q.z) : 0;
+			};
+			pairs.forEach(([line, partner, own]) => {
+				const served = new Set(byLine.get(line).flat());
+				byLine.get(line).forEach(stops => {
+					for (let i = 0; i + 1 < stops.length; i++) {
+						const a = stops[i], b = stops[i + 1];
+						for (const other of byLine.get(partner)) {
+							const ia = other.indexOf(a), ib = other.indexOf(b);
+							if (ia < 0 || ib < 0 || Math.abs(ia - ib) < 2 || (!own && Math.abs(ia - ib) > 13)) continue;
+							const between = ia < ib ? other.slice(ia + 1, ib) : other.slice(ib + 1, ia);
+							if (between.some(id => served.has(id))) continue;
+							if (!own) {
+								const pts = ia < ib ? other.slice(ia, ib + 1) : other.slice(ib, ia + 1);
+								let along = 0;
+								for (let k = 1; k < pts.length; k++) along += dist(pts[k - 1], pts[k]);
+								if (along > 1.6 * dist(a, b)) continue;
+							}
+							const info = {skipped: between.length, partner};
+							legs.set(`${line}|${a}>${b}`, info);
+							legs.set(`${line}|${b}>${a}`, info);
+							break;
+						}
+					}
+				});
+			});
+		} catch (e) {
+		}
+		expressCache = {routes, legs};
+		return legs;
+	};
+	const expressInfo = t => !t.atStation && t.station2 ? expressLegs().get(`${baseName(t.name)}|${t.station1}>${t.station2}`) || null : null;
+
 	// ---------------------------------------------------------------- geometry
 	const polylineFor = (t) => {
 		const m = map();
@@ -407,6 +478,7 @@
 			`<b>${esc(line)}</b></div>` +
 			(dest ? `<div>to <b>${esc(dest)}</b></div>` : "") +
 			(where ? `<div>${where}</div>` : "") +
+			(expressInfo(t) ? `<div style="color:#ffd54f;font-weight:600">◆ Express: skipping ${expressInfo(t).skipped} station${expressInfo(t).skipped === 1 ? "" : "s"} the ${esc(expressInfo(t).partner)} line stops at</div>` : "") +
 			(t.congestion ? `<div style="color:#ff8a80;font-weight:600">⚠ ${esc(t.congestion)}</div>` : "") +
 			`<div style="opacity:.75">${t.atStation ? "Stopped" : kmh + " km/h"} · ${t.cars} car${t.cars === 1 ? "" : "s"}</div>`;
 		tooltip.style.display = "block";
@@ -508,9 +580,17 @@
 				ctx.stroke();
 				ctx.restore();
 			}
-			// the bullet: a circle that runs out into a point towards where the train is heading
+			// the bullet: a circle that runs out into a point towards where the train is heading;
+			// a train running express is a diamond (with the same point)
 			ctx.beginPath();
-			if (angle != null) {
+			if (expressInfo(t)) {
+				const d = r + 3;
+				ctx.moveTo(0, -d);
+				ctx.lineTo(d, 0);
+				ctx.lineTo(0, d);
+				ctx.lineTo(-d, 0);
+				ctx.closePath();
+			} else if (angle != null) {
 				const a = 0.95; // half-angle where the point leaves the circle
 				ctx.moveTo(Math.cos(angle) * (r + 8), Math.sin(angle) * (r + 8));
 				ctx.lineTo(Math.cos(angle + a) * r, Math.sin(angle + a) * r);
@@ -528,6 +608,20 @@
 			ctx.strokeStyle = "#fff";
 			ctx.lineJoin = "round";
 			ctx.stroke();
+			// express diamond: a small arrowhead just outside it, the way it's heading
+			if (expressInfo(t) && angle != null) {
+				const d = r + 3, tip = d + 9, base = d + 1;
+				ctx.beginPath();
+				ctx.moveTo(Math.cos(angle) * tip, Math.sin(angle) * tip);
+				ctx.lineTo(Math.cos(angle) * base + Math.cos(angle + Math.PI / 2) * 5, Math.sin(angle) * base + Math.sin(angle + Math.PI / 2) * 5);
+				ctx.lineTo(Math.cos(angle) * base - Math.cos(angle + Math.PI / 2) * 5, Math.sin(angle) * base - Math.sin(angle + Math.PI / 2) * 5);
+				ctx.closePath();
+				ctx.fillStyle = fill;
+				ctx.fill();
+				ctx.lineWidth = 1.5;
+				ctx.strokeStyle = "#fff";
+				ctx.stroke();
+			}
 			const label = bulletText(t);
 			if (label) {
 				// congested: the letters blink red
