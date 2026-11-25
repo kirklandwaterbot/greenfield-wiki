@@ -244,3 +244,35 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .platforms td.plat-name { text-align: center; vertical-align: middle; }
 .platforms td.plat-name .plat { font-size: .95rem; min-width: 2em; }
 .platforms td.svc-line { white-space: nowrap; }
+
+/* station infobox, in the style of Wikipedia's New York City Subway station boxes */
+.infobox.ib-station { width: 24em; background: #fff; border: 1px solid #a2a9b1; padding: 3px; border-collapse: separate; border-spacing: 0 2px; }
+.ib-station th, .ib-station td { padding: 3px 6px; }
+.ib-station > tbody > tr > th { width: 34%; }
+.ib-station .ibs-head { background: #000; color: #fff; text-align: left; padding: 6px 8px 7px; width: auto; }
+.ib-station .ibs-name { font-size: 1.35rem; font-weight: 700; line-height: 1.25; }
+.ib-station .ibs-other { font-size: .85rem; font-weight: 400; opacity: .85; }
+.ib-station .ibs-bullets { margin-top: 5px; display: flex; flex-wrap: wrap; gap: 3px; }
+.ib-station .ibs-bullets img.chip-img { width: 1.9em; height: 1.9em; }
+.ib-station .ibs-bullets .chip { font-size: .8rem; }
+.ib-station .ibs-photo { text-align: center; padding: 4px 0; }
+.ib-station .ibs-bar { background: #000; color: #fff; text-align: center; font-weight: 700; padding: 3px; width: auto; }
+.ib-station .ibs-service { display: flex; align-items: flex-start; gap: 5px; margin: 2px 0; }
+.ib-station .ibs-service small { color: var(--muted); }
+.ib-station .ibs-plats { margin-top: 2px; }
+.ib-station .ibs-svc-cell { padding: 0; }
+.ibs-svc { width: 100%; border-collapse: collapse; margin: 0 0 4px; font-size: .8rem; background: #f8f9fa; border: 1px solid #a2a9b1; }
+.ibs-svc th { background: #eaecf0; text-align: center; font-weight: 700; padding: 4px; border: 1px solid #a2a9b1; width: auto; }
+.ibs-svc th.nb-h { width: 33%; }
+.ibs-svc th.sys-h { font-size: .85rem; }
+.ibs-svc td { border-top: 1px solid #a2a9b1; text-align: center; vertical-align: middle; padding: 5px 3px; }
+.ibs-svc td.stripe { width: 7px; padding: 0; }
+.ibs-svc td.svc { background: #fff; width: 5.5em; }
+.ibs-svc td.svc img.chip-img.big { width: 2.6em; height: 2.6em; display: block; margin: 0 auto 2px; }
+.ibs-svc td.svc .chip.big { font-size: 1rem; min-width: 2.2em; line-height: 2.2; border-radius: 1.2em; }
+.ibs-svc .svc-name { font-size: .78rem; line-height: 1.25; }
+.ibs-svc .svc-pat { font-size: .75rem; color: #202122; }
+.ibs-svc .nb-chips { margin: 2px 0; }
+.ibs-svc .nb-chips img.chip-img { width: 1.25em; height: 1.25em; }
+.ibs-svc .nb-chips .chip { font-size: .65rem; }
+.ibs-svc .nb-to { font-style: italic; font-size: .75rem; color: #202122; }
