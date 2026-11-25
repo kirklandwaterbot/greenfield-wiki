@@ -12,7 +12,7 @@
 	const coords = $(".tm-coords");
 	const searchInput = $(".tm-search input");
 	const suggest = $(".tm-suggest");
-	const opts = {unused: true, sidings: true, labels: true, platforms: true, zones: false};
+	const opts = {unused: true, sidings: true, labels: true, platforms: true, arrows: true, zones: false};
 	// fare zones and platform numbers, from the wiki (per dimension)
 	const fz = window.GF_ZONES && !Array.isArray(window.GF_ZONES) ? window.GF_ZONES : {dims: [], names: [], rects: []}, platList = window.GF_PLATFORMS || [];
 	const zoneColor = z => `hsl(${(z * 137.508) % 360}, 70%, ${themeName === "dark" ? 58 : 45}%)`;
@@ -103,7 +103,7 @@
 			}
 			// line indices; a negative one, -(i + 1), is a line that only sometimes runs here (a free track at a station)
 			const regular = lineIdx.filter(i => i >= 0), free = lineIdx.filter(i => i < 0).map(i => -i - 1);
-			const t = {id: tracks.length, platform: !!(flags & 1), siding: !!(flags & 2), y, lines: regular, free, pts, nrm, bbox: [minX, minZ, maxX, maxZ], len: 0};
+			const t = {id: tracks.length, platform: !!(flags & 1), siding: !!(flags & 2), dir: flags & 12, y, lines: regular, free, pts, nrm, bbox: [minX, minZ, maxX, maxZ], len: 0};
 			for (let i = 2; i < pts.length; i += 2) t.len += Math.hypot(pts[i] - pts[i - 2], pts[i + 1] - pts[i - 1]);
 			tracks.push(t);
 			all[0] = Math.min(all[0], minX);
@@ -137,7 +137,9 @@
 		}
 		stations.sort((a, b) => b.lines.length - a.lines.length || b.size - a.size);
 		// colour order per track: draw lines in a stable order so shared tracks look the same everywhere
-		return {index: d.index, name: d.dimension, lines, tracks, grid, CELL, stations, bbox: all};
+		// every platform with its name (4 numbers: x, y, z, name), free-track platforms included
+		const platforms = (d.platforms || []).map(([x, y, z, name]) => ({x, y, z, name: String(name || "").trim()})).filter(p => p.name);
+		return {index: d.index, name: d.dimension, lines, tracks, grid, CELL, stations, platforms, bbox: all};
 	}
 
 	function near(grid, CELL, x0, z0, x1, z1) {
@@ -407,6 +409,46 @@
 			ctx.stroke(path);
 		}
 
+		// direction of travel: small arrowheads along each track, pointing the way trains go (both ways on a two-way track)
+		if (opts.arrows && s > 0.25) {
+			const gap = Math.max(24, 170 / s); // blocks between arrows
+			const size = Math.max(3.5, Math.min(7, w * 0.75));
+			ctx.globalAlpha = dimmed ? 0.35 : 1;
+			ctx.fillStyle = themeName === "dark" ? "#f8f9fa" : "#fff";
+			ctx.strokeStyle = themeName === "dark" ? "#101418" : "#202122";
+			ctx.lineWidth = 1.2;
+			ctx.lineJoin = "miter";
+			const ox = W / 2 - view.x * s, oz = H / 2 - view.z * s;
+			const head = (x, y, ux, uy) => {
+				ctx.beginPath();
+				ctx.moveTo(x + ux * size, y + uy * size);
+				ctx.lineTo(x - ux * size * 0.8 - uy * size * 0.8, y - uy * size * 0.8 + ux * size * 0.8);
+				ctx.lineTo(x - ux * size * 0.35, y - uy * size * 0.35);
+				ctx.lineTo(x - ux * size * 0.8 + uy * size * 0.8, y - uy * size * 0.8 - ux * size * 0.8);
+				ctx.closePath();
+				ctx.fill(); ctx.stroke();
+			};
+			for (const t of visible) {
+				if (!t.dir || (t.siding && !opts.sidings) || (!t.lines.length && !t.free.length && !t.siding && !t.platform && !opts.unused)) continue;
+				if (t.len * s < 26) continue;
+				const p = t.pts, n = Math.max(1, Math.floor(t.len / gap)), first = (t.len - (n - 1) * gap) / 2;
+				let seg = 0, acc = 0;
+				for (let k = 0; k < n; k++) {
+					const want = n === 1 ? t.len / 2 : first + k * gap;
+					while (seg < p.length - 4 && acc + Math.hypot(p[seg + 2] - p[seg], p[seg + 3] - p[seg + 1]) < want) { acc += Math.hypot(p[seg + 2] - p[seg], p[seg + 3] - p[seg + 1]); seg += 2; }
+					const L = Math.hypot(p[seg + 2] - p[seg], p[seg + 3] - p[seg + 1]) || 1, f = Math.min(1, Math.max(0, (want - acc) / L));
+					const wx = p[seg] + (p[seg + 2] - p[seg]) * f, wz = p[seg + 1] + (p[seg + 3] - p[seg + 1]) * f;
+					if (wx < vx0 || wx > vx1 || wz < vz0 || wz > vz1) continue;
+					const ux = (p[seg + 2] - p[seg]) / L, uy = (p[seg + 3] - p[seg + 1]) / L, x = wx * s + ox, y = wz * s + oz;
+					if (t.dir === 12) { head(x + ux * size * 1.1, y + uy * size * 1.1, ux, uy); head(x - ux * size * 1.1, y - uy * size * 1.1, -ux, -uy); }
+					else if (t.dir === 4) head(x, y, ux, uy);
+					else head(x, y, -ux, -uy);
+				}
+			}
+			ctx.lineJoin = "round";
+			ctx.globalAlpha = 1;
+		}
+
 		// hovered track
 		if (hover && hover.pts) {
 			const path = new Path2D();
@@ -416,15 +458,20 @@
 			ctx.stroke(path);
 		}
 
-		// platform numbers when close in
+		// platform numbers when close in: every platform, outlined in the colour of a line stopping there (grey for a free track)
 		if (opts.platforms && s > 0.9) {
 			ctx.font = `700 ${Math.min(13, 8 + s * 1.2)}px system-ui, sans-serif`;
 			ctx.textAlign = "center"; ctx.textBaseline = "middle";
-			for (const [d, x, z, name, color] of platList) {
-				if (d !== dim.index || x < vx0 || x > vx1 || z < vz0 || z > vz1) continue;
+			const colourAt = new Map();
+			for (const [d, x, z, name, color] of platList) if (d === dim.index) colourAt.set(`${x},${z}`, color);
+			const spots = dim.platforms.length ? dim.platforms.map(p => [p.x, p.z, p.name]) : platList.filter(e => e[0] === dim.index).map(e => [e[1], e[2], e[3]]);
+			for (const [x, z, name] of spots) {
+				if (x < vx0 || x > vx1 || z < vz0 || z > vz1) continue;
+				let color = colourAt.get(`${x},${z}`);
+				if (!color) for (let dx = -2; dx <= 2 && !color; dx++) for (let dz = -2; dz <= 2 && !color; dz++) color = colourAt.get(`${x + dx},${z + dz}`);
 				const [px, py] = toScreen(x + 0.5, z + 0.5);
 				const tw = ctx.measureText(name).width + 6, th = Math.min(16, 11 + s);
-				ctx.fillStyle = T.bg; ctx.strokeStyle = color; ctx.lineWidth = 1.5;
+				ctx.fillStyle = T.bg; ctx.strokeStyle = color || (themeName === "dark" ? "#a2a9b1" : "#72777d"); ctx.lineWidth = 1.5;
 				ctx.beginPath(); ctx.roundRect ? ctx.roundRect(px - tw / 2, py - th / 2, tw, th, 3) : ctx.rect(px - tw / 2, py - th / 2, tw, th); ctx.fill(); ctx.stroke();
 				ctx.fillStyle = T.text || (themeName === "dark" ? "#eaecf0" : "#202122");
 				ctx.fillText(name, px, py + 0.5);
@@ -599,7 +646,7 @@
 			const kind = obj.platform ? "Platform track" : obj.siding ? "Siding" : "Track";
 			html = `<b>${kind}</b> <small>Y ${obj.y} · ${Math.round(obj.len)} blocks</small>` +
 				(obj.lines.length ? `<div class="tip-lines">${obj.lines.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
-				(obj.free.length ? `<div class="tip-lines"><div class="muted">Free track, used sometimes by:</div>${obj.free.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
+				(obj.free.length ? `<div class="tip-lines"><div class="muted">Free track, used by:</div>${obj.free.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
 				(!obj.lines.length && !obj.free.length ? `<div class="muted">No line runs here</div>` : "");
 		} else {
 			const other = otherNames(obj.name);
@@ -743,6 +790,17 @@
 		else zoomAt(W / 2, H / 2, b.dataset.zoom === "1" ? 2 : 0.5);
 		saveHash();
 	}));
+	// hide or show the key along the bottom (remembered in this browser)
+	const legend = document.querySelector(".tm-legend"), legendToggle = document.querySelector(".tm-legend-toggle");
+	const setLegend = hidden => {
+		if (!legend || !legendToggle) return;
+		legend.classList.toggle("collapsed", hidden);
+		legendToggle.textContent = hidden ? "Show key" : "Hide";
+		legendToggle.setAttribute("aria-expanded", String(!hidden));
+		try { localStorage.setItem("gf-tm-key", hidden ? "hidden" : "shown"); } catch (e) {}
+	};
+	try { if (localStorage.getItem("gf-tm-key") === "hidden") setLegend(true); } catch (e) {}
+	if (legendToggle) legendToggle.addEventListener("click", () => setLegend(!legend.classList.contains("collapsed")));
 	document.querySelectorAll(".tm-legend input").forEach(i => i.addEventListener("change", () => {
 		opts[i.dataset.opt] = i.checked;
 		draw();
