@@ -211,3 +211,18 @@ document.addEventListener("click", e => {
 	b.textContent = hide ? "[show]" : "[hide]";
 	b.setAttribute("aria-expanded", String(!hide));
 });
+
+// light / dark mode (the choice is shared with the track map)
+(() => {
+	const b = document.querySelector(".theme-toggle");
+	const set = t => {
+		document.documentElement.dataset.theme = t;
+		if (b) { b.textContent = t === "dark" ? "☀" : "☾"; b.title = t === "dark" ? "Light mode" : "Dark mode"; }
+	};
+	set(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
+	if (b) b.addEventListener("click", () => {
+		const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+		set(t);
+		try { localStorage.setItem("gf-theme", t); } catch (e) { /* storage off */ }
+	});
+})();

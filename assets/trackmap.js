@@ -25,7 +25,7 @@
 			casing: "rgba(255,255,255,.6)", casingFor: (lum, sat) => lum < 0.22},
 	};
 	let themeName = "light";
-	try { themeName = localStorage.getItem("gf-trackmap-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch (e) { /* storage off */ }
+	try { themeName = localStorage.getItem("gf-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch (e) { /* storage off */ }
 	let T = THEMES[themeName] || THEMES.light;
 	const luminance = c => {
 		const v = parseInt(String(c).replace("#", ""), 16) || 0;
@@ -46,7 +46,7 @@
 		document.documentElement.dataset.theme = themeName;
 		const b = document.querySelector(".tm-theme");
 		if (b) { b.textContent = themeName === "dark" ? "☀" : "☾"; b.title = themeName === "dark" ? "Light mode" : "Dark mode"; }
-		try { localStorage.setItem("gf-trackmap-theme", themeName); } catch (e) { /* storage off */ }
+		try { localStorage.setItem("gf-theme", themeName); } catch (e) { /* storage off */ }
 	}
 	const links = new Map((window.GF_LINKS || []).map(([d, n, u]) => [`${d}|${n}`, u]));
 
