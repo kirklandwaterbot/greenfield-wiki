@@ -397,3 +397,5 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .routemap.rm-loop { clear: both; }
 .routemap .plat { line-height: 14px; font-size: .7rem; padding: 0 3px; }
 .routemap .rm-l, .routemap .rm-r { height: 20px; overflow: visible; }
+.tl-buffer { stroke: #202122; }
+[data-theme="dark"] .tl-buffer { stroke: #eaecf0; }
