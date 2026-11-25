@@ -29,16 +29,10 @@ The E531 is a dual-voltage version of the DC-only E231. The Jōban Line changes 
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Tokyu Car, Kawasaki, JR East, J-TREC</td></tr><tr><th>Built</th><td>2005–2020, 2024</td></tr><tr><th>Entered service</th><td>9 July 2005</td></tr><tr><th>Formation</th><td>10-car (with 2 Green cars) and 5-car sets</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Maximum speed</th><td>130 km/h (81 mph)</td></tr><tr><th>Traction</th><td>Hitachi IGBT–VVVF, 4 × 140 kW per powered car</td></tr><tr><th>Electric system</th><td>1,500 V DC and 20 kV 50 Hz AC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Tokyu Car, Kawasaki, JR East, J-TREC</td><td></td></tr><tr><th>Built</th><td>2005–2020, 2024</td><td></td></tr><tr><th>Entered service</th><td>9 July 2005</td><td></td></tr><tr><th>Formation</th><td>10-car (with 2 Green cars) and 5-car sets</td><td></td></tr><tr><th>Cars per train</th><td></td><td>8</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td><td>20 m (65.6 ft)</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td><td></td></tr><tr><th>Doors</th><td>4 pairs per side</td><td></td></tr><tr><th>Maximum speed</th><td>130 km/h (81 mph)</td><td></td></tr><tr><th>Traction</th><td>Hitachi IGBT–VVVF, 4 × 140 kW per powered car</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC and 20 kV 50 Hz AC overhead line</td><td></td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>169 m (554.5 ft)</td></tr></table>
 
 ### In Transitica
 
 SKMRC wanted the Upsilon line's trains to be able to run on both DC and AC power, so it ordered the dual-voltage E531 that JR East built for it, as eight-car sets.
-
-How the line's trains are set up in the game:
-
-- Cars: 8
-- Car Length: 20 m (65.6 ft)
-- Platform Length: 169 m (554.5 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/E531_series" rel="noopener">E531 series</a> on Wikipedia.</p>

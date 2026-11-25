@@ -32,16 +32,10 @@ Each Mark V is a single five-car train about 85 m long, walk-through from end to
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Alstom</td></tr><tr><th>Entered service</th><td>July 2025</td></tr><tr><th>Number ordered</th><td>47 five-car trains</td></tr><tr><th>Formation</th><td>5 cars, walk-through</td></tr><tr><th>Train length</th><td>85 m (279 ft)</td></tr><tr><th>Traction</th><td>linear induction motors</td></tr><tr><th>Electric system</th><td>650 V DC power rail</td></tr><tr><th>Operation</th><td>driverless (automated)</td></tr><tr><th>Maximum speed</th><td>80 km/h (50 mph)</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Alstom</td><td></td></tr><tr><th>Entered service</th><td>July 2025</td><td></td></tr><tr><th>Number ordered</th><td>47 five-car trains</td><td></td></tr><tr><th>Formation</th><td>5 cars, walk-through</td><td></td></tr><tr><th>Cars per train</th><td></td><td>2</td></tr><tr><th>Train length</th><td>85 m (279 ft)</td><td></td></tr><tr><th>Traction</th><td>linear induction motors</td><td></td></tr><tr><th>Electric system</th><td>650 V DC power rail</td><td></td></tr><tr><th>Operation</th><td>driverless (automated)</td><td></td></tr><tr><th>Maximum speed</th><td>80 km/h (50 mph)</td><td></td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Car length</th><td></td><td>17.35 m (56.9 ft)</td></tr><tr><th>Platform length</th><td></td><td>40 m (131.2 ft)</td></tr></table>
 
 ### In Transitica
 
 Mattupolis Metro's M1 line runs on linear induction motors like Vancouver's Expo Line, so in 2020 Mattupolis joined TransLink's order for Alstom's Mark V.
-
-How the line's trains are set up in the game:
-
-- Cars: 2
-- Car Length: 17.35 m (56.9 ft)
-- Platform Length: 40 m (131.2 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/SkyTrain_(Vancouver)" rel="noopener">SkyTrain (Vancouver)</a> on Wikipedia.</p>

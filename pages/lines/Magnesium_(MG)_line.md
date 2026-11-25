@@ -30,16 +30,10 @@ The E233 was JR East's first train built with its key equipment doubled up (such
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>JR East Niitsu, Kawasaki, Tokyu Car, J-TREC</td></tr><tr><th>Entered service</th><td>26 December 2006</td></tr><tr><th>Number built</th><td>688 cars (ten-, six- and four-car sets)</td></tr><tr><th>Lines (real world)</th><td>Chūō Rapid, Ōme and Itsukaichi lines</td></tr><tr><th>Car body</th><td>stainless steel</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td></tr><tr><th>Traction</th><td>IGBT–VVVF (Mitsubishi or Hitachi), MT75 AC motors</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>JR East Niitsu, Kawasaki, Tokyu Car, J-TREC</td><td></td></tr><tr><th>Entered service</th><td>26 December 2006</td><td></td></tr><tr><th>Number built</th><td>688 cars (ten-, six- and four-car sets)</td><td></td></tr><tr><th>Lines (real world)</th><td>Chūō Rapid, Ōme and Itsukaichi lines</td><td></td></tr><tr><th>Car body</th><td>stainless steel</td><td></td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td><td>20 m (65.6 ft)</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td><td></td></tr><tr><th>Doors</th><td>4 pairs per side</td><td></td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td><td></td></tr><tr><th>Traction</th><td>IGBT–VVVF (Mitsubishi or Hitachi), MT75 AC motors</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td><td></td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td><td></td></tr><tr><th>Cars per train</th><td></td><td>7</td></tr><tr><th>Platform length</th><td></td><td>138 m (452.8 ft)</td></tr></table>
 
 ### In Transitica
 
 The Magnesium line's trains were part of the very first E233 batch: when JR East ordered the E233-0 for the Chūō Rapid Line in 2006, 19CT added seven-car sets to the order. They entered service a few months after Tokyo's, replacing 19CT's own orange 201-series trains.
-
-How the line's trains are set up in the game:
-
-- Cars: 7
-- Car Length: 20 m (65.6 ft)
-- Platform Length: 138 m (452.8 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/E233_series" rel="noopener">E233 series</a> on Wikipedia.</p>

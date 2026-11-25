@@ -28,16 +28,10 @@ The S200 can serve both Muni Metro's high-platform subway stations, with level b
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Siemens Mobility (Florin, California)</td></tr><tr><th>Entered service</th><td>17 November 2017</td></tr><tr><th>Number built</th><td>219 cars (for Muni)</td></tr><tr><th>Formation</th><td>single cars, coupled into 2-car trains</td></tr><tr><th>Car length</th><td>about 23 m (75 ft)</td></tr><tr><th>Width</th><td>2.65 m (8 ft 8 in)</td></tr><tr><th>Maximum speed</th><td>97 km/h (60 mph)</td></tr><tr><th>Capacity</th><td>about 250 per car</td></tr><tr><th>Electric system</th><td>600 V DC overhead line</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Siemens Mobility (Florin, California)</td><td></td></tr><tr><th>Entered service</th><td>17 November 2017</td><td></td></tr><tr><th>Number built</th><td>219 cars (for Muni)</td><td></td></tr><tr><th>Formation</th><td>single cars, coupled into 2-car trains</td><td></td></tr><tr><th>Cars per train</th><td></td><td>2</td></tr><tr><th>Car length</th><td>about 23 m (75 ft)</td><td>23 m (74 ft)</td></tr><tr><th>Width</th><td>2.65 m (8 ft 8 in)</td><td></td></tr><tr><th>Maximum speed</th><td>97 km/h (60 mph)</td><td></td></tr><tr><th>Capacity</th><td>about 250 per car</td><td></td></tr><tr><th>Electric system</th><td>600 V DC overhead line</td><td></td></tr><tr><th>Platform length</th><td></td><td>40 m (131.2 ft)</td></tr></table>
 
 ### In Transitica
 
 ShmarLink's inner light rail serves both street stops and high-platform stations, like San Francisco's Muni Metro, so it added S200 cars to Muni's Siemens order, built at Florin near Sacramento, and fitted them with the same fold-out steps.
-
-How the line's trains are set up in the game:
-
-- Cars: 2
-- Car Length: 23 m (74 ft)
-- Platform Length: 40 m (131.2 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Siemens_S200" rel="noopener">Siemens S200</a> on Wikipedia.</p>

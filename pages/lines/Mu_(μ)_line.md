@@ -28,16 +28,10 @@ The E231 is wider than earlier JR commuter trains (2.95 m against 2.8 m), with s
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Kawasaki, Tokyu Car, JR East Niitsu</td></tr><tr><th>Entered service</th><td>2000</td></tr><tr><th>Formation</th><td>10-car, 10+5-car, 8-car and 4-car sets</td></tr><tr><th>Lines (real world)</th><td>Chūō–Sōbu, Jōban, Narita and Musashino lines</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Car body</th><td>stainless steel</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td></tr><tr><th>Traction</th><td>IGBT–VVVF</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Kawasaki, Tokyu Car, JR East Niitsu</td><td></td></tr><tr><th>Entered service</th><td>2000</td><td></td></tr><tr><th>Formation</th><td>10-car, 10+5-car, 8-car and 4-car sets</td><td></td></tr><tr><th>Cars per train</th><td></td><td>6</td></tr><tr><th>Lines (real world)</th><td>Chūō–Sōbu, Jōban, Narita and Musashino lines</td><td></td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td><td></td></tr><tr><th>Doors</th><td>4 pairs per side</td><td></td></tr><tr><th>Car body</th><td>stainless steel</td><td></td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td><td>20 m (65.6 ft)</td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td><td></td></tr><tr><th>Traction</th><td>IGBT–VVVF</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td><td></td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>121 m (397 ft)</td></tr></table>
 
 ### In Transitica
 
 When JR East refurbished its Chūō–Sōbu E231-0 sets between 2015 and 2020 and removed their six-door cars, MINEOT bought the surplus sets for the Mu line. They arrived as six-car trains still carrying the yellow Chūō–Sōbu stripe, which MINEOT repainted in the Mu line's colour.
-
-How the line's trains are set up in the game:
-
-- Cars: 6
-- Car Length: 20 m (65.6 ft)
-- Platform Length: 121 m (397 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/E231_series" rel="noopener">E231 series</a> on Wikipedia.</p>

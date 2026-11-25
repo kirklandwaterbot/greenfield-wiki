@@ -30,16 +30,10 @@ Like the A650s, the HR4000s are 75-foot cars run as married pairs on 750 V DC th
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>CRRC MA</td></tr><tr><th>Built</th><td>2021–2024</td></tr><tr><th>Entered service</th><td>2024</td></tr><tr><th>Number built</th><td>64 cars</td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td></tr><tr><th>Formation</th><td>married pairs, run as 4 or 6 cars</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>CRRC MA</td><td></td></tr><tr><th>Built</th><td>2021–2024</td><td></td></tr><tr><th>Entered service</th><td>2024</td><td></td></tr><tr><th>Number built</th><td>64 cars</td><td></td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td><td>22.86 m (75 ft)</td></tr><tr><th>Formation</th><td>married pairs, run as 4 or 6 cars</td><td></td></tr><tr><th>Cars per train</th><td></td><td>8</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td><td></td></tr><tr><th>Platform length</th><td></td><td>181 m (593.8 ft)</td></tr></table>
 
 ### In Transitica
 
 The Tango line is built to LA Metro's subway standard, and MARTA ordered its trains on LA's HR4000 contract with CRRC. They were delayed by the same construction problems and the 2021 forced-labour law, and like LA Metro, MARTA decided not to buy any more of them.
-
-How the line's trains are set up in the game:
-
-- Cars: 8
-- Car Length: 22.86 m (75 ft)
-- Platform Length: 181 m (593.8 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Los_Angeles_Metro_Rail_rolling_stock" rel="noopener">Los Angeles Metro Rail rolling stock</a> on Wikipedia.</p>

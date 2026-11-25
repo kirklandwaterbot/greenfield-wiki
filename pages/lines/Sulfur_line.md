@@ -25,16 +25,10 @@ The 71-911 was the first fully low-floor tram built in the former Soviet Union. 
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>PC Transport Systems (Tver Carriage Works)</td></tr><tr><th>Built</th><td>2014–present</td></tr><tr><th>Entered service</th><td>2014</td></tr><tr><th>Number built</th><td>158 (by 2020)</td></tr><tr><th>Formation</th><td>2 sections, 1 articulation</td></tr><tr><th>Length</th><td>16.4 m (53 ft 10 in)</td></tr><tr><th>Width</th><td>2.5 m (8 ft 2 in)</td></tr><tr><th>Maximum speed</th><td>75 km/h (47 mph)</td></tr><tr><th>Capacity</th><td>33 seated, 119 standing</td></tr><tr><th>Electric system</th><td>550 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,524 mm (Russian gauge); 1,435 mm for 71-911E</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>PC Transport Systems (Tver Carriage Works)</td><td></td></tr><tr><th>Built</th><td>2014–present</td><td></td></tr><tr><th>Entered service</th><td>2014</td><td></td></tr><tr><th>Number built</th><td>158 (by 2020)</td><td></td></tr><tr><th>Formation</th><td>2 sections, 1 articulation</td><td></td></tr><tr><th>Cars per train</th><td></td><td>4</td></tr><tr><th>Length</th><td>16.4 m (53 ft 10 in)</td><td></td></tr><tr><th>Width</th><td>2.5 m (8 ft 2 in)</td><td></td></tr><tr><th>Maximum speed</th><td>75 km/h (47 mph)</td><td></td></tr><tr><th>Capacity</th><td>33 seated, 119 standing</td><td></td></tr><tr><th>Electric system</th><td>550 V DC overhead line</td><td></td></tr><tr><th>Track gauge</th><td>1,524 mm (Russian gauge); 1,435 mm for 71-911E</td><td></td></tr><tr><th>Car length</th><td></td><td>16.4 m (53.8 ft)</td></tr><tr><th>Platform length</th><td></td><td>80 m (262.5 ft)</td></tr></table>
 
 ### In Transitica
 
 Manisyk Light Rail ordered 71-911 "City Star" trams from PC Transport Systems for the Sulfur line, built at the Tver Carriage Works like those for Moscow and Rostov-on-Don.
-
-How the line's trains are set up in the game:
-
-- Cars: 4
-- Car Length: 16.4 m (53.8 ft)
-- Platform Length: 80 m (262.5 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/71-911" rel="noopener">71-911</a> on Wikipedia.</p>

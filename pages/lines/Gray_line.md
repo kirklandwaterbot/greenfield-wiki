@@ -31,22 +31,10 @@ The R262 is based on the R211 for the lettered lines: a blue front with LED head
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>not yet chosen</td></tr><tr><th>Status</th><td>proposed; contract expected 2028</td></tr><tr><th>Planned service</th><td>early 2030s</td></tr><tr><th>Number planned</th><td>1,140 cars, plus an option for 1,250</td></tr><tr><th>Formation</th><td>five-car sets, some with open gangways</td></tr><tr><th>Car length</th><td>about 15.6 m (51 ft 2 in)</td></tr><tr><th>Doors</th><td>6 × 58 in (1.47 m) per car, 3 per side</td></tr><tr><th>Electric system</th><td>625 V DC third rail</td></tr><tr><th>Signalling</th><td>CBTC</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>not yet chosen</td><td></td></tr><tr><th>Status</th><td>proposed; contract expected 2028</td><td></td></tr><tr><th>Planned service</th><td>early 2030s</td><td></td></tr><tr><th>Number planned</th><td>1,140 cars, plus an option for 1,250</td><td></td></tr><tr><th>Formation</th><td>five-car sets, some with open gangways</td><td></td></tr><tr><th>Cars per train</th><td></td><td>3</td></tr><tr><th>Car length</th><td>about 15.6 m (51 ft 2 in)</td><td>15.5 m (51 ft)</td></tr><tr><th>Doors</th><td>6 × 58 in (1.47 m) per car, 3 per side</td><td></td></tr><tr><th>Electric system</th><td>625 V DC third rail</td><td>third rail, 600 V DC</td></tr><tr><th>Signalling</th><td>CBTC</td><td></td></tr><tr><th>Maximum speed</th><td></td><td>89 km/h (55 mph)</td></tr><tr><th>Platform length</th><td></td><td>60 m (197 ft)</td></tr><tr><th>Acceleration</th><td></td><td>1.1 m/(h*s) (2.5 mph/s)</td></tr><tr><th>Deceleration</th><td></td><td>1.3 m/(h*s) (3 mph/s)</td></tr><tr><th>Other features</th><td></td><td>FCSD, CBTC, flip seats, security cameras, digital ads, digital customer info displays, USB ports, FDD, full-open gangways (?), Ethernet network, audio induction loops</td></tr></table>
 
 ### In Transitica
 
 The Gray line is the GTA's newest subway line, and it is waiting for the R262, the next generation of New York's numbered-line cars. The GTA plans to join the MTA's R262 procurement when the contract is awarded in 2028; until then the line's three-car trains follow the R262 design, with a blue front, a blue and gold stripe and 58-inch doors.
-
-How the line's trains are set up in the game:
-
-- Cars: 3
-- Car Length: 15.5 m (51 ft)
-- Platform Length: 60 m (197 ft)
-- Manufacturer: ?
-- Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
-- Electric system(s): TR, 600 V DC
-- Other Features: FCSD, CBTC, flip seats, security cameras, digital ads, digital customer info displays, USB ports, FDD, full-open gangways (?), Ethernet network, audio induction loops,
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/R262_(New_York_City_Subway_car)" rel="noopener">R262 (New York City Subway car)</a> on Wikipedia.</p>

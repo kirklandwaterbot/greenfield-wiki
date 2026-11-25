@@ -30,16 +30,10 @@ Inside the Dawonsys cars, each seat is 480 mm wide instead of the old 435 mm. Th
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Dawonsys (3rd and 5th batches); Hyundai Rotem (1st, 2nd, 4th)</td></tr><tr><th>Built</th><td>2017–2018 (3rd batch); 2019–2020 (4th); 2020–2022 (5th)</td></tr><tr><th>Entered service</th><td>30 September 2017 (3rd batch)</td></tr><tr><th>Number built</th><td>20 ten-car trains (3rd batch)</td></tr><tr><th>Formation</th><td>10 cars on the loop; 4 or 6 cars on the branches</td></tr><tr><th>Car body</th><td>aluminium (Dawonsys); stainless steel (Hyundai Rotem)</td></tr><tr><th>Car length</th><td>19.5 m (64 ft)</td></tr><tr><th>Width</th><td>3.12 m (10 ft 3 in)</td></tr><tr><th>Height</th><td>3.75 m (12 ft 4 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Seating</th><td>bench seats, 3-7-7-7-3 per side</td></tr><tr><th>Traction</th><td>VVVF–IGBT, 3-phase AC induction motors (gear ratio 14:99)</td></tr><tr><th>Braking</th><td>regenerative and electrically commanded air brakes</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Signalling</th><td>Siemens LZB 700M ATP/ATO</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Dawonsys (3rd and 5th batches); Hyundai Rotem (1st, 2nd, 4th)</td><td></td></tr><tr><th>Built</th><td>2017–2018 (3rd batch); 2019–2020 (4th); 2020–2022 (5th)</td><td></td></tr><tr><th>Entered service</th><td>30 September 2017 (3rd batch)</td><td></td></tr><tr><th>Number built</th><td>20 ten-car trains (3rd batch)</td><td></td></tr><tr><th>Formation</th><td>10 cars on the loop; 4 or 6 cars on the branches</td><td></td></tr><tr><th>Cars per train</th><td></td><td>9</td></tr><tr><th>Car body</th><td>aluminium (Dawonsys); stainless steel (Hyundai Rotem)</td><td></td></tr><tr><th>Car length</th><td>19.5 m (64 ft)</td><td>19.5 m (64 ft)</td></tr><tr><th>Width</th><td>3.12 m (10 ft 3 in)</td><td></td></tr><tr><th>Height</th><td>3.75 m (12 ft 4 in)</td><td></td></tr><tr><th>Doors</th><td>4 pairs per side</td><td></td></tr><tr><th>Seating</th><td>bench seats, 3-7-7-7-3 per side</td><td></td></tr><tr><th>Traction</th><td>VVVF–IGBT, 3-phase AC induction motors (gear ratio 14:99)</td><td></td></tr><tr><th>Braking</th><td>regenerative and electrically commanded air brakes</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td><td></td></tr><tr><th>Signalling</th><td>Siemens LZB 700M ATP/ATO</td><td></td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>172 m (564.3 ft)</td></tr></table>
 
 ### In Transitica
 
 ShmarLink's outer commuter line, the Zulu line, is built to Seoul Line 2 standards, and ShmarLink ordered its nine-car trains in the same 2016 tender as Seoul Metro's new Line 2 trains, built by Dawonsys.
-
-How the line's trains are set up in the game:
-
-- Cars: 9
-- Car Length: 19.5 m (64 ft)
-- Platform Length: 172 m (564.3 ft)
 
 <p class="rs-source">Source: <a href="https://namu.wiki/w/%EC%84%9C%EC%9A%B8%EA%B5%90%ED%86%B5%EA%B3%B5%EC%82%AC%202000%ED%98%B8%EB%8C%80%20VVVF%20%EC%A0%84%EB%8F%99%EC%B0%A8" rel="noopener">서울교통공사 2000호대 VVVF 전동차</a> on Namu Wiki (in Korean).</p>

@@ -39,22 +39,10 @@ The cars use Alstom OPTONIX IGBT–VVVF propulsion, and an on-board computer wat
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Kawasaki (Lincoln, Nebraska)</td></tr><tr><th>Built</th><td>2022–present</td></tr><tr><th>Entered service</th><td>1 February 2024</td></tr><tr><th>Number ordered</th><td>100 R211T (1,610 R211 in total)</td></tr><tr><th>Formation</th><td>five-car sets joined by open gangways</td></tr><tr><th>Car length</th><td>18.35 m (60 ft 2.5 in)</td></tr><tr><th>Width</th><td>3.05 m (10 ft)</td></tr><tr><th>Height</th><td>3.66 m (12 ft)</td></tr><tr><th>Doors</th><td>8 × 58 in (1.47 m) per car, 4 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 110 km/h (66 mph) design</td></tr><tr><th>Weight</th><td>about 37 t per car</td></tr><tr><th>Capacity</th><td>30 seated, 210 standing per car</td></tr><tr><th>Traction</th><td>Alstom OPTONIX IGBT–VVVF, AC induction motors</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr><tr><th>Signalling</th><td>CBTC</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Kawasaki (Lincoln, Nebraska)</td><td>Kawasaki</td></tr><tr><th>Built</th><td>2022–present</td><td></td></tr><tr><th>Entered service</th><td>1 February 2024</td><td></td></tr><tr><th>Number ordered</th><td>100 R211T (1,610 R211 in total)</td><td></td></tr><tr><th>Formation</th><td>five-car sets joined by open gangways</td><td></td></tr><tr><th>Cars per train</th><td></td><td>3</td></tr><tr><th>Car length</th><td>18.35 m (60 ft 2.5 in)</td><td>18.3 m (60 ft)</td></tr><tr><th>Width</th><td>3.05 m (10 ft)</td><td></td></tr><tr><th>Height</th><td>3.66 m (12 ft)</td><td></td></tr><tr><th>Doors</th><td>8 × 58 in (1.47 m) per car, 4 per side</td><td></td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 110 km/h (66 mph) design</td><td>89 km/h (55 mph)</td></tr><tr><th>Weight</th><td>about 37 t per car</td><td></td></tr><tr><th>Capacity</th><td>30 seated, 210 standing per car</td><td></td></tr><tr><th>Traction</th><td>Alstom OPTONIX IGBT–VVVF, AC induction motors</td><td></td></tr><tr><th>Electric system</th><td>600 V DC third rail</td><td>third rail, 600 V DC</td></tr><tr><th>Signalling</th><td>CBTC</td><td></td></tr><tr><th>Platform length</th><td></td><td>60 m (197 ft)</td></tr><tr><th>Acceleration</th><td></td><td>1.1 m/(h*s) (2.5 mph/s)</td></tr><tr><th>Deceleration</th><td></td><td>1.3 m/(h*s) (3 mph/s)</td></tr><tr><th>Other features</th><td></td><td>FCSD, CBTC, flip seats, security cameras, digital ads, digital customer info displays, USB ports, FDD, full-open gangways</td></tr></table>
 
 ### In Transitica
 
 When the GTA planned its first open-gangway service, it asked to join New York City Transit's R211T trial instead of designing its own train. In 2023 the authority signed a rider to the MTA contract for extra R211T cars from Kawasaki's Lincoln, Nebraska plant, built straight after New York's 20 trial cars. They were delivered as short three-car trains to suit the Red line's 60 m platforms, and the line became the first in Greenfield where riders could walk the length of the train.
-
-How the line's trains are set up in the game:
-
-- Cars: 3
-- Car Length: 18.3 m (60 ft)
-- Platform Length: 60 m (197 ft)
-- Manufacturer: KW
-- Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
-- Electric system(s): TR, 600 V DC
-- Other Features: FCSD, CBTC, flip seats, security cameras, digital ads, digital customer info displays, USB ports, FDD, full-open gangways,
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/R211_(New_York_City_Subway_car)" rel="noopener">R211 (New York City Subway car)</a> on Wikipedia.</p>

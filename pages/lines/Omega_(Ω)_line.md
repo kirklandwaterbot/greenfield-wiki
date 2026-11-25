@@ -25,16 +25,10 @@ The new cars are semi-permanently paired and normally run as four-car trains, wi
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Hitachi Rail (Hagerstown, Maryland)</td></tr><tr><th>Entered service</th><td>9 January 2026</td></tr><tr><th>Number built</th><td>78 cars</td></tr><tr><th>Formation</th><td>married pairs, run as 4 or 6 cars</td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td></tr><tr><th>Width</th><td>3.05 m (10 ft)</td></tr><tr><th>Maximum speed</th><td>110 km/h (70 mph)</td></tr><tr><th>Electric system</th><td>700 V DC third rail</td></tr><tr><th>Signalling</th><td>CBTC</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Hitachi Rail (Hagerstown, Maryland)</td><td></td></tr><tr><th>Entered service</th><td>9 January 2026</td><td></td></tr><tr><th>Number built</th><td>78 cars</td><td></td></tr><tr><th>Formation</th><td>married pairs, run as 4 or 6 cars</td><td></td></tr><tr><th>Cars per train</th><td></td><td>5</td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td><td>22.86 m (75 ft)</td></tr><tr><th>Width</th><td>3.05 m (10 ft)</td><td></td></tr><tr><th>Maximum speed</th><td>110 km/h (70 mph)</td><td></td></tr><tr><th>Electric system</th><td>700 V DC third rail</td><td></td></tr><tr><th>Signalling</th><td>CBTC</td><td></td></tr><tr><th>Platform length</th><td></td><td>120 m (393.7 ft)</td></tr></table>
 
 ### In Transitica
 
 The Weston City Transportation System's Omega line copied Baltimore's Metro SubwayLink, and in 2017 Weston City joined Maryland's order with Hitachi Rail, with its five-car trains built at Hagerstown together with Baltimore's.
-
-How the line's trains are set up in the game:
-
-- Cars: 5
-- Car Length: 22.86 m (75 ft)
-- Platform Length: 120 m (393.7 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Baltimore_Metro_SubwayLink" rel="noopener">Baltimore Metro SubwayLink</a> on Wikipedia.</p>

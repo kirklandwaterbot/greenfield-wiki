@@ -30,16 +30,10 @@ The 6000s have AC propulsion, 64 seats per car with more standing room than olde
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Alstom (shells from Barcelona; assembly in Hornell, New York)</td></tr><tr><th>Built</th><td>2005–2008</td></tr><tr><th>Entered service</th><td>3 October 2006</td></tr><tr><th>Number built</th><td>184 cars</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Capacity</th><td>64 seated per car</td></tr><tr><th>Traction</th><td>IGBT–VVVF, AC motors</td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td></tr><tr><th>Width</th><td>3.09 m (10 ft 1.75 in)</td></tr><tr><th>Doors</th><td>3 per side</td></tr><tr><th>Maximum speed</th><td>121 km/h (75 mph)</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr><tr><th>Track gauge</th><td>1,429 mm (4 ft 8¼ in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Alstom (shells from Barcelona; assembly in Hornell, New York)</td><td></td></tr><tr><th>Built</th><td>2005–2008</td><td></td></tr><tr><th>Entered service</th><td>3 October 2006</td><td></td></tr><tr><th>Number built</th><td>184 cars</td><td></td></tr><tr><th>Formation</th><td>married pairs</td><td></td></tr><tr><th>Cars per train</th><td></td><td>2</td></tr><tr><th>Capacity</th><td>64 seated per car</td><td></td></tr><tr><th>Traction</th><td>IGBT–VVVF, AC motors</td><td></td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td><td>22.86 m (75 ft)</td></tr><tr><th>Width</th><td>3.09 m (10 ft 1.75 in)</td><td></td></tr><tr><th>Doors</th><td>3 per side</td><td></td></tr><tr><th>Maximum speed</th><td>121 km/h (75 mph)</td><td></td></tr><tr><th>Electric system</th><td>750 V DC third rail</td><td></td></tr><tr><th>Track gauge</th><td>1,429 mm (4 ft 8¼ in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>47 m (154.2 ft)</td></tr></table>
 
 ### In Transitica
 
 TBDCR ordered the Rho line's Alstom 6000-series cars on WMATA's 2002 contract, with bodies from Barcelona and assembly at Hornell. When couplers failed on two Washington trains in 2020, TBDCR also grounded its 6000s for most of 2021.
-
-How the line's trains are set up in the game:
-
-- Cars: 2
-- Car Length: 22.86 m (75 ft)
-- Platform Length: 47 m (154.2 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Washington_Metro_rolling_stock" rel="noopener">Washington Metro rolling stock</a> on Wikipedia.</p>

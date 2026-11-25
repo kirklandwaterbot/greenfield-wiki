@@ -33,22 +33,10 @@ Like the M9, the cars run as married pairs. Compared with the M7 they have wider
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Alstom (Hornell and Plattsburgh, New York)</td></tr><tr><th>Built</th><td>2025–present</td></tr><tr><th>Status</th><td>on order</td></tr><tr><th>Number ordered</th><td>316 cars (156 for Metro-North)</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Operator</th><td>Metro-North Railroad, Long Island Rail Road</td></tr><tr><th>Traction</th><td>Alstom MITRAC IGBT–VVVF</td></tr><tr><th>Car length</th><td>25.9 m (85 ft)</td></tr><tr><th>Width</th><td>3.25 m (10 ft 8 in)</td></tr><tr><th>Height</th><td>3.95 m (12 ft 11.6 in)</td></tr><tr><th>Maximum speed</th><td>129 km/h (80 mph) in service; 161 km/h (100 mph) design</td></tr><tr><th>Capacity</th><td>101–111 seated per car</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr><tr><th>Signalling</th><td>ATC, pulse-code cab signalling, PTC</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Alstom (Hornell and Plattsburgh, New York)</td><td></td></tr><tr><th>Built</th><td>2025–present</td><td></td></tr><tr><th>Status</th><td>on order</td><td></td></tr><tr><th>Number ordered</th><td>316 cars (156 for Metro-North)</td><td></td></tr><tr><th>Formation</th><td>married pairs</td><td></td></tr><tr><th>Cars per train</th><td></td><td>3</td></tr><tr><th>Operator</th><td>Metro-North Railroad, Long Island Rail Road</td><td></td></tr><tr><th>Traction</th><td>Alstom MITRAC IGBT–VVVF</td><td></td></tr><tr><th>Car length</th><td>25.9 m (85 ft)</td><td>25.9 m (85 ft)</td></tr><tr><th>Width</th><td>3.25 m (10 ft 8 in)</td><td></td></tr><tr><th>Height</th><td>3.95 m (12 ft 11.6 in)</td><td></td></tr><tr><th>Maximum speed</th><td>129 km/h (80 mph) in service; 161 km/h (100 mph) design</td><td>129 km/h (100 mph)</td></tr><tr><th>Capacity</th><td>101–111 seated per car</td><td></td></tr><tr><th>Electric system</th><td>750 V DC third rail</td><td>third rail, 750 V DC</td></tr><tr><th>Signalling</th><td>ATC, pulse-code cab signalling, PTC</td><td></td></tr><tr><th>Platform length</th><td></td><td>80 m (262.5 ft)</td></tr><tr><th>Acceleration</th><td></td><td>1.1 m/(h*s) (2 mph/s)</td></tr><tr><th>Deceleration</th><td></td><td>1.3 m/(h*s) (3 mph/s)</td></tr></table>
 
 ### In Transitica
 
 The Teal line is waiting for the M9A. Like Metro-North, the GTA turned down its M9 options in 2018 and kept its older cars running, then joined the joint Metro-North and LIRR order that went to Alstom in June 2025. The line's trains follow the M9A design, with USB ports at every seat and Gorilla Glass windows, built at Hornell and Plattsburgh.
-
-How the line's trains are set up in the game:
-
-- Cars: 3
-- Car Length: 25.9 m (85 ft)
-- Platform Length: 80 m (262.5 ft)
-- Manufacturer: ?
-- Maximum Speed: 129 km/h (100 mph)
-- Acceleration: 1.1 m/(h*s) (2 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
-- Electric system(s): TR, 750 V DC
-- Other Features:
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/M9_(railcar)" rel="noopener">M9 (railcar)</a> on Wikipedia.</p>

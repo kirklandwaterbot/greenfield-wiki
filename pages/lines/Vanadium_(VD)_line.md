@@ -27,16 +27,10 @@ Line 4 changes from 1,500 V DC inside Seoul to Korail's 25 kV 60 Hz AC on the Gw
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Woojin Industrial Systems (5th batch); Dawonsys (4th); Hyundai Rotem (3rd)</td></tr><tr><th>Built</th><td>2024–2025 (5th batch)</td></tr><tr><th>Formation</th><td>10 cars</td></tr><tr><th>Car length</th><td>19.5 m (64 ft)</td></tr><tr><th>Width</th><td>3.12 m (10 ft 3 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Traction</th><td>VVVF–IGBT</td></tr><tr><th>Braking</th><td>regenerative and Knorr electrically commanded air brakes</td></tr><tr><th>Electric system</th><td>1,500 V DC and 25 kV 60 Hz AC overhead line</td></tr><tr><th>Signalling</th><td>US&amp;S (Hitachi Rail STS) ATC, ATS</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Woojin Industrial Systems (5th batch); Dawonsys (4th); Hyundai Rotem (3rd)</td><td></td></tr><tr><th>Built</th><td>2024–2025 (5th batch)</td><td></td></tr><tr><th>Formation</th><td>10 cars</td><td></td></tr><tr><th>Cars per train</th><td></td><td>4</td></tr><tr><th>Car length</th><td>19.5 m (64 ft)</td><td>19.5</td></tr><tr><th>Width</th><td>3.12 m (10 ft 3 in)</td><td></td></tr><tr><th>Doors</th><td>4 pairs per side</td><td></td></tr><tr><th>Traction</th><td>VVVF–IGBT</td><td></td></tr><tr><th>Braking</th><td>regenerative and Knorr electrically commanded air brakes</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC and 25 kV 60 Hz AC overhead line</td><td></td></tr><tr><th>Signalling</th><td>US&amp;S (Hitachi Rail STS) ATC, ATS</td><td></td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>90 m</td></tr></table>
 
 ### In Transitica
 
 SMRT bought the newest dual-voltage 4000-series trains, ordered alongside Seoul Metro's fifth batch from Woojin Industrial Systems.
-
-How the line's trains are set up in the game:
-
-- Cars: 4
-- Car Length: 19.5
-- Platform Length: 90 m
 
 <p class="rs-source">Source: <a href="https://namu.wiki/w/%EC%84%9C%EC%9A%B8%EA%B5%90%ED%86%B5%EA%B3%B5%EC%82%AC%204000%ED%98%B8%EB%8C%80%20VVVF%20%EC%A0%84%EB%8F%99%EC%B0%A8" rel="noopener">서울교통공사 4000호대 VVVF 전동차</a> on Namu Wiki (in Korean).</p>

@@ -30,16 +30,10 @@ The E231 is wider than earlier JR commuter trains (2.95 m against 2.8 m), with s
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Rebuilt by JR East from E231-0 sets</td></tr><tr><th>Entered service</th><td>19 February 2018</td></tr><tr><th>Number built</th><td>6 four-car sets</td></tr><tr><th>Lines (real world)</th><td>Kawagoe and Hachikō lines</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Car body</th><td>stainless steel</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td></tr><tr><th>Traction</th><td>IGBT–VVVF</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Rebuilt by JR East from E231-0 sets</td><td></td></tr><tr><th>Entered service</th><td>19 February 2018</td><td></td></tr><tr><th>Number built</th><td>6 four-car sets</td><td></td></tr><tr><th>Lines (real world)</th><td>Kawagoe and Hachikō lines</td><td></td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td><td></td></tr><tr><th>Doors</th><td>4 pairs per side</td><td></td></tr><tr><th>Car body</th><td>stainless steel</td><td></td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td><td>20 m (65.6 ft)</td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td><td></td></tr><tr><th>Traction</th><td>IGBT–VVVF</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td><td></td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td><td></td></tr><tr><th>Cars per train</th><td></td><td>6</td></tr><tr><th>Platform length</th><td></td><td>121 m (397 ft)</td></tr></table>
 
 ### In Transitica
 
 The Lambda line's trains are former Chūō–Sōbu Line E231-0 sets that JR East rebuilt as the E231-3000 for the Kawagoe and Hachikō lines. MINEOT bought the same conversion from JR East's workshops in 2018, six-car sets fitted for driver-only operation like the Kawagoe Line's.
-
-How the line's trains are set up in the game:
-
-- Cars: 6
-- Car Length: 20 m (65.6 ft)
-- Platform Length: 121 m (397 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/E231_series" rel="noopener">E231 series</a> on Wikipedia.</p>

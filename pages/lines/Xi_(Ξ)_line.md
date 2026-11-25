@@ -30,16 +30,10 @@ The 9200 is based on Keisei's 3050 series (a version of the Keisei 3000 series),
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Nippon Sharyo</td></tr><tr><th>Built</th><td>2013</td></tr><tr><th>Entered service</th><td>1 March 2013</td></tr><tr><th>Number built</th><td>1 eight-car set</td></tr><tr><th>Formation</th><td>8 cars (6 powered)</td></tr><tr><th>Car length</th><td>18 m (59 ft)</td></tr><tr><th>Doors</th><td>3 pairs per side</td></tr><tr><th>Traction</th><td>Toyo Denki IGBT–VVVF</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Nippon Sharyo</td><td></td></tr><tr><th>Built</th><td>2013</td><td></td></tr><tr><th>Entered service</th><td>1 March 2013</td><td></td></tr><tr><th>Number built</th><td>1 eight-car set</td><td></td></tr><tr><th>Formation</th><td>8 cars (6 powered)</td><td></td></tr><tr><th>Cars per train</th><td></td><td>7</td></tr><tr><th>Car length</th><td>18 m (59 ft)</td><td>18 m (59.1 ft)</td></tr><tr><th>Doors</th><td>3 pairs per side</td><td></td></tr><tr><th>Traction</th><td>Toyo Denki IGBT–VVVF</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td><td></td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>140 m (459.3 ft)</td></tr></table>
 
 ### In Transitica
 
 MINEOT bought the Xi line's single train from Nippon Sharyo in 2013 on the same specification as the Chiba New Town Railway's 9200 series, itself based on Keisei's 3050. The line runs through onto neighbouring companies' tracks, so a Keisei-standard train meant it could share their equipment and drivers.
-
-How the line's trains are set up in the game:
-
-- Cars: 7
-- Car Length: 18 m (59.1 ft)
-- Platform Length: 140 m (459.3 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Chiba_New_Town_Railway_9200_series" rel="noopener">Chiba New Town Railway 9200 series</a> on Wikipedia.</p>

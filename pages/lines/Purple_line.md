@@ -38,22 +38,10 @@ It was the first New York subway fleet built for communications-based train cont
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Kawasaki (Yonkers, Lincoln, Kobe)</td></tr><tr><th>Built</th><td>2001–2003</td></tr><tr><th>Entered service</th><td>12 February 2002</td></tr><tr><th>Number built</th><td>212 cars (53 four-car sets)</td></tr><tr><th>Formation</th><td>A-B-B-A four-car sets</td></tr><tr><th>Car length</th><td>18.35 m (60 ft 2.5 in)</td></tr><tr><th>Width</th><td>2.98 m (9 ft 9.3 in)</td></tr><tr><th>Height</th><td>3.67 m (12 ft 0.3 in)</td></tr><tr><th>Doors</th><td>8 × 50 in (1.27 m) per car, 4 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph)</td></tr><tr><th>Weight</th><td>37.1–38.0 t per car</td></tr><tr><th>Capacity</th><td>240–246 per car</td></tr><tr><th>Traction</th><td>Bombardier IGBT–VVVF, 4 × 150 hp AC motors per car</td></tr><tr><th>Electric system</th><td>625 V DC third rail</td></tr><tr><th>Signalling</th><td>CBTC (Siemens), tripcock</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Kawasaki (Yonkers, Lincoln, Kobe)</td><td>Kawasaki</td></tr><tr><th>Built</th><td>2001–2003</td><td></td></tr><tr><th>Entered service</th><td>12 February 2002</td><td></td></tr><tr><th>Number built</th><td>212 cars (53 four-car sets)</td><td></td></tr><tr><th>Formation</th><td>A-B-B-A four-car sets</td><td></td></tr><tr><th>Cars per train</th><td></td><td>3</td></tr><tr><th>Car length</th><td>18.35 m (60 ft 2.5 in)</td><td>18.3 m (60 ft)</td></tr><tr><th>Width</th><td>2.98 m (9 ft 9.3 in)</td><td></td></tr><tr><th>Height</th><td>3.67 m (12 ft 0.3 in)</td><td></td></tr><tr><th>Doors</th><td>8 × 50 in (1.27 m) per car, 4 per side</td><td></td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph)</td><td>89 km/h (55 mph)</td></tr><tr><th>Weight</th><td>37.1–38.0 t per car</td><td></td></tr><tr><th>Capacity</th><td>240–246 per car</td><td></td></tr><tr><th>Traction</th><td>Bombardier IGBT–VVVF, 4 × 150 hp AC motors per car</td><td></td></tr><tr><th>Electric system</th><td>625 V DC third rail</td><td>third rail, 600 V DC</td></tr><tr><th>Signalling</th><td>CBTC (Siemens), tripcock</td><td></td></tr><tr><th>Platform length</th><td></td><td>60 m (197 ft)</td></tr><tr><th>Acceleration</th><td></td><td>1.1 m/(h*s) (2.5 mph/s)</td></tr><tr><th>Deceleration</th><td></td><td>1.3 m/(h*s) (3 mph/s)</td></tr><tr><th>Other features</th><td></td><td>FIND, CBTC</td></tr></table>
 
 ### In Transitica
 
 The Purple line was the GTA's first CBTC line, so the authority looked to the R143, the first New York car built for CBTC, when the BMT Canarsie Line's trains were delivered. Between 2001 and 2003 the GTA took a share of Kawasaki's option cars, built in Yonkers and Kobe, and like the L they were the first automatic trains in Greenfield, running in three-car sets with LED screens in place of printed advertising cards.
-
-How the line's trains are set up in the game:
-
-- Cars: 3
-- Car Length: 18.3 m (60 ft)
-- Platform Length: 60 m (197 ft)
-- Manufacturer: KW
-- Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
-- Electric system(s): TR, 600 V DC
-- Other Features: FIND, CBTC
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/R143_(New_York_City_Subway_car)" rel="noopener">R143 (New York City Subway car)</a> on Wikipedia.</p>

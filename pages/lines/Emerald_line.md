@@ -38,22 +38,10 @@ The R160B is the Kawasaki-built half of the order. All 660 cars are in five-car 
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Kawasaki (Lincoln, Nebraska; Yonkers, New York; Kobe)</td></tr><tr><th>Built</th><td>2005–2010</td></tr><tr><th>Entered service</th><td>17 August 2006</td></tr><tr><th>Number built</th><td>660 cars (R160B); 1,662 R160 in total</td></tr><tr><th>Formation</th><td>five-car sets</td></tr><tr><th>Car length</th><td>18.35 m (60 ft 2.5 in)</td></tr><tr><th>Width</th><td>2.98 m (9 ft 9.3 in)</td></tr><tr><th>Height</th><td>3.67 m (12 ft 0.3 in)</td></tr><tr><th>Doors</th><td>8 × 50 in (1.27 m) per car, 4 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph)</td></tr><tr><th>Weight</th><td>38.6 t per car</td></tr><tr><th>Capacity</th><td>42–44 seated, about 200 standing per car</td></tr><tr><th>Traction</th><td>IGBT–VVVF (Alstom ONIX or Siemens), AC induction motors</td></tr><tr><th>Electric system</th><td>625 V DC third rail</td></tr><tr><th>Signalling</th><td>CBTC on most cars (Siemens/Thales), tripcock</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Kawasaki (Lincoln, Nebraska; Yonkers, New York; Kobe)</td><td>Kawasaki</td></tr><tr><th>Built</th><td>2005–2010</td><td></td></tr><tr><th>Entered service</th><td>17 August 2006</td><td></td></tr><tr><th>Number built</th><td>660 cars (R160B); 1,662 R160 in total</td><td></td></tr><tr><th>Formation</th><td>five-car sets</td><td></td></tr><tr><th>Cars per train</th><td></td><td>3</td></tr><tr><th>Car length</th><td>18.35 m (60 ft 2.5 in)</td><td>18.3 m (60 ft)</td></tr><tr><th>Width</th><td>2.98 m (9 ft 9.3 in)</td><td></td></tr><tr><th>Height</th><td>3.67 m (12 ft 0.3 in)</td><td></td></tr><tr><th>Doors</th><td>8 × 50 in (1.27 m) per car, 4 per side</td><td></td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph)</td><td>89 km/h (55 mph)</td></tr><tr><th>Weight</th><td>38.6 t per car</td><td></td></tr><tr><th>Capacity</th><td>42–44 seated, about 200 standing per car</td><td></td></tr><tr><th>Traction</th><td>IGBT–VVVF (Alstom ONIX or Siemens), AC induction motors</td><td></td></tr><tr><th>Electric system</th><td>625 V DC third rail</td><td>third rail, 600 V DC</td></tr><tr><th>Signalling</th><td>CBTC on most cars (Siemens/Thales), tripcock</td><td></td></tr><tr><th>Platform length</th><td></td><td>60 m (197 ft)</td></tr><tr><th>Acceleration</th><td></td><td>1.1 m/(h*s) (2.5 mph/s)</td></tr><tr><th>Deceleration</th><td></td><td>1.3 m/(h*s) (3 mph/s)</td></tr><tr><th>Other features</th><td></td><td>FIND, Wifi, CBTC</td></tr></table>
 
 ### In Transitica
 
 The Emerald line's cars came from the Kawasaki half of the 2002 R160 order. While the Alstom-built cars for the Green line were delayed, Kawasaki delivered on time, so the Emerald line, which shares tracks with the Green line, received new trains first, in 2006, and briefly ran its R160Bs on Green line services until the R160As arrived.
-
-How the line's trains are set up in the game:
-
-- Cars: 3
-- Car Length: 18.3 m (60 ft)
-- Platform Length: 60 m (197 ft)
-- Manufacturer: KW
-- Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
-- Electric system(s): TR, 600 V DC
-- Other Features: FIND, Wifi, CBTC
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/R160_(New_York_City_Subway_car)" rel="noopener">R160 (New York City Subway car)</a> on Wikipedia.</p>

@@ -30,16 +30,10 @@ As a former Keisei 3700, the 9800 has a stainless-steel body, three pairs of doo
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Nippon Sharyo, Tokyu Car (as Keisei 3700 series)</td></tr><tr><th>Built</th><td>1991–2001 (as Keisei 3700); converted 2017</td></tr><tr><th>Entered service</th><td>21 March 2017</td></tr><tr><th>Number built</th><td>1 eight-car set</td></tr><tr><th>Formation</th><td>8 cars (6 powered)</td></tr><tr><th>Car length</th><td>18 m (59 ft)</td></tr><tr><th>Doors</th><td>3 pairs per side</td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td></tr><tr><th>Traction</th><td>GTO–VVVF</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Nippon Sharyo, Tokyu Car (as Keisei 3700 series)</td><td></td></tr><tr><th>Built</th><td>1991–2001 (as Keisei 3700); converted 2017</td><td></td></tr><tr><th>Entered service</th><td>21 March 2017</td><td></td></tr><tr><th>Number built</th><td>1 eight-car set</td><td></td></tr><tr><th>Formation</th><td>8 cars (6 powered)</td><td></td></tr><tr><th>Cars per train</th><td></td><td>7</td></tr><tr><th>Car length</th><td>18 m (59 ft)</td><td>18 m (59.1 ft)</td></tr><tr><th>Doors</th><td>3 pairs per side</td><td></td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td><td></td></tr><tr><th>Traction</th><td>GTO–VVVF</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td><td></td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>140 m (459.3 ft)</td></tr></table>
 
 ### In Transitica
 
 The Nu line's train has an unusual history: it is a former Keisei 3700 that ran as the Chiba New Town Railway's 9800 series. MINEOT runs through services onto lines owned by a separate track company, much like the Hokusō Line, and when that company needed a train in 2017 it leased one from Keisei, just as Chiba New Town did, repainting it for the Nu line.
-
-How the line's trains are set up in the game:
-
-- Cars: 7
-- Car Length: 18 m (59.1 ft)
-- Platform Length: 140 m (459.3 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Chiba_New_Town_Railway_9800_series" rel="noopener">Chiba New Town Railway 9800 series</a> on Wikipedia.</p>

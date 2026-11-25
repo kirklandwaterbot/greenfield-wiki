@@ -30,16 +30,10 @@ The 2024 Stock is walk-through from end to end, with open gangways between the c
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Siemens Mobility (Goole, England; Vienna, Austria)</td></tr><tr><th>Built</th><td>2021–present</td></tr><tr><th>Entered service</th><td>December 2026 – June 2027 (planned)</td></tr><tr><th>Number ordered</th><td>94 nine-car trains</td></tr><tr><th>Formation</th><td>9 cars, open gangways</td></tr><tr><th>Train length</th><td>113.6 m (372 ft 10 in)</td></tr><tr><th>Width</th><td>2.67 m (8 ft 9 in)</td></tr><tr><th>Maximum speed</th><td>100 km/h (62 mph)</td></tr><tr><th>Capacity</th><td>1,042 per train (256 seated)</td></tr><tr><th>Traction</th><td>Siemens IGBT–VVVF, 16 motors, 2,496 kW per train</td></tr><tr><th>Electric system</th><td>630 V or 750 V DC fourth rail</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Siemens Mobility (Goole, England; Vienna, Austria)</td><td></td></tr><tr><th>Built</th><td>2021–present</td><td></td></tr><tr><th>Entered service</th><td>December 2026 – June 2027 (planned)</td><td></td></tr><tr><th>Number ordered</th><td>94 nine-car trains</td><td></td></tr><tr><th>Formation</th><td>9 cars, open gangways</td><td></td></tr><tr><th>Cars per train</th><td></td><td>4</td></tr><tr><th>Train length</th><td>113.6 m (372 ft 10 in)</td><td></td></tr><tr><th>Width</th><td>2.67 m (8 ft 9 in)</td><td></td></tr><tr><th>Maximum speed</th><td>100 km/h (62 mph)</td><td></td></tr><tr><th>Capacity</th><td>1,042 per train (256 seated)</td><td></td></tr><tr><th>Traction</th><td>Siemens IGBT–VVVF, 16 motors, 2,496 kW per train</td><td></td></tr><tr><th>Electric system</th><td>630 V or 750 V DC fourth rail</td><td></td></tr><tr><th>Car length</th><td></td><td>12.63 m (41.4ft)</td></tr><tr><th>Platform length</th><td></td><td>60 m (131.2 ft)</td></tr></table>
 
 ### In Transitica
 
 19CT's Deep Tube Lines were built to London's tube loading gauge, and in 2018 the agency joined Transport for London's "New Tube for London" order with Siemens for the Carbon line. Its trains are being built at the new Goole factory alongside the Piccadilly line's, and the Carbon line is due to get walk-through, air-conditioned trains at about the same time as London.
-
-How the line's trains are set up in the game:
-
-- Cars: 4
-- Car Length: 12.63 m (41.4ft)
-- Platform Length: 60 m (131.2 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/London_Underground_2024_Stock" rel="noopener">London Underground 2024 Stock</a> on Wikipedia.</p>

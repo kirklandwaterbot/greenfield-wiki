@@ -27,16 +27,10 @@ Unlike the rest of SkyTrain, the Canada Line trains use ordinary rotary electric
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Hyundai Rotem</td></tr><tr><th>Entered service</th><td>17 August 2009</td></tr><tr><th>Number built</th><td>32 two-car trains</td></tr><tr><th>Formation</th><td>2 cars, articulated</td></tr><tr><th>Traction</th><td>rotary AC motors</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr><tr><th>Operation</th><td>driverless (automated)</td></tr><tr><th>Maximum speed</th><td>80 km/h (50 mph)</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Hyundai Rotem</td><td></td></tr><tr><th>Entered service</th><td>17 August 2009</td><td></td></tr><tr><th>Number built</th><td>32 two-car trains</td><td></td></tr><tr><th>Formation</th><td>2 cars, articulated</td><td></td></tr><tr><th>Cars per train</th><td></td><td>2</td></tr><tr><th>Traction</th><td>rotary AC motors</td><td></td></tr><tr><th>Electric system</th><td>750 V DC third rail</td><td></td></tr><tr><th>Operation</th><td>driverless (automated)</td><td></td></tr><tr><th>Maximum speed</th><td>80 km/h (50 mph)</td><td></td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Car length</th><td></td><td>20.5 m (67.3 ft)</td></tr><tr><th>Platform length</th><td></td><td>40 m (131.2 ft)</td></tr></table>
 
 ### In Transitica
 
 The M2 line was built separately like Vancouver's Canada Line, under a public–private partnership, and its two-car trains came from Hyundai Rotem in 2009.
-
-How the line's trains are set up in the game:
-
-- Cars: 2
-- Car Length: 20.5 m (67.3 ft)
-- Platform Length: 40 m (131.2 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/SkyTrain_(Vancouver)" rel="noopener">SkyTrain (Vancouver)</a> on Wikipedia.</p>

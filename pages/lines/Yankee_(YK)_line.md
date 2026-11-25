@@ -29,16 +29,10 @@ The HR5000s will be 75-foot cars run as married pairs on 750 V DC third rail, ma
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Hyundai Rotem</td></tr><tr><th>Status</th><td>on order</td></tr><tr><th>Number ordered</th><td>182 cars, options for 50 more</td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td></tr><tr><th>Formation</th><td>married pairs, run as 4 or 6 cars</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Hyundai Rotem</td><td></td></tr><tr><th>Status</th><td>on order</td><td></td></tr><tr><th>Number ordered</th><td>182 cars, options for 50 more</td><td></td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td><td>22.86 m (75 ft)</td></tr><tr><th>Formation</th><td>married pairs, run as 4 or 6 cars</td><td></td></tr><tr><th>Cars per train</th><td></td><td>8</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td><td></td></tr><tr><th>Platform length</th><td></td><td>181 m (593.8 ft)</td></tr></table>
 
 ### In Transitica
 
 After the HR4000's problems, MARTA followed LA Metro to Hyundai Rotem and added cars for the new Yankee line to LA's HR5000 order. The Yankee line's eight-car trains follow the HR5000 design.
-
-How the line's trains are set up in the game:
-
-- Cars: 8
-- Car Length: 22.86 m (75 ft)
-- Platform Length: 181 m (593.8 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Los_Angeles_Metro_Rail_rolling_stock" rel="noopener">Los Angeles Metro Rail rolling stock</a> on Wikipedia.</p>

@@ -26,16 +26,10 @@ The 703 series is based on JR East's E721 series, with the same low floor and AC
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>J-TREC (Yokohama)</td></tr><tr><th>Built</th><td>2013</td></tr><tr><th>Entered service</th><td>15 March 2014</td></tr><tr><th>Number built</th><td>2 two-car sets (4 cars)</td></tr><tr><th>Formation</th><td>2 cars (1 powered, 1 trailer)</td></tr><tr><th>Maximum speed</th><td>110 km/h (68 mph) in service; 120 km/h design</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td></tr><tr><th>Doors</th><td>3 pairs per side</td></tr><tr><th>Electric system</th><td>20 kV 50 Hz AC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>J-TREC (Yokohama)</td><td></td></tr><tr><th>Built</th><td>2013</td><td></td></tr><tr><th>Entered service</th><td>15 March 2014</td><td></td></tr><tr><th>Number built</th><td>2 two-car sets (4 cars)</td><td></td></tr><tr><th>Formation</th><td>2 cars (1 powered, 1 trailer)</td><td></td></tr><tr><th>Cars per train</th><td></td><td>3</td></tr><tr><th>Maximum speed</th><td>110 km/h (68 mph) in service; 120 km/h design</td><td></td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td><td>20 m (65.6 ft)</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td><td></td></tr><tr><th>Doors</th><td>3 pairs per side</td><td></td></tr><tr><th>Electric system</th><td>20 kV 50 Hz AC overhead line</td><td></td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>67 m (219.8 ft)</td></tr></table>
 
 ### In Transitica
 
 When the Aoimori Railway ordered the 703 series from J-TREC in 2013, TBDCR ordered a matching three-car version for the Sigma line.
-
-How the line's trains are set up in the game:
-
-- Cars: 3
-- Car Length: 20 m (65.6 ft)
-- Platform Length: 67 m (219.8 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Aoimori_703_series" rel="noopener">Aoimori 703 series</a> on Wikipedia.</p>

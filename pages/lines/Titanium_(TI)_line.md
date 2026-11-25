@@ -25,16 +25,10 @@ The second batch is a sister design of the Dawonsys-built Line 2 trains (the 200
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Dawonsys</td></tr><tr><th>Built</th><td>2021–2022</td></tr><tr><th>Entered service</th><td>2021</td></tr><tr><th>Number built</th><td>150 cars (15 ten-car trains)</td></tr><tr><th>Formation</th><td>10 cars</td></tr><tr><th>Car body</th><td>aluminium</td></tr><tr><th>Car length</th><td>19.95 m (end cars); 19.5 m (middle cars)</td></tr><tr><th>Width</th><td>3.12 m (10 ft 3 in)</td></tr><tr><th>Height</th><td>3.75 m (12 ft 4 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Seating</th><td>bench seats, 3-6-6-6-3 per side</td></tr><tr><th>Maximum speed</th><td>80 km/h (50 mph) in service; 100 km/h design</td></tr><tr><th>Traction</th><td>Dawonsys VVVF–IGBT, 3-phase AC induction motors (gear ratio 14:99)</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Signalling</th><td>US&amp;S (Hitachi Rail STS) ATC</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Dawonsys</td><td></td></tr><tr><th>Built</th><td>2021–2022</td><td></td></tr><tr><th>Entered service</th><td>2021</td><td></td></tr><tr><th>Number built</th><td>150 cars (15 ten-car trains)</td><td></td></tr><tr><th>Formation</th><td>10 cars</td><td></td></tr><tr><th>Cars per train</th><td></td><td>3</td></tr><tr><th>Car body</th><td>aluminium</td><td></td></tr><tr><th>Car length</th><td>19.95 m (end cars); 19.5 m (middle cars)</td><td>19.5 m</td></tr><tr><th>Width</th><td>3.12 m (10 ft 3 in)</td><td></td></tr><tr><th>Height</th><td>3.75 m (12 ft 4 in)</td><td></td></tr><tr><th>Doors</th><td>4 pairs per side</td><td></td></tr><tr><th>Seating</th><td>bench seats, 3-6-6-6-3 per side</td><td></td></tr><tr><th>Maximum speed</th><td>80 km/h (50 mph) in service; 100 km/h design</td><td></td></tr><tr><th>Traction</th><td>Dawonsys VVVF–IGBT, 3-phase AC induction motors (gear ratio 14:99)</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td><td></td></tr><tr><th>Signalling</th><td>US&amp;S (Hitachi Rail STS) ATC</td><td></td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>60 m</td></tr></table>
 
 ### In Transitica
 
 Seogyeong Mass Rapid Transit took part in the same 2021 tender as Seoul Metro's Line 3 replacement trains, and its Titanium line order also went to Dawonsys. Its trains share the Seoul batch's brake problems and long test running before entering service.
-
-How the line's trains are set up in the game:
-
-- Cars: 3
-- Car Length: 19.5 m
-- Platform Length: 60 m
 
 <p class="rs-source">Source: <a href="https://namu.wiki/w/%EC%84%9C%EC%9A%B8%EA%B5%90%ED%86%B5%EA%B3%B5%EC%82%AC%203000%ED%98%B8%EB%8C%80%20VVVF%20%EC%A0%84%EB%8F%99%EC%B0%A8" rel="noopener">서울교통공사 3000호대 VVVF 전동차</a> on Namu Wiki (in Korean).</p>

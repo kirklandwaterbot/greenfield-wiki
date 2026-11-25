@@ -35,16 +35,10 @@ The 1996 Stock looks much like the Northern line's 1995 Stock, but it is a diffe
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>GEC Alsthom-Metro-Cammell (Washwood Heath, Birmingham; Barcelona)</td></tr><tr><th>Built</th><td>1995–1998; extra cars 2005</td></tr><tr><th>Entered service</th><td>24 December 1997</td></tr><tr><th>Number built</th><td>63 seven-car trains (441 cars)</td></tr><tr><th>Formation</th><td>7 cars</td></tr><tr><th>Capacity</th><td>875 per train (234 seated)</td></tr><tr><th>Traction</th><td>GEC Alsthom GTO–VVVF, AC motors</td></tr><tr><th>Signalling</th><td>Thales SelTrac (automatic train operation)</td></tr><tr><th>Car length</th><td>18.02 m (59 ft 1 in); end cars 18.2 m</td></tr><tr><th>Width</th><td>2.63 m (8 ft 7.5 in)</td></tr><tr><th>Maximum speed</th><td>100 km/h (62 mph)</td></tr><tr><th>Electric system</th><td>630 V DC fourth rail</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>GEC Alsthom-Metro-Cammell (Washwood Heath, Birmingham; Barcelona)</td><td></td></tr><tr><th>Built</th><td>1995–1998; extra cars 2005</td><td></td></tr><tr><th>Entered service</th><td>24 December 1997</td><td></td></tr><tr><th>Number built</th><td>63 seven-car trains (441 cars)</td><td></td></tr><tr><th>Formation</th><td>7 cars</td><td></td></tr><tr><th>Cars per train</th><td></td><td>2</td></tr><tr><th>Capacity</th><td>875 per train (234 seated)</td><td></td></tr><tr><th>Traction</th><td>GEC Alsthom GTO–VVVF, AC motors</td><td></td></tr><tr><th>Signalling</th><td>Thales SelTrac (automatic train operation)</td><td></td></tr><tr><th>Car length</th><td>18.02 m (59 ft 1 in); end cars 18.2 m</td><td>17.77 m (58.3 ft)</td></tr><tr><th>Width</th><td>2.63 m (8 ft 7.5 in)</td><td></td></tr><tr><th>Maximum speed</th><td>100 km/h (62 mph)</td><td></td></tr><tr><th>Electric system</th><td>630 V DC fourth rail</td><td></td></tr><tr><th>Platform length</th><td></td><td>40 m (131.2 ft)</td></tr></table>
 
 ### In Transitica
 
 The Nitrogen line opened alongside London's Jubilee Line Extension, and 19CT ordered the same 1996 Stock from GEC Alsthom-Metro-Cammell. Its trains were finished at Washwood Heath in Birmingham in 1997–1998, and like the Jubilee line's they were later resignalled for automatic operation.
-
-How the line's trains are set up in the game:
-
-- Cars: 2
-- Car Length: 17.77 m (58.3 ft)
-- Platform Length: 40 m (131.2 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/London_Underground_1996_Stock" rel="noopener">London Underground 1996 Stock</a> on Wikipedia.</p>

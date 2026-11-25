@@ -29,16 +29,10 @@ The 315 series uses silicon-carbide (SiC) traction inverters, which JR Central s
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Nippon Sharyo</td></tr><tr><th>Built</th><td>2021–2025</td></tr><tr><th>Entered service</th><td>5 March 2022</td></tr><tr><th>Number built</th><td>352 cars</td></tr><tr><th>Formation</th><td>8-car and 4-car sets</td></tr><tr><th>Car length</th><td>20.1 m (65 ft 11 in)</td></tr><tr><th>Width</th><td>2.98 m (9 ft 9 in)</td></tr><tr><th>Doors</th><td>3 pairs per side</td></tr><tr><th>Maximum speed</th><td>130 km/h (81 mph)</td></tr><tr><th>Traction</th><td>SiC VVVF</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Nippon Sharyo</td><td></td></tr><tr><th>Built</th><td>2021–2025</td><td></td></tr><tr><th>Entered service</th><td>5 March 2022</td><td></td></tr><tr><th>Number built</th><td>352 cars</td><td></td></tr><tr><th>Formation</th><td>8-car and 4-car sets</td><td></td></tr><tr><th>Cars per train</th><td></td><td>2</td></tr><tr><th>Car length</th><td>20.1 m (65 ft 11 in)</td><td>20.1 m (65.9 ft)</td></tr><tr><th>Width</th><td>2.98 m (9 ft 9 in)</td><td></td></tr><tr><th>Doors</th><td>3 pairs per side</td><td></td></tr><tr><th>Maximum speed</th><td>130 km/h (81 mph)</td><td></td></tr><tr><th>Traction</th><td>SiC VVVF</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td><td></td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>52 m (170.6 ft)</td></tr></table>
 
 ### In Transitica
 
 SKMRC bought the Psi line's trains from Nippon Sharyo in 2022, two-car sets on the specification of JR Central's 315 series, chosen for the energy savings of its silicon-carbide drives.
-
-How the line's trains are set up in the game:
-
-- Cars: 2
-- Car Length: 20.1 m (65.9 ft)
-- Platform Length: 52 m (170.6 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/315_series" rel="noopener">315 series</a> on Wikipedia.</p>

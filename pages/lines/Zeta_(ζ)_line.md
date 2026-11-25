@@ -28,22 +28,10 @@ The 5000s were the CTA's first cars with AC propulsion (Bombardier MITRAC IGBT d
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Bombardier (Plattsburgh, New York)</td></tr><tr><th>Built</th><td>2009–2015</td></tr><tr><th>Entered service</th><td>8 November 2011</td></tr><tr><th>Number built</th><td>714 cars</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Weight</th><td>26 t per car</td></tr><tr><th>Capacity</th><td>34 seated, 123 total per car</td></tr><tr><th>Traction</th><td>Bombardier MITRAC IGBT–VVVF, AC motors</td></tr><tr><th>Car length</th><td>14.63 m (48 ft)</td></tr><tr><th>Width</th><td>2.84 m (9 ft 4 in)</td></tr><tr><th>Doors</th><td>2 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 113 km/h (70 mph) design</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Bombardier (Plattsburgh, New York)</td><td>Bombardier</td></tr><tr><th>Built</th><td>2009–2015</td><td></td></tr><tr><th>Entered service</th><td>8 November 2011</td><td></td></tr><tr><th>Number built</th><td>714 cars</td><td></td></tr><tr><th>Formation</th><td>married pairs</td><td></td></tr><tr><th>Cars per train</th><td></td><td>4</td></tr><tr><th>Weight</th><td>26 t per car</td><td></td></tr><tr><th>Capacity</th><td>34 seated, 123 total per car</td><td></td></tr><tr><th>Traction</th><td>Bombardier MITRAC IGBT–VVVF, AC motors</td><td></td></tr><tr><th>Car length</th><td>14.63 m (48 ft)</td><td>14.6 m (48 ft)</td></tr><tr><th>Width</th><td>2.84 m (9 ft 4 in)</td><td></td></tr><tr><th>Doors</th><td>2 per side</td><td></td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 113 km/h (70 mph) design</td><td>89 km/h (55 mph)</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td><td>third rail, 600 V DC</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>60 m (197 ft)</td></tr></table>
 
 ### In Transitica
 
 When Bombardier was building 714 5000-series cars for the CTA at Plattsburgh, MINEOT added an order for the Zeta line. The cars arrived in 2012, soon after Chicago's Pink Line got its first, and riders had the same complaint as in Chicago about the side-facing seats.
-
-How the line's trains are set up in the game:
-
-- Cars: 4
-- Car Length: 14.6 m (48 ft)
-- Platform Length: 60 m (197 ft)
-- Manufacturer: BM
-- Maximum Speed: 89 km/h (55 mph)
-- Acceleration:
-- Deceleration:
-- Electric system(s): TR, 600 V DC
-- Other Features:
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/5000-series_(CTA)" rel="noopener">5000-series (CTA)</a> on Wikipedia.</p>

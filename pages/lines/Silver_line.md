@@ -30,22 +30,10 @@ The cars run as married pairs, with stainless-steel bodies and fibreglass ends, 
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Budd Company (Red Lion, Philadelphia); GE electrical equipment</td></tr><tr><th>Built</th><td>1984–1986</td></tr><tr><th>Entered service</th><td>1984</td></tr><tr><th>Number built</th><td>174 M3 (LIRR), 142 M3A (Metro-North)</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Car length</th><td>25.91 m (85 ft)</td></tr><tr><th>Width</th><td>3.20 m (10 ft 6 in)</td></tr><tr><th>Maximum speed</th><td>129 km/h (80 mph) in service; 161 km/h (100 mph) design</td></tr><tr><th>Capacity</th><td>120 seated per car</td></tr><tr><th>Traction</th><td>4 × 160 hp GE DC motors per car</td></tr><tr><th>Electric system</th><td>650–750 V DC third rail</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Budd Company (Red Lion, Philadelphia); GE electrical equipment</td><td>Budd</td></tr><tr><th>Built</th><td>1984–1986</td><td></td></tr><tr><th>Entered service</th><td>1984</td><td></td></tr><tr><th>Number built</th><td>174 M3 (LIRR), 142 M3A (Metro-North)</td><td></td></tr><tr><th>Formation</th><td>married pairs</td><td></td></tr><tr><th>Cars per train</th><td></td><td>3</td></tr><tr><th>Car length</th><td>25.91 m (85 ft)</td><td>25.9 m (85 ft)</td></tr><tr><th>Width</th><td>3.20 m (10 ft 6 in)</td><td></td></tr><tr><th>Maximum speed</th><td>129 km/h (80 mph) in service; 161 km/h (100 mph) design</td><td>129 km/h (100 mph)</td></tr><tr><th>Capacity</th><td>120 seated per car</td><td></td></tr><tr><th>Traction</th><td>4 × 160 hp GE DC motors per car</td><td></td></tr><tr><th>Electric system</th><td>650–750 V DC third rail</td><td>third rail, 750 V DC</td></tr><tr><th>Platform length</th><td></td><td>80 m (262.5 ft)</td></tr><tr><th>Acceleration</th><td></td><td>1.1 m/(h*s) (2 mph/s)</td></tr><tr><th>Deceleration</th><td></td><td>1.3 m/(h*s) (3 mph/s)</td></tr></table>
 
 ### In Transitica
 
 The Silver line is the GTA's oldest commuter service, and its trains are hand-me-downs. When the Long Island Rail Road began replacing its Budd M3s with M9s in 2018, the GTA bought a batch of M3s second-hand instead of sending them for scrap, overhauled them and put them to work on the Silver line's loop, where their DC motors and simple equipment keep them running.
-
-How the line's trains are set up in the game:
-
-- Cars: 3
-- Car Length: 25.9 m (85 ft)
-- Platform Length: 80 m (262.5 ft)
-- Manufacturer: Budd
-- Maximum Speed: 129 km/h (100 mph)
-- Acceleration: 1.1 m/(h*s) (2 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
-- Electric system(s): TR, 750 V DC
-- Other Features:
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/M3_(railcar)" rel="noopener">M3 (railcar)</a> on Wikipedia.</p>

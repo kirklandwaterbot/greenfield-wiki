@@ -34,21 +34,10 @@ The 7000s have AC propulsion from Siemens with regenerative braking, a smoother 
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>CRRC Sifang America (Chicago)</td></tr><tr><th>Built</th><td>2020–present</td></tr><tr><th>Entered service</th><td>2022 (testing from April 2021)</td></tr><tr><th>Number ordered</th><td>400 cars, options for up to 846</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Capacity</th><td>37–38 seated per car</td></tr><tr><th>Traction</th><td>Siemens IGBT–VVVF, AC motors</td></tr><tr><th>Car length</th><td>14.63 m (48 ft)</td></tr><tr><th>Width</th><td>2.84 m (9 ft 4 in)</td></tr><tr><th>Doors</th><td>2 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 113 km/h (70 mph) design</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>CRRC Sifang America (Chicago)</td><td>CRRC</td></tr><tr><th>Built</th><td>2020–present</td><td></td></tr><tr><th>Entered service</th><td>2022 (testing from April 2021)</td><td></td></tr><tr><th>Number ordered</th><td>400 cars, options for up to 846</td><td></td></tr><tr><th>Formation</th><td>married pairs</td><td></td></tr><tr><th>Cars per train</th><td></td><td>4</td></tr><tr><th>Capacity</th><td>37–38 seated per car</td><td></td></tr><tr><th>Traction</th><td>Siemens IGBT–VVVF, AC motors</td><td></td></tr><tr><th>Car length</th><td>14.63 m (48 ft)</td><td>14.6 m (48 ft)</td></tr><tr><th>Width</th><td>2.84 m (9 ft 4 in)</td><td></td></tr><tr><th>Doors</th><td>2 per side</td><td></td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 113 km/h (70 mph) design</td><td>89 km/h (55 mph)</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td><td>third rail, 600 V DC</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>60 m (197 ft)</td></tr><tr><th>Acceleration</th><td></td><td>1.1 m/s²</td></tr><tr><th>Deceleration</th><td></td><td>1.2 m/s²</td></tr></table>
 
 ### In Transitica
 
 The Gamma line's 7000-series cars were ordered when the CTA's contract with CRRC Sifang America was signed in 2016. MINEOT took cars from the option, built at the same factory on Chicago's South Side, and they arrived after Chicago's passenger trials of 2021, replacing the line's old 2600-series cars.
-
-How the line's trains are set up in the game:
-
-- Cars: 4
-- Car Length: 14.6 m (48 ft)
-- Platform Length: 60 m (197 ft)
-- Manufacturer: CRRC
-- Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/s²
-- Deceleration: 1.2 m/s²
-- Electric system(s): TR, 600 V DC
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/7000-series_(CTA)" rel="noopener">7000-series (CTA)</a> on Wikipedia.</p>

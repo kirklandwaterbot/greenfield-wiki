@@ -34,16 +34,10 @@ Although it looks very like the Jubilee line's 1996 Stock, the 1995 Stock has ne
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>GEC Alsthom (Washwood Heath, Birmingham; shells from Spain)</td></tr><tr><th>Built</th><td>1996–2000</td></tr><tr><th>Entered service</th><td>12 June 1998</td></tr><tr><th>Number built</th><td>106 six-car trains (636 cars)</td></tr><tr><th>Formation</th><td>6 cars (two three-car units)</td></tr><tr><th>Capacity</th><td>662 per train (248 seated)</td></tr><tr><th>Traction</th><td>Alstom ONIX IGBT–VVVF, AC motors</td></tr><tr><th>Car length</th><td>18.02 m (59 ft 1 in); end cars 18.2 m</td></tr><tr><th>Width</th><td>2.63 m (8 ft 7.5 in)</td></tr><tr><th>Maximum speed</th><td>100 km/h (62 mph)</td></tr><tr><th>Electric system</th><td>630 V DC fourth rail</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>GEC Alsthom (Washwood Heath, Birmingham; shells from Spain)</td><td></td></tr><tr><th>Built</th><td>1996–2000</td><td></td></tr><tr><th>Entered service</th><td>12 June 1998</td><td></td></tr><tr><th>Number built</th><td>106 six-car trains (636 cars)</td><td></td></tr><tr><th>Formation</th><td>6 cars (two three-car units)</td><td></td></tr><tr><th>Cars per train</th><td></td><td>2</td></tr><tr><th>Capacity</th><td>662 per train (248 seated)</td><td></td></tr><tr><th>Traction</th><td>Alstom ONIX IGBT–VVVF, AC motors</td><td></td></tr><tr><th>Car length</th><td>18.02 m (59 ft 1 in); end cars 18.2 m</td><td>17.77 m (58.3 ft)</td></tr><tr><th>Width</th><td>2.63 m (8 ft 7.5 in)</td><td></td></tr><tr><th>Maximum speed</th><td>100 km/h (62 mph)</td><td></td></tr><tr><th>Electric system</th><td>630 V DC fourth rail</td><td></td></tr><tr><th>Platform length</th><td></td><td>40 m (131.2 ft)</td></tr></table>
 
 ### In Transitica
 
 19CT copied London Underground's private finance deal for the Northern line: Alstom designed, built and financed the Oxygen line's 1995 Stock and still maintains it under a long-term contract. The trains were assembled at Washwood Heath between 1998 and 2001 and, like the Northern line's, were refurbished by Alstom in the 2010s.
-
-How the line's trains are set up in the game:
-
-- Cars: 2
-- Car Length: 17.77 m (58.3 ft)
-- Platform Length: 40 m (131.2 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/London_Underground_1995_Stock" rel="noopener">London Underground 1995 Stock</a> on Wikipedia.</p>

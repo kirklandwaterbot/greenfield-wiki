@@ -35,22 +35,10 @@ The R179 is closely based on the R160. Each car has three FIND displays with LED
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Bombardier (La Pocatière, Quebec; Plattsburgh, New York)</td></tr><tr><th>Built</th><td>2016–2019</td></tr><tr><th>Entered service</th><td>27 December 2017</td></tr><tr><th>Number built</th><td>318 cars</td></tr><tr><th>Formation</th><td>four-car and five-car sets</td></tr><tr><th>Car length</th><td>18.4 m (60 ft 6 in)</td></tr><tr><th>Width</th><td>3.01 m (9 ft 10.6 in)</td></tr><tr><th>Doors</th><td>8 × 50 in (1.27 m) per car, 4 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 106 km/h (66 mph) design</td></tr><tr><th>Weight</th><td>36.7 t per car</td></tr><tr><th>Capacity</th><td>40–44 seated, about 200 standing per car</td></tr><tr><th>Traction</th><td>Bombardier MITRAC IGBT–VVVF</td></tr><tr><th>Electric system</th><td>625 V DC third rail</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Bombardier (La Pocatière, Quebec; Plattsburgh, New York)</td><td>Bombardier</td></tr><tr><th>Built</th><td>2016–2019</td><td></td></tr><tr><th>Entered service</th><td>27 December 2017</td><td></td></tr><tr><th>Number built</th><td>318 cars</td><td></td></tr><tr><th>Formation</th><td>four-car and five-car sets</td><td></td></tr><tr><th>Cars per train</th><td></td><td>3</td></tr><tr><th>Car length</th><td>18.4 m (60 ft 6 in)</td><td>18.3 m (60 ft)</td></tr><tr><th>Width</th><td>3.01 m (9 ft 10.6 in)</td><td></td></tr><tr><th>Doors</th><td>8 × 50 in (1.27 m) per car, 4 per side</td><td></td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph) in service; 106 km/h (66 mph) design</td><td>89 km/h (55 mph)</td></tr><tr><th>Weight</th><td>36.7 t per car</td><td></td></tr><tr><th>Capacity</th><td>40–44 seated, about 200 standing per car</td><td></td></tr><tr><th>Traction</th><td>Bombardier MITRAC IGBT–VVVF</td><td></td></tr><tr><th>Electric system</th><td>625 V DC third rail</td><td>third rail, 600 V DC</td></tr><tr><th>Platform length</th><td></td><td>60 m (197 ft)</td></tr><tr><th>Acceleration</th><td></td><td>1.1 m/(h*s) (2.5 mph/s)</td></tr><tr><th>Deceleration</th><td></td><td>1.3 m/(h*s) (3 mph/s)</td></tr><tr><th>Other features</th><td></td><td>FIND, CBTC</td></tr></table>
 
 ### In Transitica
 
 The Yellow line's R179s were ordered from Bombardier as an extension of New York's 2012 contract, built in La Pocatière and Plattsburgh and delivered in three-car sets. They shared every one of the R179's troubles: the cracked-weld delay, the 2019 delivery stop and the 2020 withdrawals over doors and couplers, during which the Yellow line ran on borrowed cars. Like the MTA, the GTA later shut Bombardier out of its next subway car order.
-
-How the line's trains are set up in the game:
-
-- Cars: 3
-- Car Length: 18.3 m (60 ft)
-- Platform Length: 60 m (197 ft)
-- Manufacturer: BM
-- Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
-- Electric system(s): TR, 600 V DC
-- Other Features: FIND, CBTC
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/R179_(New_York_City_Subway_car)" rel="noopener">R179 (New York City Subway car)</a> on Wikipedia.</p>

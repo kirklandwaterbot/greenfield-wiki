@@ -34,22 +34,10 @@ The cars run as married pairs. Compared with the M7 they have wider seats, close
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Kawasaki (Yonkers, New York; Lincoln, Nebraska; Kobe)</td></tr><tr><th>Built</th><td>2017–2024</td></tr><tr><th>Entered service</th><td>11 September 2019</td></tr><tr><th>Number built</th><td>202 cars</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Operator</th><td>Long Island Rail Road</td></tr><tr><th>Traction</th><td>Mitsubishi hybrid SiC-IGBT–VVVF, 8 × 205 kW motors per pair</td></tr><tr><th>Car length</th><td>25.9 m (85 ft)</td></tr><tr><th>Width</th><td>3.25 m (10 ft 8 in)</td></tr><tr><th>Height</th><td>3.95 m (12 ft 11.6 in)</td></tr><tr><th>Maximum speed</th><td>129 km/h (80 mph) in service; 161 km/h (100 mph) design</td></tr><tr><th>Capacity</th><td>101–111 seated per car</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr><tr><th>Signalling</th><td>ATC, pulse-code cab signalling, PTC</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Kawasaki (Yonkers, New York; Lincoln, Nebraska; Kobe)</td><td>Kawasaki</td></tr><tr><th>Built</th><td>2017–2024</td><td></td></tr><tr><th>Entered service</th><td>11 September 2019</td><td></td></tr><tr><th>Number built</th><td>202 cars</td><td></td></tr><tr><th>Formation</th><td>married pairs</td><td></td></tr><tr><th>Cars per train</th><td></td><td>3</td></tr><tr><th>Operator</th><td>Long Island Rail Road</td><td></td></tr><tr><th>Traction</th><td>Mitsubishi hybrid SiC-IGBT–VVVF, 8 × 205 kW motors per pair</td><td></td></tr><tr><th>Car length</th><td>25.9 m (85 ft)</td><td>25.9 m (85 ft)</td></tr><tr><th>Width</th><td>3.25 m (10 ft 8 in)</td><td></td></tr><tr><th>Height</th><td>3.95 m (12 ft 11.6 in)</td><td></td></tr><tr><th>Maximum speed</th><td>129 km/h (80 mph) in service; 161 km/h (100 mph) design</td><td>129 km/h (100 mph)</td></tr><tr><th>Capacity</th><td>101–111 seated per car</td><td></td></tr><tr><th>Electric system</th><td>750 V DC third rail</td><td>third rail, 750 V DC</td></tr><tr><th>Signalling</th><td>ATC, pulse-code cab signalling, PTC</td><td></td></tr><tr><th>Platform length</th><td></td><td>80 m (262.5 ft)</td></tr><tr><th>Acceleration</th><td></td><td>1.1 m/(h*s) (2 mph/s)</td></tr><tr><th>Deceleration</th><td></td><td>1.3 m/(h*s) (3 mph/s)</td></tr></table>
 
 ### In Transitica
 
 The Cyan line's M9s came from the Long Island Rail Road's 2013 order with Kawasaki. The GTA took some of the option cars, built in Yonkers, Lincoln and Kobe, but they were delayed by the same testing defects and the pandemic, so the line's first M9 only carried passengers in 2019. For years they were so rare on the line that riders called them "unicorns", just as on Long Island.
-
-How the line's trains are set up in the game:
-
-- Cars: 3
-- Car Length: 25.9 m (85 ft)
-- Platform Length: 80 m (262.5 ft)
-- Manufacturer: KW
-- Maximum Speed: 129 km/h (100 mph)
-- Acceleration: 1.1 m/(h*s) (2 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
-- Electric system(s): TR, 750 V DC
-- Other Features:
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/M9_(railcar)" rel="noopener">M9 (railcar)</a> on Wikipedia.</p>

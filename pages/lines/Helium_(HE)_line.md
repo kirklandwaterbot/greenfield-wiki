@@ -30,16 +30,10 @@ The 8A has seats that can turn to face forward or sideways, priority seats at th
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Kinki Sharyo</td></tr><tr><th>Built</th><td>2024–present</td></tr><tr><th>Entered service</th><td>7 October 2024</td></tr><tr><th>Formation</th><td>4 cars (2 powered)</td></tr><tr><th>Car length</th><td>20.72 m (68 ft)</td></tr><tr><th>Width</th><td>2.80 m (9 ft 2 in)</td></tr><tr><th>Maximum speed</th><td>110 km/h (68 mph)</td></tr><tr><th>Traction</th><td>hybrid SiC VVVF</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Kinki Sharyo</td><td></td></tr><tr><th>Built</th><td>2024–present</td><td></td></tr><tr><th>Entered service</th><td>7 October 2024</td><td></td></tr><tr><th>Formation</th><td>4 cars (2 powered)</td><td></td></tr><tr><th>Cars per train</th><td></td><td>6</td></tr><tr><th>Car length</th><td>20.72 m (68 ft)</td><td>20.72 m (68 ft)</td></tr><tr><th>Width</th><td>2.80 m (9 ft 2 in)</td><td></td></tr><tr><th>Maximum speed</th><td>110 km/h (68 mph)</td><td></td></tr><tr><th>Traction</th><td>hybrid SiC VVVF</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td><td></td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>125 m (410.1 ft)</td></tr></table>
 
 ### In Transitica
 
 When Kintetsu began replacing its 1960s trains with the 8A series in 2024, the MBTA ordered six-car sets from Kinki Sharyo for the Helium line, built right after Kintetsu's first batch.
-
-How the line's trains are set up in the game:
-
-- Cars: 6
-- Car Length: 20.72 m (68 ft)
-- Platform Length: 125 m (410.1 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Kintetsu_8A_series" rel="noopener">Kintetsu 8A series</a> on Wikipedia.</p>

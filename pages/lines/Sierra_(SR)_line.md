@@ -31,16 +31,10 @@ The cars have stainless-steel bodies with red trim and 50 seats. They were the f
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Bombardier (Barre, Vermont)</td></tr><tr><th>Built</th><td>1993–1994</td></tr><tr><th>Entered service</th><td>1994</td></tr><tr><th>Number built</th><td>86 cars</td></tr><tr><th>Formation</th><td>married pairs, run as 6 cars</td></tr><tr><th>Car length</th><td>about 21.3 m (70 ft)</td></tr><tr><th>Capacity</th><td>50 seated per car</td></tr><tr><th>Traction</th><td>GE solid-state, AC motors</td></tr><tr><th>Width</th><td>about 3.05 m (10 ft)</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Bombardier (Barre, Vermont)</td><td></td></tr><tr><th>Built</th><td>1993–1994</td><td></td></tr><tr><th>Entered service</th><td>1994</td><td></td></tr><tr><th>Number built</th><td>86 cars</td><td></td></tr><tr><th>Formation</th><td>married pairs, run as 6 cars</td><td></td></tr><tr><th>Cars per train</th><td></td><td>16</td></tr><tr><th>Car length</th><td>about 21.3 m (70 ft)</td><td>21.18 m (69.5 ft)</td></tr><tr><th>Capacity</th><td>50 seated per car</td><td></td></tr><tr><th>Traction</th><td>GE solid-state, AC motors</td><td></td></tr><tr><th>Width</th><td>about 3.05 m (10 ft)</td><td></td></tr><tr><th>Electric system</th><td>600 V DC third rail</td><td></td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>181 m (593.8 ft)</td></tr></table>
 
 ### In Transitica
 
 The Sierra line's trains are Bombardier 1800-series cars, built in 1993–1994 at Barre, Vermont, at the same time as Boston's. MARTA ordered them for the Sierra line's opening, and as Boston's oldest Red Line cars wait for replacement by the 1900-series, MARTA's run as long sixteen-car trains.
-
-How the line's trains are set up in the game:
-
-- Cars: 16
-- Car Length: 21.18 m (69.5 ft)
-- Platform Length: 181 m (593.8 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Red_Line_(MBTA)" rel="noopener">Red Line (MBTA)</a> on Wikipedia.</p>

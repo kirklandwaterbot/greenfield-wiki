@@ -33,16 +33,10 @@ Each car holds about 15 more riders than the cars it replaces, with four wheelch
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>CRRC MA (Springfield, Massachusetts)</td></tr><tr><th>Delivered</th><td>2020–2027 (planned)</td></tr><tr><th>Entered service</th><td>30 December 2020</td></tr><tr><th>Number ordered</th><td>252 cars</td></tr><tr><th>Formation</th><td>married pairs, run as 6 cars</td></tr><tr><th>Car length</th><td>about 21.3 m (69 ft 10 in)</td></tr><tr><th>Traction</th><td>IGBT–VVVF, AC motors</td></tr><tr><th>Width</th><td>about 3.05 m (10 ft)</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>CRRC MA (Springfield, Massachusetts)</td><td></td></tr><tr><th>Delivered</th><td>2020–2027 (planned)</td><td></td></tr><tr><th>Entered service</th><td>30 December 2020</td><td></td></tr><tr><th>Number ordered</th><td>252 cars</td><td></td></tr><tr><th>Formation</th><td>married pairs, run as 6 cars</td><td></td></tr><tr><th>Cars per train</th><td></td><td>8</td></tr><tr><th>Car length</th><td>about 21.3 m (69 ft 10 in)</td><td>21.28 m (69.8 ft)</td></tr><tr><th>Traction</th><td>IGBT–VVVF, AC motors</td><td></td></tr><tr><th>Width</th><td>about 3.05 m (10 ft)</td><td></td></tr><tr><th>Electric system</th><td>600 V DC third rail</td><td></td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>90.5 m (296.9 ft)</td></tr></table>
 
 ### In Transitica
 
 Transitica's MARTA built its heavy-rail lines to Boston's Red Line dimensions, and in 2016, when the real MBTA added 120 cars to its CRRC Red Line order, MARTA ordered cars for the Foxtrot line from the same Springfield factory. They suffered the same delays as Boston's 1900-series and run as eight-car trains.
-
-How the line's trains are set up in the game:
-
-- Cars: 8
-- Car Length: 21.28 m (69.8 ft)
-- Platform Length: 90.5 m (296.9 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Red_Line_(MBTA)" rel="noopener">Red Line (MBTA)</a> on Wikipedia.</p>

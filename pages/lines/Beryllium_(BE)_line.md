@@ -26,16 +26,10 @@ Each six-car set has three powered and three trailer cars, with Toyo Denki IGBT 
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Hitachi (first set), Nippon Sharyo</td></tr><tr><th>Built</th><td>2011–2022</td></tr><tr><th>Entered service</th><td>16 March 2012</td></tr><tr><th>Number built</th><td>16 six-car sets (96 cars)</td></tr><tr><th>Formation</th><td>6 cars (3 powered)</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td></tr><tr><th>Width</th><td>2.75 m (9 ft 0 in)</td></tr><tr><th>Maximum speed</th><td>100 km/h (62 mph) in service; 120 km/h design</td></tr><tr><th>Traction</th><td>Toyo Denki IGBT–VVVF, 12 × 170 kW per set</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Hitachi (first set), Nippon Sharyo</td><td></td></tr><tr><th>Built</th><td>2011–2022</td><td></td></tr><tr><th>Entered service</th><td>16 March 2012</td><td></td></tr><tr><th>Number built</th><td>16 six-car sets (96 cars)</td><td></td></tr><tr><th>Formation</th><td>6 cars (3 powered)</td><td></td></tr><tr><th>Cars per train</th><td></td><td>4</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td><td>20 m (65.6 ft)</td></tr><tr><th>Width</th><td>2.75 m (9 ft 0 in)</td><td></td></tr><tr><th>Maximum speed</th><td>100 km/h (62 mph) in service; 120 km/h design</td><td></td></tr><tr><th>Traction</th><td>Toyo Denki IGBT–VVVF, 12 × 170 kW per set</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td><td></td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td><td></td></tr><tr><th>Platform length</th><td></td><td>92 m (301.8 ft)</td></tr></table>
 
 ### In Transitica
 
 The Transitica MBTA bought the Beryllium line's trains from Nippon Sharyo on the specification of the Nagoya Municipal Subway's N3000. They were delivered from 2012 in four-car sets, with blue seats and information screens like Nagoya's.
-
-How the line's trains are set up in the game:
-
-- Cars: 4
-- Car Length: 20 m (65.6 ft)
-- Platform Length: 92 m (301.8 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Nagoya_Municipal_Subway_N3000_series" rel="noopener">Nagoya Municipal Subway N3000 series</a> on Wikipedia.</p>

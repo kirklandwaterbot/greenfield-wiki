@@ -25,16 +25,10 @@ The Mark III is a four-car articulated train that riders can walk through from e
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Bombardier</td></tr><tr><th>Delivered</th><td>from 2015</td></tr><tr><th>Entered service</th><td>August 2016</td></tr><tr><th>Number built</th><td>84 cars</td></tr><tr><th>Formation</th><td>4 cars, articulated</td></tr><tr><th>Traction</th><td>linear induction motors</td></tr><tr><th>Electric system</th><td>650 V DC power rail</td></tr><tr><th>Operation</th><td>driverless (automated)</td></tr><tr><th>Maximum speed</th><td>80 km/h (50 mph)</td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Bombardier</td><td></td></tr><tr><th>Delivered</th><td>from 2015</td><td></td></tr><tr><th>Entered service</th><td>August 2016</td><td></td></tr><tr><th>Number built</th><td>84 cars</td><td></td></tr><tr><th>Formation</th><td>4 cars, articulated</td><td></td></tr><tr><th>Cars per train</th><td></td><td>2</td></tr><tr><th>Traction</th><td>linear induction motors</td><td></td></tr><tr><th>Electric system</th><td>650 V DC power rail</td><td></td></tr><tr><th>Operation</th><td>driverless (automated)</td><td></td></tr><tr><th>Maximum speed</th><td>80 km/h (50 mph)</td><td></td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Car length</th><td></td><td>17.025 m (55.9 ft)</td></tr><tr><th>Platform length</th><td></td><td>40 m (131.2 ft)</td></tr></table>
 
 ### In Transitica
 
 Mattupolis Metro ordered Bombardier Mark III trains for the M4 line in 2016, right after TransLink, as the line was extended.
-
-How the line's trains are set up in the game:
-
-- Cars: 2
-- Car Length: 17.025 m (55.9 ft)
-- Platform Length: 40 m (131.2 ft)
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/SkyTrain_(Vancouver)" rel="noopener">SkyTrain (Vancouver)</a> on Wikipedia.</p>

@@ -36,22 +36,10 @@ Each set had two powered cab cars with an unpowered trailer between them. The ca
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Bombardier (La Pocatière, Quebec)</td></tr><tr><th>Built</th><td>1992</td></tr><tr><th>Entered service</th><td>15 June 1993</td></tr><tr><th>Retired</th><td>November 2002</td></tr><tr><th>Number built</th><td>9 cars (three three-car sets)</td></tr><tr><th>Formation</th><td>motor–trailer–motor</td></tr><tr><th>Car length</th><td>20.42 m (67 ft)</td></tr><tr><th>Width</th><td>3.05 m (10 ft)</td></tr><tr><th>Height</th><td>3.68 m (12 ft 1 in)</td></tr><tr><th>Doors</th><td>8 × 50 in (1.27 m) per car, 4 per side</td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph)</td></tr><tr><th>Weight</th><td>32–39 t per car</td></tr><tr><th>Capacity</th><td>50–54 seated, 175–183 standing per car</td></tr><tr><th>Traction</th><td>GE GTO–VVVF, 202 hp AC motors</td></tr><tr><th>Electric system</th><td>600 V DC third rail</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Bombardier (La Pocatière, Quebec)</td><td>Bombardier</td></tr><tr><th>Built</th><td>1992</td><td></td></tr><tr><th>Entered service</th><td>15 June 1993</td><td></td></tr><tr><th>Retired</th><td>November 2002</td><td></td></tr><tr><th>Number built</th><td>9 cars (three three-car sets)</td><td></td></tr><tr><th>Formation</th><td>motor–trailer–motor</td><td></td></tr><tr><th>Cars per train</th><td></td><td>3</td></tr><tr><th>Car length</th><td>20.42 m (67 ft)</td><td>20.42 (67 ft)</td></tr><tr><th>Width</th><td>3.05 m (10 ft)</td><td></td></tr><tr><th>Height</th><td>3.68 m (12 ft 1 in)</td><td></td></tr><tr><th>Doors</th><td>8 × 50 in (1.27 m) per car, 4 per side</td><td></td></tr><tr><th>Maximum speed</th><td>89 km/h (55 mph)</td><td>89 km/h (55 mph)</td></tr><tr><th>Weight</th><td>32–39 t per car</td><td></td></tr><tr><th>Capacity</th><td>50–54 seated, 175–183 standing per car</td><td></td></tr><tr><th>Traction</th><td>GE GTO–VVVF, 202 hp AC motors</td><td></td></tr><tr><th>Electric system</th><td>600 V DC third rail</td><td>third rail, 600 V DC</td></tr><tr><th>Platform length</th><td></td><td>60 m (197 ft)</td></tr><tr><th>Acceleration</th><td></td><td>1.1 m/(h*s) (2.5 mph/s)</td></tr><tr><th>Deceleration</th><td></td><td>1.3 m/(h*s) (3 mph/s)</td></tr><tr><th>Other features</th><td></td><td>FIND, CBTC</td></tr></table>
 
 ### In Transitica
 
 The Blue line's R110B came from the same experiment: alongside New York's B Division test train, Bombardier built one more three-car set at La Pocatière in 1992 for the GTA. The GTA was the only other operator of the design, and while New York retired its R110Bs in 2002 after a fire and frequent breakdowns, Greenfield kept its set as the Blue line's train.
-
-How the line's trains are set up in the game:
-
-- Cars: 3
-- Car Length: 20.42 (67 ft)
-- Platform Length: 60 m (197 ft)
-- Manufacturer: BM
-- Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
-- Electric system(s): TR, 600 V DC
-- Other Features: FIND, CBTC
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/R110B_(New_York_City_Subway_car)" rel="noopener">R110B (New York City Subway car)</a> on Wikipedia.</p>

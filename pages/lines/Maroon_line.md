@@ -35,22 +35,10 @@ The cars run as married pairs, and each car has a full driving cab. Odd-numbered
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Bombardier (La Pocatière, Quebec; Plattsburgh, New York)</td></tr><tr><th>Built</th><td>2002–2006</td></tr><tr><th>Entered service</th><td>April 2004</td></tr><tr><th>Number built</th><td>336 cars (M7A)</td></tr><tr><th>Formation</th><td>married pairs</td></tr><tr><th>Operator</th><td>Metro-North Railroad</td></tr><tr><th>Car length</th><td>25.91 m (85 ft)</td></tr><tr><th>Width</th><td>3.20 m (10 ft 6 in)</td></tr><tr><th>Height</th><td>4.04 m (13 ft 3 in)</td></tr><tr><th>Maximum speed</th><td>129 km/h (80 mph) in service; 161 km/h (100 mph) design</td></tr><tr><th>Weight</th><td>56.8–58.2 t per car</td></tr><tr><th>Capacity</th><td>101–110 seated per car</td></tr><tr><th>Traction</th><td>Mitsubishi IGBT–VVVF, 8 × 200 kW AC motors per pair</td></tr><tr><th>Electric system</th><td>750 V DC third rail</td></tr><tr><th>Signalling</th><td>ATC, pulse-code cab signalling</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Bombardier (La Pocatière, Quebec; Plattsburgh, New York)</td><td>Bombardier</td></tr><tr><th>Built</th><td>2002–2006</td><td></td></tr><tr><th>Entered service</th><td>April 2004</td><td></td></tr><tr><th>Number built</th><td>336 cars (M7A)</td><td></td></tr><tr><th>Formation</th><td>married pairs</td><td></td></tr><tr><th>Cars per train</th><td></td><td>3</td></tr><tr><th>Operator</th><td>Metro-North Railroad</td><td></td></tr><tr><th>Car length</th><td>25.91 m (85 ft)</td><td>25.9 m (85 ft)</td></tr><tr><th>Width</th><td>3.20 m (10 ft 6 in)</td><td></td></tr><tr><th>Height</th><td>4.04 m (13 ft 3 in)</td><td></td></tr><tr><th>Maximum speed</th><td>129 km/h (80 mph) in service; 161 km/h (100 mph) design</td><td>129 km/h (100 mph)</td></tr><tr><th>Weight</th><td>56.8–58.2 t per car</td><td></td></tr><tr><th>Capacity</th><td>101–110 seated per car</td><td></td></tr><tr><th>Traction</th><td>Mitsubishi IGBT–VVVF, 8 × 200 kW AC motors per pair</td><td></td></tr><tr><th>Electric system</th><td>750 V DC third rail</td><td>third rail, 750 V DC</td></tr><tr><th>Signalling</th><td>ATC, pulse-code cab signalling</td><td></td></tr><tr><th>Platform length</th><td></td><td>80 m (262.5 ft)</td></tr><tr><th>Acceleration</th><td></td><td>1.1 m/(h*s) (2 mph/s)</td></tr><tr><th>Deceleration</th><td></td><td>1.3 m/(h*s) (3 mph/s)</td></tr></table>
 
 ### In Transitica
 
 For the Maroon line the GTA bought Metro-North's version, the M7A, rather than the LIRR's, with third-rail shoes like those on the Hudson and Harlem lines. Its cars were added to Metro-North's 336-car order and delivered from 2004 in the blue-and-white livery, and they cannot run on the Brown line's third rail.
-
-How the line's trains are set up in the game:
-
-- Cars: 3
-- Car Length: 25.9 m (85 ft)
-- Platform Length: 80 m (262.5 ft)
-- Manufacturer: BM
-- Maximum Speed: 129 km/h (100 mph)
-- Acceleration: 1.1 m/(h*s) (2 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
-- Electric system(s): TR, 750 V DC
-- Other Features:
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/M7_(railcar)" rel="noopener">M7 (railcar)</a> on Wikipedia.</p>

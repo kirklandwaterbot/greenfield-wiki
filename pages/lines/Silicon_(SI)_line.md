@@ -30,16 +30,10 @@ The E233 was JR East's first train built with its key equipment doubled up (such
 
 ### Specifications
 
-<table class="wikitable rs-specs"><tr><th colspan="2">Real-world train</th></tr><tr><th>Manufacturer</th><td>Tokyu Car, J-TREC</td></tr><tr><th>Entered service</th><td>9 September 2009</td></tr><tr><th>Number built</th><td>19 ten-car sets</td></tr><tr><th>Lines (real world)</th><td>Jōban Line (local), Tokyo Metro Chiyoda Line, Odakyu lines</td></tr><tr><th>Car body</th><td>stainless steel</td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td></tr><tr><th>Doors</th><td>4 pairs per side</td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td></tr><tr><th>Traction</th><td>IGBT–VVVF (Mitsubishi or Hitachi), MT75 AC motors</td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Tokyu Car, J-TREC</td><td></td></tr><tr><th>Entered service</th><td>9 September 2009</td><td></td></tr><tr><th>Number built</th><td>19 ten-car sets</td><td></td></tr><tr><th>Lines (real world)</th><td>Jōban Line (local), Tokyo Metro Chiyoda Line, Odakyu lines</td><td></td></tr><tr><th>Car body</th><td>stainless steel</td><td></td></tr><tr><th>Car length</th><td>20 m (65 ft 7 in)</td><td>20 m (65.6 ft)</td></tr><tr><th>Width</th><td>2.95 m (9 ft 8 in)</td><td></td></tr><tr><th>Doors</th><td>4 pairs per side</td><td></td></tr><tr><th>Maximum speed</th><td>120 km/h (75 mph)</td><td></td></tr><tr><th>Traction</th><td>IGBT–VVVF (Mitsubishi or Hitachi), MT75 AC motors</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td><td></td></tr><tr><th>Track gauge</th><td>1,067 mm (3 ft 6 in)</td><td></td></tr><tr><th>Cars per train</th><td></td><td>5</td></tr><tr><th>Platform length</th><td></td><td>104 m</td></tr></table>
 
 ### In Transitica
 
 19CT wanted the Silicon line's trains to be able to run through onto a subway line in the future, so it ordered the same narrow-bodied design as the E233-2000 built for the Jōban Line's through service onto the Tokyo Metro Chiyoda Line, with an emergency door in the cab, from Tokyu Car in 2009.
-
-How the line's trains are set up in the game:
-
-- Cars: 5
-- Car Length: 20 m (65.6 ft)
-- Platform Length: 104 m
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/E233_series" rel="noopener">E233 series</a> on Wikipedia.</p>

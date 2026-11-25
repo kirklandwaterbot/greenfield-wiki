@@ -460,3 +460,6 @@ img.chip-img.big { width: 2.3em; height: 2.3em; vertical-align: -.75em; }
 .loopmap .lm-chips img.chip-img { flex-shrink: 0; }
 .loopmap .lm-join { transform: translateY(-50%); }
 .loopmap .lm-below { width: 124px; flex-direction: column; text-align: center; white-space: normal; gap: 2px; }
+.rs-compare td:empty::after { content: "—"; color: var(--muted); }
+.rs-compare tr:first-child th { text-align: center; }
+.rs-compare td { min-width: 9em; }
