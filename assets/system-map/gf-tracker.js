@@ -406,8 +406,16 @@
 			const behind = pointAlong(pts, Math.max(0, t.displayFraction - look));
 			const dx = ahead.x - behind.x, dz = ahead.z - behind.z;
 			if (Math.hypot(dx, dz) > 1e-6) p.angle = Math.atan2(dz, dx);
-		} else if (t.x != null) {
-			p = {x: t.x, z: t.z, angle: null};
+		} else {
+			// no stretch to slide along (waiting at its first or last stop): show it at that station. Only if neither
+			// station is known use the train's own position (MTR can report a finished train at 0, 0)
+			const byId = stations();
+			const at = byId.get(t.station1) || byId.get(t.station2);
+			if (at) {
+				p = {x: at.x, z: at.z, angle: null};
+			} else if (t.x != null && !(Math.abs(t.x - 0.5) < 1e-6 && Math.abs(t.z - 0.5) < 1e-6)) {
+				p = {x: t.x, z: t.z, angle: null};
+			}
 		}
 		if (!p) {
 			return null;
