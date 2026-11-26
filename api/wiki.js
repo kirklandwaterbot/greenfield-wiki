@@ -616,7 +616,7 @@ async function uploadLive(req, res) {
 	if (!time || !Array.isArray(data.vehicles) || Math.abs(now - time) > 120000) return sendJson(res, 400, {error: "Unexpected data (check the computer's clock)."});
 	const c = cache();
 	const current = await c.get(LIVE_KEY).catch(() => null);
-	if (!current || Number(current.time) < time) await c.set(LIVE_KEY, {time, received: now, vehicles: data.vehicles}, {ttl: 60, name: "live trains"});
+	if (!current || Number(current.time) < time) await c.set(LIVE_KEY, {time, received: now, paused: !!data.paused, vehicles: data.vehicles}, {ttl: 60, name: "live trains"});
 	const watched = Number(await c.get(WATCH_KEY).catch(() => null)) || 0;
 	return sendJson(res, 200, {ok: true, trains: data.vehicles.length, watched: now - watched < 90000});
 }
@@ -628,7 +628,7 @@ async function liveTrains(res) {
 	if (!watched || now - Number(watched) > 20000) c.set(WATCH_KEY, now, {ttl: 300, name: "live trains watched"}).catch(() => null);
 	const fresh = live && now - Number(live.received || live.time) < LIVE_FRESH_MS;
 	return sendJson(res, 200, {code: 200, currentTime: now, text: "OK", version: 1,
-		data: fresh ? {live: true, time: Number(live.time), received: Number(live.received), vehicles: live.vehicles} : {live: false, vehicles: []}},
+		data: fresh ? {live: true, time: Number(live.time), received: Number(live.received), paused: !!live.paused, vehicles: live.vehicles} : {live: false, vehicles: []}},
 	{"Cache-Control": "public, max-age=0, s-maxage=2"});
 }
 

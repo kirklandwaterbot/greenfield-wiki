@@ -205,7 +205,8 @@
 				// its next stretch kept its old progress there and slid back from near the far end)
 				const oldLeg = old ? old.legKey : null;
 				const t = old || {display: null};
-				Object.assign(t, v, {received, legKey, sameLeg: oldLeg === legKey});
+				// paused: the game is paused or its window isn't focused, so the trains are standing still
+				Object.assign(t, v, {received, legKey, sameLeg: oldLeg === legKey, paused: !!data.paused});
 				if (oldLeg !== legKey) {
 					t.displayFraction = v.fraction;
 				}
@@ -380,14 +381,18 @@
 
 	const worldPosition = (t, now, dt) => {
 		let target = t.fraction;
-		if (!t.atStation && t.speed > 0 && t.length > 0) {
+		if (!t.paused && !t.atStation && t.speed > 0 && t.length > 0) {
 			target = Math.min(0.995, t.fraction + t.speed * (now - t.received) / t.length);
 		}
 		if (t.displayFraction == null) {
 			t.displayFraction = target;
 		}
-		// ease towards the predicted position so corrections from the server never jump
-		t.displayFraction += (target - t.displayFraction) * Math.min(1, dt / 250);
+		// ease towards the predicted position so corrections from the server never jump; on the same stretch a train
+		// only ever moves forward, so if the prediction ran ahead (the game was paused, or a train was held) it waits
+		// where it is until the real position catches up, instead of sliding back
+		if (!(t.sameLeg && target < t.displayFraction)) {
+			t.displayFraction += (target - t.displayFraction) * Math.min(1, dt / 250);
+		}
 		const pts = polylineFor(t);
 		let p = null;
 		if (pts) {
@@ -514,7 +519,7 @@
 			(where ? `<div>${where}</div>` : "") +
 			(expressInfo(t) ? `<div style="color:#ffd54f;font-weight:600">${expressInfo(t).skipped ? `◆ Express: skipping ${expressInfo(t).skipped} station${expressInfo(t).skipped === 1 ? "" : "s"} the ${esc(expressInfo(t).partner)} line stops at` : `◆ Express section`}</div>` : "") +
 			(t.congestion ? `<div style="color:#ff8a80;font-weight:600">⚠ ${esc(t.congestion)}</div>` : "") +
-			`<div style="opacity:.75">${t.atStation ? "Stopped" : kmh + " km/h"} · ${t.cars} car${t.cars === 1 ? "" : "s"}</div>`;
+			`<div style="opacity:.75">${t.paused ? "Paused (game not focused)" : t.atStation ? "Stopped" : kmh + " km/h"} · ${t.cars} car${t.cars === 1 ? "" : "s"}</div>`;
 		tooltip.style.display = "block";
 		const w = tooltip.offsetWidth, h = tooltip.offsetHeight;
 		tooltip.style.left = Math.min(window.innerWidth - w - 8, cx + 14) + "px";
