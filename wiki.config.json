@@ -9,5 +9,7 @@
 	"branch": "main",
 	"mapDataUrl": "",
 	"mapUrl": "/map",
-	"trackMapPublicKey": "MCowBQYDK2VwAyEAnoLGn0Y6zJGBOBidD10FEyvBEo1FrGQYUOslUG2Rb6I="
+	"trackMapPublicKey": "MCowBQYDK2VwAyEAnoLGn0Y6zJGBOBidD10FEyvBEo1FrGQYUOslUG2Rb6I=",
+	"blueMapUrl": "https://map.transitica.org",
+	"siteUrl": "https://transitica.org"
 }
