@@ -39,9 +39,10 @@ a.new, a.new:visited { color: var(--new); }
 .side ul { list-style: none; margin: 0; padding: 0; }
 .side li { padding: 3px 0; }
 .content { flex: 1; min-width: 0; padding: 12px 32px 32px; }
-body:not(.nav-open) .side { display: block; }
+/* the ☰ button hides the menu on wide screens (remembered), and opens it as a drop-down on narrow ones */
+body.nav-hidden .side { display: none; }
 @media (max-width: 900px) {
-	.side { display: none; position: fixed; top: 56px; left: 0; bottom: 0; background: var(--bg); border-right: 1px solid var(--bg-muted); z-index: 9; }
+	.side, body.nav-hidden .side { display: none; position: fixed; top: 56px; left: 0; width: min(240px, 75vw); max-height: calc(100vh - 64px); overflow-y: auto; padding: 4px 16px 16px; background: var(--bg); border: 1px solid var(--bg-muted); border-left: 0; border-radius: 0 0 6px 0; box-shadow: 0 6px 18px rgba(0,0,0,.25); z-index: 9; }
 	body.nav-open .side { display: block; }
 	.content { padding: 12px 16px 32px; }
 	.brand small { display: none; }
