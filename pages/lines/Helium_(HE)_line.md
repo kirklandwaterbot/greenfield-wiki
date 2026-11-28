@@ -1,14 +1,14 @@
 ---
 infobox:
-  Operator: "[[Massachusetts Bay Transit Authority]]"
-  Division: "MBTA Conventional Rail (commuter rail)"
+  Operator: "[[Massachusetts Bay Transit Corporation]]"
+  Division: "MBTC Conventional Rail (commuter rail)"
   Rolling stock: "Kintetsu (Kinki Sharyo) 8A Series"
 ---
 {{route}}
 
 ## History
 
-The line was first planned as the '''MBTA Helium Line''' (<img class="chip-img" src="/images/bullet-helium.png" alt="HE" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Authority]] (MBTA Conventional Rail (commuter rail)) with 10 stations between Oak Grove and Forest Hills West.
+The line was first planned as the '''MBTA Helium Line''' (<img class="chip-img" src="/images/bullet-helium.png" alt="HE" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Corporation]] (MBTC Conventional Rail (commuter rail)) with 10 stations between Oak Grove and Forest Hills West.
 
 ## Operations
 
@@ -34,6 +34,6 @@ The 8A has seats that can turn to face forward or sideways, priority seats at th
 
 ### In Transitica
 
-When Kintetsu began replacing its 1960s trains with the 8A series in 2024, the MBTA ordered six-car sets from Kinki Sharyo for the Helium line, built right after Kintetsu's first batch.
+When Kintetsu began replacing its 1960s trains with the 8A series in 2024, the MBTC ordered six-car sets from Kinki Sharyo for the Helium line, built right after Kintetsu's first batch.
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Kintetsu_8A_series" rel="noopener">Kintetsu 8A series</a> on Wikipedia.</p>

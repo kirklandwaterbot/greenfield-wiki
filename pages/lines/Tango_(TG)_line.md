@@ -1,14 +1,14 @@
 ---
 color: "#3472D5"
 infobox:
-  Operator: "[[Metropolitan Atlanta Rapid Transit Authority]]"
+  Operator: "[[Metropolitan Atlanta Transit and Rail Authority]]"
   Rolling stock: "LA Metro (CRRC) HR4000"
 ---
 {{route}}
 
 ## History
 
-The line was first planned as the '''MARTA Tango Line''' (<img class="chip-img" src="/images/bullet-tango.png" alt="TG" loading="lazy">), a subway line of the [[Metropolitan Atlanta Rapid Transit Authority]] with 14 stations between Hamilton E. Holmes and Takoma.
+The line was first planned as the '''MARTA Tango Line''' (<img class="chip-img" src="/images/bullet-tango.png" alt="TG" loading="lazy">), a subway line of the [[Metropolitan Atlanta Transit and Rail Authority]] with 14 stations between Hamilton E. Holmes and Takoma.
 
 ## Operations
 
@@ -38,6 +38,6 @@ Like the A650s, the HR4000s are 75-foot cars run as married pairs on 750 V DC th
 
 ### In Transitica
 
-The Tango line is built to LA Metro's subway standard, and MARTA ordered its trains on LA's HR4000 contract with CRRC. They were delayed by the same construction problems and the 2021 forced-labour law, and like LA Metro, MARTA decided not to buy any more of them.
+The Tango line is built to LA Metro's subway standard, and MATRA ordered its trains on LA's HR4000 contract with CRRC. They were delayed by the same construction problems and the 2021 forced-labour law, and like LA Metro, MATRA decided not to buy any more of them.
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Los_Angeles_Metro_Rail_rolling_stock" rel="noopener">Los Angeles Metro Rail rolling stock</a> on Wikipedia.</p>

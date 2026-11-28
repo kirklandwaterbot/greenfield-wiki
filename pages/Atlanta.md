@@ -2,7 +2,7 @@
 categories: [Transitica, Places]
 infobox:
   title: "Atlanta"
-  Operator: "[[Metropolitan Atlanta Rapid Transit Authority]]"
+  Operator: "[[Metropolitan Atlanta Transit and Rail Authority]]"
   World: "[[Transitica]]"
 ---
 '''Atlanta''' is a place in [[Transitica]].
@@ -17,5 +17,5 @@ Today the city is served by the <a href="/wiki/Foxtrot_%28FX%29_line" class="chi
 
 ## See also
 
-- [[Metropolitan Atlanta Rapid Transit Authority]]
+- [[Metropolitan Atlanta Transit and Rail Authority]]
 - [[Transitica]]

@@ -1,14 +1,14 @@
 ---
 infobox:
-  Operator: "[[Massachusetts Bay Transit Authority]]"
-  Division: "MBTA Conventional Rail (commuter rail)"
+  Operator: "[[Massachusetts Bay Transit Corporation]]"
+  Division: "MBTC Conventional Rail (commuter rail)"
   Rolling stock: "JR West (Kawasaki) 323 Series"
 ---
 {{route}}
 
 ## History
 
-The line was first planned as the '''MBTA Lithium Line''' (<img class="chip-img" src="/images/bullet-lithium.png" alt="LI" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Authority]] (MBTA Conventional Rail (commuter rail)) with 3 stations between Back Bay West🚆 and Forest Hills West.
+The line was first planned as the '''MBTA Lithium Line''' (<img class="chip-img" src="/images/bullet-lithium.png" alt="LI" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Corporation]] (MBTC Conventional Rail (commuter rail)) with 3 stations between Back Bay West🚆 and Forest Hills West.
 
 ## Operations
 
@@ -34,6 +34,6 @@ The 323 series has three pairs of wide doors per side instead of the four on old
 
 ### In Transitica
 
-The MBTA wanted three doors per side on the Lithium line to suit platform screen doors, so it ordered JR West's 323 series, built by Kawasaki and Kinki Sharyo for the Osaka Loop Line, and runs them as long fifteen-car trains.
+The MBTC wanted three doors per side on the Lithium line to suit platform screen doors, so it ordered JR West's 323 series, built by Kawasaki and Kinki Sharyo for the Osaka Loop Line, and runs them as long fifteen-car trains.
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/323_series" rel="noopener">323 series</a> on Wikipedia.</p>

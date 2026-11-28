@@ -3,7 +3,7 @@ categories: [Transitica, Places]
 infobox:
   title: "Boston"
   Transit services: "5"
-  Operator: "[[Massachusetts Bay Transit Authority]]"
+  Operator: "[[Massachusetts Bay Transit Corporation]]"
   World: "[[Transitica]]"
 ---
 '''Boston''' is a place in [[Transitica]].
@@ -18,5 +18,5 @@ South of Sayama Prefecture. Similar to real life counterpart.
 
 ## See also
 
-- [[Massachusetts Bay Transit Authority]]
+- [[Massachusetts Bay Transit Corporation]]
 - [[Transitica]]

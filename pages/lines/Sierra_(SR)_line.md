@@ -1,13 +1,13 @@
 ---
 infobox:
-  Operator: "[[Metropolitan Atlanta Rapid Transit Authority]]"
+  Operator: "[[Metropolitan Atlanta Transit and Rail Authority]]"
   Rolling stock: "MBTA (Bombardier) Red Line 1800-series"
 ---
 {{route}}
 
 ## History
 
-The line was first planned as the '''MARTA Sierra Line''' (<img class="chip-img" src="/images/bullet-sierra.png" alt="SR" loading="lazy">), a subway line of the [[Metropolitan Atlanta Rapid Transit Authority]] with 19 stations between North Springs and Hartsfield- Jackson Atlanta International Airport ✈.
+The line was first planned as the '''MARTA Sierra Line''' (<img class="chip-img" src="/images/bullet-sierra.png" alt="SR" loading="lazy">), a subway line of the [[Metropolitan Atlanta Transit and Rail Authority]] with 19 stations between North Springs and Hartsfield- Jackson Atlanta International Airport ✈.
 
 ## Operations
 
@@ -38,6 +38,6 @@ The cars have stainless-steel bodies with red trim and 50 seats. They were the f
 
 ### In Transitica
 
-The Sierra line's trains are Bombardier 1800-series cars, built in 1993–1994 at Barre, Vermont, at the same time as Boston's. MARTA ordered them for the Sierra line's opening, and as Boston's oldest Red Line cars wait for replacement by the 1900-series, MARTA's run as long sixteen-car trains.
+The Sierra line's trains are Bombardier 1800-series cars, built in 1993–1994 at Barre, Vermont, at the same time as Boston's. MATRA ordered them for the Sierra line's opening, and as Boston's oldest Red Line cars wait for replacement by the 1900-series, MATRA's run as long sixteen-car trains.
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Red_Line_(MBTA)" rel="noopener">Red Line (MBTA)</a> on Wikipedia.</p>

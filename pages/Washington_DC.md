@@ -16,6 +16,10 @@ South of Shmar. Similar to real life counterpart.
 
 Today the <a href="/wiki/Yankee_%28YK%29_line" class="chip-link" title="Yankee (YK) line"><img class="chip-img" src="/images/bullet-yankee.png" alt="YK" loading="lazy"></a> [[Yankee (YK) line]] (called the Zulu line until November 2026) runs through the city from [[Glenmont]] to [[Metro Center]], and the <a href="/wiki/Tango_%28TG%29_line" class="chip-link" title="Tango (TG) line"><img class="chip-img" src="/images/bullet-tango.png" alt="TG" loading="lazy"></a> [[Tango (TG) line]] reaches [[Takoma]].
 
+## No Washington Metro
+
+Unlike the real Washington, D.C., Transitica's Washington has no metro authority of its own. In the real world the '''Washington Metropolitan Area Transit Authority''' (WMATA) runs the Metrorail, opened in 1976, across the District, Maryland and Virginia. In Transitica the city's lines come from its neighbours instead: [[ShmarLink]] runs the <a href="/wiki/Yankee_%28YK%29_line" class="chip-link" title="Yankee (YK) line"><img class="chip-img" src="/images/bullet-yankee.png" alt="YK" loading="lazy"></a> [[Yankee (YK) line]] through it from [[Shmar City]], and the [[Metropolitan Atlanta Transit and Rail Authority]] (MATRA) runs the <a href="/wiki/Tango_%28TG%29_line" class="chip-link" title="Tango (TG) line"><img class="chip-img" src="/images/bullet-tango.png" alt="TG" loading="lazy"></a> [[Tango (TG) line]] to [[Takoma]]. Washington Metro's trains still appear in Transitica, though: [[TBDC Railways]] builds its Division A to Washington Metro standards and buys its cars on WMATA's contracts (see the [[Omicron (ο) line]], [[Pi (π) line]] and [[Rho (ρ) line]]).
+
 ## See also
 
 - [[Transitica]]

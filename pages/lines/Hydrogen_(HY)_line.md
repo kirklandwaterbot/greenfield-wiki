@@ -1,14 +1,14 @@
 ---
 infobox:
-  Operator: "[[Massachusetts Bay Transit Authority]]"
-  Division: "MBTA Heavy Rail (subway)"
+  Operator: "[[Massachusetts Bay Transit Corporation]]"
+  Division: "MBTC Heavy Rail (subway)"
   Rolling stock: "MBTA (CRRC) Orange Line 1400-series"
 ---
 {{route}}
 
 ## History
 
-The line was first planned as the '''MBTA Hydrogen Line''' (<img class="chip-img" src="/images/bullet-hydrogen.png" alt="HY" loading="lazy">), a subway line of the [[Massachusetts Bay Transit Authority]] (MBTA Heavy Rail (subway)) with 25 stations between Boston South Station 🚆 and Forest Hills West.
+The line was first planned as the '''MBTA Hydrogen Line''' (<img class="chip-img" src="/images/bullet-hydrogen.png" alt="HY" loading="lazy">), a subway line of the [[Massachusetts Bay Transit Corporation]] (MBTC Heavy Rail (subway)) with 25 stations between Boston South Station 🚆 and Forest Hills West.
 
 Sayama South (佐山南) has since been renamed [[Sayama-Minami]].
 
@@ -39,6 +39,6 @@ The new cars run as six-car trains with three pairs of doors per side, more room
 
 ### In Transitica
 
-When the real MBTA ordered new Orange Line cars from CNR (now CRRC) in 2014, the Transitica MBTA added cars for the Hydrogen line, built at the same new factory in Springfield, Massachusetts. They went through the same troubles: the 2021 derailment and the 2022 brake, battery and cable problems, before settling down as six-car trains.
+When the real MBTA ordered new Orange Line cars from CNR (now CRRC) in 2014, the MBTC added cars for the Hydrogen line, built at the same new factory in Springfield, Massachusetts. They went through the same troubles: the 2021 derailment and the 2022 brake, battery and cable problems, before settling down as six-car trains.
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Orange_Line_(MBTA)" rel="noopener">Orange Line (MBTA)</a> on Wikipedia.</p>

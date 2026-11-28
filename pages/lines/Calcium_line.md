@@ -1,14 +1,14 @@
 ---
 infobox:
-  Operator: "[[Massachusetts Bay Transit Authority]]"
-  Division: "MBTA Conventional Rail (commuter rail)"
+  Operator: "[[Massachusetts Bay Transit Corporation]]"
+  Division: "MBTC Conventional Rail (commuter rail)"
   Rolling stock: "JR East E231-800 Series"
 ---
 {{route}}
 
 ## History
 
-The line was first planned as the '''MBTA Calcium Line''' (<img class="chip-img" src="/images/bullet-calcium.png" alt="CA" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Authority]] (MBTA Conventional Rail (commuter rail)) with 6 stations between Boston South Station 🚆 and Pankow Airport Fuel Farm.
+The line was first planned as the '''MBTA Calcium Line''' (<img class="chip-img" src="/images/bullet-calcium.png" alt="CA" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Corporation]] (MBTC Conventional Rail (commuter rail)) with 6 stations between Boston South Station 🚆 and Pankow Airport Fuel Farm.
 
 ## Rolling stock
 
@@ -32,6 +32,6 @@ The E231 is wider than earlier JR commuter trains (2.95 m against 2.8 m), with s
 
 ### In Transitica
 
-The MBTA ordered the Calcium line's trains in 2003 on the design of the narrow-bodied E231-800, built for the Chūō–Sōbu Line's through service onto the Tokyo Metro Tōzai Line. Its two-car sets have the emergency doors in the cab ends needed for tunnel evacuation.
+The MBTC ordered the Calcium line's trains in 2003 on the design of the narrow-bodied E231-800, built for the Chūō–Sōbu Line's through service onto the Tokyo Metro Tōzai Line. Its two-car sets have the emergency doors in the cab ends needed for tunnel evacuation.
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/E231_series" rel="noopener">E231 series</a> on Wikipedia.</p>

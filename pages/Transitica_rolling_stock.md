@@ -747,7 +747,7 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ### LA Metro (Hyundai Rotem) HR5000
 
-Planned for the MARTA Yankee line, which was never built. (Since November 2026 the Yankee name belongs to the former Zulu line, which runs Seoul Metro 2000 Series trains.)
+Planned for Atlanta's Yankee line (the MARTA Yankee Line of the planning documents), which was never built. (Since November 2026 the Yankee name belongs to the former Zulu line, which runs Seoul Metro 2000 Series trains.)
 
 ![LA Metro (Hyundai Rotem) HR5000](/images/Transitica_LA_Metro_Hyundai_Rotem_HR5000.jpg)
 

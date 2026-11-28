@@ -1,14 +1,14 @@
 ---
 infobox:
-  Operator: "[[Massachusetts Bay Transit Authority]]"
-  Division: "MBTA Heavy Rail (subway)"
+  Operator: "[[Massachusetts Bay Transit Corporation]]"
+  Division: "MBTC Heavy Rail (subway)"
   Rolling stock: "Nagoya (Hitachi, Nippon Sharyo) Municipal Subway N3000 Series"
 ---
 {{route}}
 
 ## History
 
-The line was first planned as the '''MBTA Beryllium Line''' (<img class="chip-img" src="/images/bullet-beryllium.png" alt="BE" loading="lazy">), a subway line of the [[Massachusetts Bay Transit Authority]] (MBTA Heavy Rail (subway)) with 12 stations between Bowdoin and Wonderland.
+The line was first planned as the '''MBTA Beryllium Line''' (<img class="chip-img" src="/images/bullet-beryllium.png" alt="BE" loading="lazy">), a subway line of the [[Massachusetts Bay Transit Corporation]] (MBTC Heavy Rail (subway)) with 12 stations between Bowdoin and Wonderland.
 
 ## Rolling stock
 
@@ -30,6 +30,6 @@ Each six-car set has three powered and three trailer cars, with Toyo Denki IGBT 
 
 ### In Transitica
 
-The Transitica MBTA bought the Beryllium line's trains from Nippon Sharyo on the specification of the Nagoya Municipal Subway's N3000. They were delivered from 2012 in four-car sets, with blue seats and information screens like Nagoya's.
+The MBTC bought the Beryllium line's trains from Nippon Sharyo on the specification of the Nagoya Municipal Subway's N3000. They were delivered from 2012 in four-car sets, with blue seats and information screens like Nagoya's.
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/Nagoya_Municipal_Subway_N3000_series" rel="noopener">Nagoya Municipal Subway N3000 series</a> on Wikipedia.</p>

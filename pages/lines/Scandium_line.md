@@ -1,14 +1,14 @@
 ---
 infobox:
-  Operator: "[[Massachusetts Bay Transit Authority]]"
-  Division: "MBTA Heavy Rail (subway)"
+  Operator: "[[Massachusetts Bay Transit Corporation]]"
+  Division: "MBTC Heavy Rail (subway)"
   Rolling stock: "JR East E233-5000 Series"
 ---
 {{route}}
 
 ## History
 
-The line was first planned as the '''MBTA Scandium Line''' (<img class="chip-img" src="/images/bullet-scandium.png" alt="SC" loading="lazy">), a subway line of the [[Massachusetts Bay Transit Authority]] (MBTA Heavy Rail (subway)) with 6 stations between Boston South Station and Birchwood.
+The line was first planned as the '''MBTA Scandium Line''' (<img class="chip-img" src="/images/bullet-scandium.png" alt="SC" loading="lazy">), a subway line of the [[Massachusetts Bay Transit Corporation]] (MBTC Heavy Rail (subway)) with 6 stations between Boston South Station and Birchwood.
 
 ## Rolling stock
 
@@ -32,6 +32,6 @@ The E233 was JR East's first train built with its key equipment doubled up (such
 
 ### In Transitica
 
-For the Scandium line the MBTA bought the same E233-5000 that JR East built for Tokyo's Keiyō Line at its Niitsu factory in 2010, with its five-car sets built right after the Keiyō Line's.
+For the Scandium line the MBTC bought the same E233-5000 that JR East built for Tokyo's Keiyō Line at its Niitsu factory in 2010, with its five-car sets built right after the Keiyō Line's.
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/E233_series" rel="noopener">E233 series</a> on Wikipedia.</p>
