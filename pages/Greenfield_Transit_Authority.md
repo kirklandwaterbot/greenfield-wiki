@@ -15,16 +15,24 @@ See [[Transit agencies]] for every agency.
 
 The GTA grew out of Greenfield's first subway, a short line dug by cut-and-cover under the narrow streets of Downtown. As the city spread out into its suburbs, new lines were added one at a time and threaded above, below and across the old ones, until the core stations became the stacked interchanges they are today: [[Greenfield Union Terminal]] has four levels of platforms and [[Olympia]] six. The commuter rail lines were brought into the same authority so that a single ticket, and a single timetable, would cover the whole metropolitan area.
 
-## Why three-car trains
+## Why short trains
 
-Every GTA train is three cars long. The subway lines run three-car sets of New York designs on 60 m (197 ft) platforms, and the commuter rail lines run three-car sets of Long Island Rail Road and Metro-North designs on 80 m (262.5 ft) platforms. There are several reasons:
+GTA trains are short. The subway runs three-car sets of New York designs on 60 m (197 ft) platforms (a few lines, such as the [[Blue line|Blue]], [[Orange line|Orange]] and [[Pink Express line|Pink Express]], add a short fourth car that still fits). The commuter rail lines run four-car trains on 80 m (262.5 ft) platforms (see <a href="#Why_four-car_commuter_trains">below</a>). The subway's trains are three cars long for several reasons:
 
 - '''Short platforms in a crowded core.''' The first stations were built for 60 m trains, squeezed between the foundations of Downtown's buildings. Every later line had to meet them at the big interchanges, so it was built to the same length. Lengthening the platforms now would mean rebuilding the busiest stations in the city, with lines running above and below each one.
 - '''Frequency instead of length.''' Greenfield is a sprawling city, and trips are spread across many lines and stations instead of being funnelled into a few trunk routes. So the GTA runs short trains very often. Riders hardly wait, and changing between the many lines in the core is quick.
-- '''Cars bought on New York's orders.''' The GTA has no train works of its own. It adds its cars to the New York MTA's own orders (R143, R160, R179, R188, R211 and others), and the LIRR's and Metro-North's for commuter rail, built as three-car units sized for its platforms. Buying off another city's contract keeps costs down, the same way [[Metropolitan Atlanta Rapid Transit Authority|MARTA]] orders its cars on Boston's and Los Angeles's contracts.
-- '''Commuter rail shares the downtown terminals.''' The commuter lines stop at the big downtown terminals alongside the subway, such as Greenfield Union Terminal, [[Olympia]], [[Tranton Union Terminal]] and [[Grand Central - 42 St]], where there is only room for 80 m platforms. They run more like a city rail service, with frequent short trains, than an outer-suburban railway with a few long ones.
+- '''Cars bought on New York's orders.''' The GTA has no train works of its own. It adds its cars to the New York MTA's own orders (R143, R160, R179, R188, R211 and others), and the LIRR's and Metro-North's for commuter rail, built as short units sized for its platforms. Buying off another city's contract keeps costs down, the same way [[Metropolitan Atlanta Rapid Transit Authority|MARTA]] orders its cars on Boston's and Los Angeles's contracts.
 
-The cost is crowding at rush hour. Planners have looked at four-car trains for the busiest lines, but that would mean rebuilding the core stations, so for now the GTA adds trains instead of cars.
+The cost is crowding at rush hour. Planners have looked at four-car trains for the busiest subway lines, but that would mean rebuilding the core stations, so for now the GTA adds trains instead of cars.
+
+## Why four-car commuter trains
+
+The commuter rail lines ([[Cyan line|Cyan]], [[Teal line|Teal]], [[Brown line|Brown]], [[Maroon line|Maroon]] and [[Silver line|Silver]]) run four cars, one more than the subway:
+
+- '''Longer trips need seats.''' Commuter riders travel much further than subway riders, from the outer counties into Downtown, and expect to sit down. A fourth car adds seats without adding trains.
+- '''Fewer trains on shared tracks.''' The commuter lines share tracks and platforms at the downtown terminals (the Brown and Maroon lines even share platforms A and H at [[Greenfield Union Terminal]]), and the [[Maroon line|Maroon]] and [[Silver line|Silver]] lines run as loops through them. They can't run as often as the subway, so each train has to carry more people.
+- '''Longer platforms, shorter cars.''' The commuter terminals were built later and deeper than the first subway, with 80 m platforms. The GTA's commuter cars are built shorter than New York's 85 ft (25.9 m) suburban cars, about 20 m each, so four of them fit the 80 m platforms at [[Greenfield Union Terminal]], [[Olympia]], [[Tranton Union Terminal]] and [[Grand Central - 42 St]].
+- '''One fleet, one length.''' Every commuter line uses the same four-car length, so trains can be moved between lines and yards without anyone checking whether they fit the platforms.
 
 See [[Transitica rolling stock]] for each line's train.
 
