@@ -5,9 +5,9 @@ On some corridors of [[Transitica]] one line runs '''express''', skipping statio
 
 ## Express services
 
-### <a href="/wiki/Green_Express_line" class="chip-link" title="Green Express line"><img class="chip-img" src="/images/bullet-green-express.png" alt="&lt;GR&gt;" loading="lazy"></a> [[Green Express line]]
+### <a href="/wiki/Pink_Express_line" class="chip-link" title="Pink Express line"><img class="chip-img" src="/images/bullet-pink-express.png" alt="&lt;PK&gt;" loading="lazy"></a> [[Pink Express line]]
 
-The express service of the <a href="/wiki/Green_line" class="chip-link" title="Green line"><img class="chip-img" src="/images/bullet-green.png" alt="GR" loading="lazy"></a> [[Green line]], running between [[Shmar Union Station]] and [[Ashfield East Park]] with 15 stops. Where it shares the local line's route it skips:
+The express service of the <a href="/wiki/Pink_line" class="chip-link" title="Pink line"><img class="chip-img" src="/images/bullet-pink.png" alt="PK" loading="lazy"></a> [[Pink line]], running between [[Shmar Union Station]] and [[Sailport]] with 29 stops. Where it shares the local line's route it skips:
 
 - between [[Shmar Union Station]] and [[Grand Central - 42 St]]: [[Sitwell Field - South]], [[Blujay Washington]], [[Aldb Ridge]], [[Botanical Garden]], [[Park Av - 23 St]], [[Park Av - 28 St]], [[Park Av - 33 St]]
 

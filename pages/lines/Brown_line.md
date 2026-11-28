@@ -10,9 +10,11 @@ infobox:
 
 The line was first planned as the '''GTA Brown Line''' (<img class="chip-img" src="/images/bullet-brown.png" alt="BR" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 9 stations between Grand Central - 42 St and Palma.
 
+In November 2026, when the <a href="/wiki/Indigo_line" class="chip-link" title="Indigo line"><img class="chip-img" src="/images/bullet-indigo.png" alt="IN" loading="lazy"></a> [[Indigo line]] was discontinued, the Brown line was extended back to [[Palma]] via [[GIA Terminal 1]], [[Lannex]] and [[Dawson River]]. It now runs between [[Olympia]] and Palma.
+
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Indigo_line" class="chip-link" title="Indigo line"><img class="chip-img" src="/images/bullet-indigo.png" alt="IN" loading="lazy"></a> [[Indigo line]] between Ashfield East and Palma (see [[Interlined lines]]).
+- '''Shared track''' with <a href="/wiki/Maroon_line" class="chip-link" title="Maroon line"><img class="chip-img" src="/images/bullet-maroon.png" alt="MR" loading="lazy"></a> [[Maroon line]] between Greenfield Union Terminal and Olympia.
 
 ## Rolling stock
 

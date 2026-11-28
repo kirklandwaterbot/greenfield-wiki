@@ -1,25 +1,31 @@
 ---
+categories: [Lines, Former lines]
 infobox:
+  title: "Indigo line"
+  logo: "bullet-indigo.png"
+  color: "#4B0082"
+  Status: "Discontinued (November 2026)"
   Operator: "[[Greenfield Transit Authority]]"
   Division: "GTA Commuter Rail"
+  Route: "[[Grand Central - 42 St]] – [[Palma]]"
   Rolling stock: "MNR M8"
 ---
-{{route}}
+The '''Indigo line''' (<a href="/wiki/Indigo_line" class="chip-link" title="Indigo line"><img class="chip-img" src="/images/bullet-indigo.png" alt="IN" loading="lazy"></a>) was a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) between [[Grand Central - 42 St]] and [[Palma]]. It was discontinued permanently in November 2026.
 
 ## History
 
-The line was first planned as the '''GTA Indigo Line''' (<img class="chip-img" src="/images/bullet-indigo.png" alt="IN" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 15 stations between Grand Central - 42 St and Palma.
+The line was first planned as the '''GTA Indigo Line''', a commuter rail line with 15 stations between Grand Central - 42 St and Palma. 8 Ave - 50 St was later renamed [[8 Av - 50th Street]].
 
-8 Ave - 50 St has since been renamed [[8 Av - 50th Street]].
+In November 2026 the GTA withdrew the Indigo line for good. Its two halves were taken over by neighbouring lines: the <a href="/wiki/Maroon_line" class="chip-link" title="Maroon line"><img class="chip-img" src="/images/bullet-maroon.png" alt="MR" loading="lazy"></a> [[Maroon line]] became a full loop through Grand Central - 42 St, and the <a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.png" alt="BR" loading="lazy"></a> [[Brown line]] was extended back to Palma via [[GIA Terminal 1]], [[Lannex]] and [[Dawson River]]. Its depot siding at Grand Central - 42 St was removed.
 
-## Operations
+## Former operations
 
-- '''Shared track''' with <a href="/wiki/Maroon_line" class="chip-link" title="Maroon line"><img class="chip-img" src="/images/bullet-maroon.png" alt="MR" loading="lazy"></a> [[Maroon line]] between Ashfield Park and Grand Central - 42 Street (see [[Interlined lines]]).
-- '''Shared track''' with <a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.png" alt="BR" loading="lazy"></a> [[Brown line]] between Ashfield East and Palma (see [[Interlined lines]]).
+- '''Shared track''' with <a href="/wiki/Maroon_line" class="chip-link" title="Maroon line"><img class="chip-img" src="/images/bullet-maroon.png" alt="MR" loading="lazy"></a> [[Maroon line]] between Ashfield Park and Grand Central - 42 Street.
+- '''Shared track''' with <a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.png" alt="BR" loading="lazy"></a> [[Brown line]] between Ashfield East and Palma.
 
 ## Rolling stock
 
-The line's trains are modelled on the '''MNR M8''' (see [[Transitica rolling stock]]).
+The line's trains were modelled on the '''MNR M8''' (see [[Transitica rolling stock]]).
 
 ![MNR M8](/images/Transitica_MNR_M8.jpg)
 
@@ -39,6 +45,6 @@ The M8 can draw power three ways: 750 V DC from third rail in New York, and 12.5
 
 ### In Transitica
 
-The Indigo line runs from third-rail territory onto overhead wires, so the GTA needed a train that could do both, and the only one on offer was Metro-North's M8, built for the New Haven Line into Connecticut. The GTA joined the Metro-North and Connecticut contract with Kawasaki in 2006; its cars were built at Yonkers and Lincoln and entered service in 2011, changing between third rail and overhead power on the move just as they do in New York.
+The Indigo line ran from third-rail territory onto overhead wires, so the GTA needed a train that could do both, and the only one on offer was Metro-North's M8, built for the New Haven Line into Connecticut. The GTA joined the Metro-North and Connecticut contract with Kawasaki in 2006; its cars were built at Yonkers and Lincoln and entered service in 2011, changing between third rail and overhead power on the move just as they do in New York.
 
 <p class="rs-source">Source: <a href="https://en.wikipedia.org/wiki/M8_(railcar)" rel="noopener">M8 (railcar)</a> on Wikipedia.</p>

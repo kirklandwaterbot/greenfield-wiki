@@ -12,6 +12,8 @@ The line was first planned as the '''GTA Green Line''' (<img class="chip-img" sr
 
 5 Avenue - 53 Street has since been renamed [[5 Av - 53rd St]]; Hall Street has since been renamed [[Hall Street - Greenfield Courthouse]].
 
+In November 2026 the Green and <a href="/wiki/Pink_line" class="chip-link" title="Pink line"><img class="chip-img" src="/images/bullet-pink.png" alt="PK" loading="lazy"></a> [[Pink line|Pink]] lines swapped their western branches at [[Gammapier]]. The Green line now runs from [[42 St - Bryant Park]] via [[47-50 Sts - Rockefeller Center]], and the Pink line took over the branch to [[Shmar Union Station]]. The Green line's express service, the Green Express, was replaced by the <a href="/wiki/Pink_Express_line" class="chip-link" title="Pink Express line"><img class="chip-img" src="/images/bullet-pink-express.png" alt="&lt;PK&gt;" loading="lazy"></a> [[Pink Express line]].
+
 ## Operations
 
 - '''Shared track''' with <a href="/wiki/Emerald_line" class="chip-link" title="Emerald line"><img class="chip-img" src="/images/bullet-emerald.png" alt="EM" loading="lazy"></a> [[Emerald line]] between Olympia and Ashfield East Park (see [[Interlined lines]]).

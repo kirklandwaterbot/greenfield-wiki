@@ -34,7 +34,7 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 <tr><td><a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.png" alt="BR" loading="lazy"></a> [[Brown line|Brown line]]</td><td>LIRR (Bombardier) M7</td><td>3</td><td>25.9 m (85 ft)</td><td>80 m (262.5 ft)</td></tr>
 <tr><td><a href="/wiki/Maroon_line" class="chip-link" title="Maroon line"><img class="chip-img" src="/images/bullet-maroon.png" alt="MR" loading="lazy"></a> [[Maroon line|Maroon line]]</td><td>MNR (Bombardier) M7A</td><td>3</td><td>25.9 m (85 ft)</td><td>80 m (262.5 ft)</td></tr>
 <tr><td><a href="/wiki/Silver_line" class="chip-link" title="Silver line"><img class="chip-img" src="/images/bullet-silver.png" alt="SL" loading="lazy"></a> [[Silver line|Silver line]]</td><td>LIRR M3</td><td>3</td><td>25.9 m (85 ft)</td><td>80 m (262.5 ft)</td></tr>
-<tr><td><a href="/wiki/Indigo_line" class="chip-link" title="Indigo line"><img class="chip-img" src="/images/bullet-indigo.png" alt="IN" loading="lazy"></a> [[Indigo line|Indigo line]]</td><td>MNR M8</td><td>3</td><td>25.9 m (85 ft)</td><td>80 m (262.5 ft)</td></tr>
+<tr><td><a href="/wiki/Indigo_line" class="chip-link" title="Indigo line"><img class="chip-img" src="/images/bullet-indigo.png" alt="IN" loading="lazy"></a> [[Indigo line|Indigo line]] (discontinued)</td><td>MNR M8</td><td>3</td><td>25.9 m (85 ft)</td><td>80 m (262.5 ft)</td></tr>
 <tr><td><a href="/wiki/Beta_%28%CE%B2%29_line" class="chip-link" title="Beta (β) line"><img class="chip-img" src="/images/bullet-beta.png" alt="β" loading="lazy"></a> [[Beta (β) line|Beta line]]</td><td>CTA 2600 Series</td><td>4</td><td>14.6 m (48 ft)</td><td>60 m (197 ft)</td></tr>
 <tr><td><a href="/wiki/Gamma_%28%CE%93%29_line" class="chip-link" title="Gamma (Γ) line"><img class="chip-img" src="/images/bullet-gamma.png" alt="Γ" loading="lazy"></a> [[Gamma (Γ) line|Gamma line]]</td><td>CTA 7000 Series</td><td>4</td><td>14.6 m (48 ft)</td><td>60 m (197 ft)</td></tr>
 <tr><td><a href="/wiki/Delta_%28%CE%B4%29_line" class="chip-link" title="Delta (δ) line"><img class="chip-img" src="/images/bullet-delta.png" alt="δ" loading="lazy"></a> [[Delta (δ) line|Delta line]]</td><td>CTA (Morrison-Knudsen) 3200 Series</td><td>4</td><td>14.6 m (48 ft)</td><td>60 m (197 ft)</td></tr>
@@ -404,7 +404,7 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ### MNR M8
 
-<a href="/wiki/Indigo_line" class="chip-link" title="Indigo line"><img class="chip-img" src="/images/bullet-indigo.png" alt="IN" loading="lazy"></a> [[Indigo line|Indigo line]]
+<a href="/wiki/Indigo_line" class="chip-link" title="Indigo line"><img class="chip-img" src="/images/bullet-indigo.png" alt="IN" loading="lazy"></a> [[Indigo line|Indigo line]] (discontinued in November 2026)
 
 ![MNR M8](/images/Transitica_MNR_M8.jpg)
 

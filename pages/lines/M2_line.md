@@ -11,6 +11,8 @@ The line was first planned as the '''MTM Mattupolis 2 Line''' (<img class="chip-
 
 Commercial - Highland has since been renamed [[Commerical - Highland]]; Southampton has since been renamed [[Southhampton]].
 
+In November 2026 the M2 line became a full loop, closed through [[Pacific Heights]] between [[South Mattupolis]] and [[West End - Mattupolis]]. Trains run round it in both directions from West End - Mattupolis, where they are kept at a new two-track yard, one track for each direction.
+
 ## Rolling stock
 
 The line's trains are modelled on the '''Vancouver Skytrain (Hyundai Rotem) EMU''' (see [[Transitica rolling stock]]).

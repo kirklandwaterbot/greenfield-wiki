@@ -11,6 +11,8 @@ The line was first planned as the '''SKMRC Upsilon Line''' (<img class="chip-img
 
 Sayama South (佐山南) has since been renamed [[Sayama-Minami]].
 
+In November 2026 the Upsilon line became a full loop, running directly between [[Kujiragawa]] (鯨川) and [[Tamayura]] (珠響). Trains run round it in both directions from Tamayura, where they are kept at a new two-track yard, one track for each direction.
+
 ## Rolling stock
 
 The line's trains are modelled on the '''JR East (Tokyu Car, Kawasaki) E531 Series''' (see [[Transitica rolling stock]]).
