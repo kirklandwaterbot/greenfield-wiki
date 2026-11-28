@@ -56,11 +56,11 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 <tr><td><a href="/wiki/Eta_line" class="chip-link" title="Eta line"><img class="chip-img" src="/images/bullet-eta.png" alt="η" loading="lazy"></a> [[Eta line|Eta line]]</td><td>JR East E233-8000 Series</td><td>5</td><td>20 m (65.6 ft)</td><td>105 m (344.5 ft)</td></tr>
 <tr><td><a href="/wiki/Psi_%28%CE%A8%29_line" class="chip-link" title="Psi (Ψ) line"><img class="chip-img" src="/images/bullet-psi.png" alt="Ψ" loading="lazy"></a> [[Psi (Ψ) line|Psi line]]</td><td>JR Central 315 Series</td><td>2</td><td>20.1 m (65.9 ft)</td><td>52 m (170.6 ft)</td></tr>
 <tr><td><a href="/wiki/Echo_%28EC%29_line" class="chip-link" title="Echo (EC) line"><img class="chip-img" src="/images/bullet-echo.png" alt="EC" loading="lazy"></a> [[Echo (EC) line|Echo line]]</td><td>MUNI Siemens S200</td><td>2</td><td>23 m (74 ft)</td><td>40 m (131.2 ft)</td></tr>
-<tr><td><a href="/wiki/Zulu_%28ZU%29_line" class="chip-link" title="Zulu (ZU) line"><img class="chip-img" src="/images/bullet-zulu.png" alt="ZU" loading="lazy"></a> [[Zulu (ZU) line|Zulu line]]</td><td>Seoul Metro 2000 Series (3rd generation)</td><td>9</td><td>19.5 m (64 ft)</td><td>172 m (564.3 ft)</td></tr>
+<tr><td><a href="/wiki/Yankee_%28YK%29_line" class="chip-link" title="Yankee (YK) line"><img class="chip-img" src="/images/bullet-yankee.png" alt="YK" loading="lazy"></a> [[Yankee (YK) line|Yankee line]]</td><td>Seoul Metro 2000 Series (3rd generation)</td><td>9</td><td>19.5 m (64 ft)</td><td>172 m (564.3 ft)</td></tr>
 <tr><td><a href="/wiki/Foxtrot_%28FX%29_line" class="chip-link" title="Foxtrot (FX) line"><img class="chip-img" src="/images/bullet-foxtrot.png" alt="FX" loading="lazy"></a> [[Foxtrot (FX) line|Foxtrot line]]</td><td>MBTA (CRRC) Red Line 1900-series</td><td>8</td><td>21.28 m (69.8 ft)</td><td>90.5 m (296.9 ft)</td></tr>
 <tr><td><a href="/wiki/Sierra_%28SR%29_line" class="chip-link" title="Sierra (SR) line"><img class="chip-img" src="/images/bullet-sierra.png" alt="SR" loading="lazy"></a> [[Sierra (SR) line|Sierra line]]</td><td>MBTA (Bombardier) Red Line 1800-series</td><td>16</td><td>21.18 m (69.5 ft)</td><td>181 m (593.8 ft)</td></tr>
 <tr><td><a href="/wiki/Tango_%28TG%29_line" class="chip-link" title="Tango (TG) line"><img class="chip-img" src="/images/bullet-tango.png" alt="TG" loading="lazy"></a> [[Tango (TG) line|Tango line]]</td><td>LA Metro (CRRC) HR4000</td><td>8</td><td>22.86 m (75 ft)</td><td>181 m (593.8 ft)</td></tr>
-<tr><td><a href="/wiki/Yankee_%28YK%29_line" class="chip-link" title="Yankee (YK) line"><img class="chip-img" src="/images/bullet-yankee.png" alt="YK" loading="lazy"></a> [[Yankee (YK) line|Yankee line]]</td><td>LA Metro (Hyundai Rotem) HR5000</td><td>8</td><td>22.86 m (75 ft)</td><td>181 m (593.8 ft)</td></tr>
+<tr><td>(planned Yankee line, not built)</td><td>LA Metro (Hyundai Rotem) HR5000</td><td>8</td><td>22.86 m (75 ft)</td><td>181 m (593.8 ft)</td></tr>
 <tr><td><a href="/wiki/Hydrogen_%28HY%29_line" class="chip-link" title="Hydrogen (HY) line"><img class="chip-img" src="/images/bullet-hydrogen.png" alt="HY" loading="lazy"></a> [[Hydrogen (HY) line|Hydrogen line]]</td><td>MBTA (CRRC) Orange Line 1400-series</td><td>6</td><td>20 m (65.6 ft)</td><td>121 m (397 ft)</td></tr>
 <tr><td><a href="/wiki/Helium_%28HE%29_line" class="chip-link" title="Helium (HE) line"><img class="chip-img" src="/images/bullet-helium.png" alt="HE" loading="lazy"></a> [[Helium (HE) line|Helium line]]</td><td>Kintetsu (Kinki Sharyo) 8A Series</td><td>6</td><td>20.72 m (68 ft)</td><td>125 m (410.1 ft)</td></tr>
 <tr><td><a href="/wiki/Lithium_%28LI%29_line" class="chip-link" title="Lithium (LI) line"><img class="chip-img" src="/images/bullet-lithium.png" alt="LI" loading="lazy"></a> [[Lithium (LI) line|Lithium line]]</td><td>JR West (Kawasaki) 323 Series</td><td>15</td><td>20 m (65.6 ft)</td><td>300 m (974.3 ft)</td></tr>
@@ -699,7 +699,7 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ### Seoul Metro 2000 Series (3rd generation)
 
-<a href="/wiki/Zulu_%28ZU%29_line" class="chip-link" title="Zulu (ZU) line"><img class="chip-img" src="/images/bullet-zulu.png" alt="ZU" loading="lazy"></a> [[Zulu (ZU) line|Zulu line]]
+<a href="/wiki/Yankee_%28YK%29_line" class="chip-link" title="Yankee (YK) line"><img class="chip-img" src="/images/bullet-yankee.png" alt="YK" loading="lazy"></a> [[Yankee (YK) line|Yankee line]]
 
 ![Seoul Metro 2000 Series (3rd generation)](/images/Transitica_Seoul_Metro_2000_Series_3rd_generation.jpg)
 

@@ -9,11 +9,14 @@ infobox:
 
 The line was first planned as the '''MARTA Sierra Line''' (<img class="chip-img" src="/images/bullet-sierra.png" alt="SR" loading="lazy">), a subway line of the [[Metropolitan Atlanta Rapid Transit Authority]] with 19 stations between North Springs and Hartsfield- Jackson Atlanta International Airport ✈.
 
-College Park has since been renamed [[College Point]].
-
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Foxtrot_%28FX%29_line" class="chip-link" title="Foxtrot (FX) line"><img class="chip-img" src="/images/bullet-foxtrot.png" alt="FX" loading="lazy"></a> [[Foxtrot (FX) line]] between Lindbergh Center and Hartsfield-Jackson Atlanta International Airport (see [[Interlined lines]]).
+The Sierra line runs between [[North Springs]] and [[Bankhead]]. Since November 2026 it has its own tracks and platforms through central Atlanta (Lindbergh Center platforms 3 and 4, North Avenue 3 and 4, Five Points 5 and 6, Ashby 3 and 4) and no longer shares track with the Foxtrot line.
+
+- '''Express''' between [[Lindbergh Center]] and [[Five Points]], next to the local <a href="/wiki/Foxtrot_%28FX%29_line" class="chip-link" title="Foxtrot (FX) line"><img class="chip-img" src="/images/bullet-foxtrot.png" alt="FX" loading="lazy"></a> [[Foxtrot (FX) line]]. Its only stop on the way is [[North Avenue]]: it skips [[Arts Center]] and [[Midtown - Atlanta]] between Lindbergh Center and North Avenue, and [[Civic Center]] and [[Peachtree Center]] between North Avenue and Five Points.
+- '''Express''' between [[Five Points]] and [[Ashby]], next to the local <a href="/wiki/Tango_%28TG%29_line" class="chip-link" title="Tango (TG) line"><img class="chip-img" src="/images/bullet-tango.png" alt="TG" loading="lazy"></a> [[Tango (TG) line]], skipping [[GWCC/CNN Center]] and [[Vine City]].
+
+See [[Express and local sections]].
 
 ## Rolling stock
 

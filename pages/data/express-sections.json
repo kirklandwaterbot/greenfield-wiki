@@ -1,4 +1,6 @@
 [
   {"line": "Hydrogen (HY) line", "local": "Phi (Φ) line", "from": "Sayama-Minami", "to": "Boston South Station"},
-  {"line": "Blue line", "local": "Orange line", "from": "Tranton Union Terminal", "to": "Kalvin Hills"}
+  {"line": "Blue line", "local": "Orange line", "from": "Tranton Union Terminal", "to": "Kalvin Hills"},
+  {"line": "Sierra (SR) line", "local": "Foxtrot (FX) line", "from": "Lindbergh Center", "to": "Five Points"},
+  {"line": "Sierra (SR) line", "local": "Tango (TG) line", "from": "Five Points", "to": "Ashby"}
 ]

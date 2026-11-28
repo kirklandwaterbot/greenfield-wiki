@@ -15,7 +15,7 @@ Depots with yard tracks of their own (sidings that are not just a line's single 
 <tr><td>palma</td><td>10</td><td><a href="/wiki/Yellow_line" class="chip-link" title="Yellow line"><img class="chip-img" src="/images/bullet-yellow.png" alt="YL" loading="lazy"></a> <a href="/wiki/Purple_line" class="chip-link" title="Purple line"><img class="chip-img" src="/images/bullet-purple.png" alt="PR" loading="lazy"></a></td><td>[[Sonora River]] (219 blocks)</td></tr>
 <tr><td>blue depot 1</td><td>9</td><td><a href="/wiki/Blue_line" class="chip-link" title="Blue line"><img class="chip-img" src="/images/bullet-blue.png" alt="BL" loading="lazy"></a></td><td>[[Northern Mineopolis]] (55 blocks)</td></tr>
 <tr><td>lambda siding 1</td><td>8</td><td><a href="/wiki/Lambda_%28%CE%BB%29_line" class="chip-link" title="Lambda (λ) line"><img class="chip-img" src="/images/bullet-lambda.png" alt="λ" loading="lazy"></a></td><td>[[Industry]] (218 blocks)</td></tr>
-<tr><td>Zulu Yard</td><td>7</td><td><a href="/wiki/Zulu_%28ZU%29_line" class="chip-link" title="Zulu (ZU) line"><img class="chip-img" src="/images/bullet-zulu.png" alt="ZU" loading="lazy"></a></td><td>[[Rowan & Monroe]] (230 blocks)</td></tr>
+<tr><td>Yankee Yard</td><td>7</td><td><a href="/wiki/Yankee_%28YK%29_line" class="chip-link" title="Yankee (YK) line"><img class="chip-img" src="/images/bullet-yankee.png" alt="YK" loading="lazy"></a></td><td>[[Rowan & Monroe]] (230 blocks)</td></tr>
 <tr><td>western yard</td><td>5</td><td>—</td><td>[[Western Mineopolis]] (20 blocks)</td></tr>
 <tr><td>orange siding 2</td><td>4</td><td><a href="/wiki/Orange_line" class="chip-link" title="Orange line"><img class="chip-img" src="/images/bullet-orange.png" alt="OR" loading="lazy"></a></td><td>[[Northwestern Mineopolis]] (67 blocks)</td></tr>
 <tr><td>blue depot 2</td><td>3</td><td><a href="/wiki/Blue_line" class="chip-link" title="Blue line"><img class="chip-img" src="/images/bullet-blue.png" alt="BL" loading="lazy"></a></td><td>[[Northern Mineopolis]] (29 blocks)</td></tr>
@@ -104,10 +104,9 @@ Most lines are run from a single depot siding of their own, near one end of the 
 <tr><td><a href="/wiki/Upsilon_%28%CF%85%29_line" class="chip-link" title="Upsilon (υ) line"><img class="chip-img" src="/images/bullet-upsilon.png" alt="υ" loading="lazy"></a> [[Upsilon (υ) line]]</td><td>[[Tamayura]] (1 blocks; one track each way)</td></tr>
 <tr><td><a href="/wiki/Vanadium_%28VD%29_line" class="chip-link" title="Vanadium (VD) line"><img class="chip-img" src="/images/bullet-vanadium.png" alt="VD" loading="lazy"></a> [[Vanadium (VD) line]]</td><td>[[Seogyeong West]] (453 blocks)</td></tr>
 <tr><td><a href="/wiki/Xi_%28%CE%9E%29_line" class="chip-link" title="Xi (Ξ) line"><img class="chip-img" src="/images/bullet-xi.png" alt="Ξ" loading="lazy"></a> [[Xi (Ξ) line]]</td><td>[[Farncombe]] (59 blocks)</td></tr>
-<tr><td><a href="/wiki/Yankee_%28YK%29_line" class="chip-link" title="Yankee (YK) line"><img class="chip-img" src="/images/bullet-yankee.png" alt="YK" loading="lazy"></a> [[Yankee (YK) line]]</td><td>[[Takoma]] (50 blocks)</td></tr>
 <tr><td><a href="/wiki/Yellow_line" class="chip-link" title="Yellow line"><img class="chip-img" src="/images/bullet-yellow.png" alt="YL" loading="lazy"></a> [[Yellow line]]</td><td>[[World Trade Center]] (160 blocks)</td></tr>
 <tr><td><a href="/wiki/Zeta_%28%CE%B6%29_line" class="chip-link" title="Zeta (ζ) line"><img class="chip-img" src="/images/bullet-zeta.png" alt="ζ" loading="lazy"></a> [[Zeta (ζ) line]]</td><td>[[Western Mineopolis]] (4 blocks)</td></tr>
-<tr><td><a href="/wiki/Zulu_%28ZU%29_line" class="chip-link" title="Zulu (ZU) line"><img class="chip-img" src="/images/bullet-zulu.png" alt="ZU" loading="lazy"></a> [[Zulu (ZU) line]]</td><td>[[Shmar Union Station]] (37 blocks)</td></tr>
+<tr><td><a href="/wiki/Yankee_%28YK%29_line" class="chip-link" title="Yankee (YK) line"><img class="chip-img" src="/images/bullet-yankee.png" alt="YK" loading="lazy"></a> [[Yankee (YK) line]]</td><td>[[Shmar Union Station]] (37 blocks)</td></tr>
 </table>
 
 ''Taken from the world's railway data as last uploaded to this wiki.''

@@ -38,6 +38,15 @@ Runs express between [[Kalvin Hills]] and [[Tranton Union Terminal]], skipping 2
 - between [[Thomas Collins International Airport]] and [[Catskill City]]: [[East City]], [[Hickey Beach]], [[Canary Town]], [[Redding]], [[Vanderbilt]], [[Tranton North East]], [[Portland Docks]], [[Portland]], [[Hogwards Upper]], [[Dykewood]], [[Hickey Garden]], [[Bridge View]], [[Downtown North]], [[Upper Town]]
 - between [[Lexington Triangle]] and [[Tranton Union Terminal]]: [[Exeter & Downtown]], [[Dunham Mile-Luton Village East]], [[Hedgebury-Luton Village West]], [[Chevron Field West]], [[Old Stanley]], [[Stalham]], [[Oxstead]], [[Kingham]]
 
+### <a href="/wiki/Sierra_%28SR%29_line" class="chip-link" title="Sierra (SR) line"><img class="chip-img" src="/images/bullet-sierra.png" alt="SR" loading="lazy"></a> [[Sierra (SR) line]]
+
+Runs express through central Atlanta on its own tracks, with platforms of its own at every station it shares:
+
+- between [[Lindbergh Center]] and [[Five Points]], skipping 4 stations served by the <a href="/wiki/Foxtrot_%28FX%29_line" class="chip-link" title="Foxtrot (FX) line"><img class="chip-img" src="/images/bullet-foxtrot.png" alt="FX" loading="lazy"></a> [[Foxtrot (FX) line]], with one stop on the way at [[North Avenue]]:
+  - between [[Lindbergh Center]] and [[North Avenue]]: [[Arts Center]], [[Midtown - Atlanta]]
+  - between [[North Avenue]] and [[Five Points]]: [[Civic Center]], [[Peachtree Center]]
+- between [[Five Points]] and [[Ashby]], skipping 2 stations served by the <a href="/wiki/Tango_%28TG%29_line" class="chip-link" title="Tango (TG) line"><img class="chip-img" src="/images/bullet-tango.png" alt="TG" loading="lazy"></a> [[Tango (TG) line]]: [[GWCC/CNN Center]], [[Vine City]]
+
 
 ## See also
 

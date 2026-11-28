@@ -12,7 +12,11 @@ The line was first planned as the '''MARTA Tango Line''' (<img class="chip-img" 
 
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Yankee_%28YK%29_line" class="chip-link" title="Yankee (YK) line"><img class="chip-img" src="/images/bullet-yankee.png" alt="YK" loading="lazy"></a> [[Yankee (YK) line]] between Ashby and Takoma (see [[Interlined lines]]).
+The Tango line runs between [[Takoma]] and [[Hamilton E. Holmes]]. At Takoma it uses platforms 3 and 4, rebuilt in November 2026.
+
+- '''Local''' between [[Five Points]] and [[Ashby]], stopping at [[GWCC/CNN Center]] and [[Vine City]], while the <a href="/wiki/Sierra_%28SR%29_line" class="chip-link" title="Sierra (SR) line"><img class="chip-img" src="/images/bullet-sierra.png" alt="SR" loading="lazy"></a> [[Sierra (SR) line]] runs express on its own tracks. Tango uses platforms 3 and 4 at Five Points.
+
+See [[Express and local sections]].
 
 ## Rolling stock
 

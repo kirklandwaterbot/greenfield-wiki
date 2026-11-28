@@ -14,7 +14,7 @@ See [[Transit agencies]] for every agency.
 ## Shmar Outer (commuter rail)
 
 <table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations</th><th>Route</th></tr>
-<tr><td><a href="/wiki/Zulu_%28ZU%29_line" class="chip-link" title="Zulu (ZU) line"><img class="chip-img big" src="/images/bullet-zulu.png" alt="ZU" loading="lazy"></a></td><td>[[Zulu (ZU) line]]</td><td>Commuter rail</td><td>16</td><td>[[Shmar Union Station]] – [[Seogyeong]]</td></tr>
+<tr><td><a href="/wiki/Yankee_%28YK%29_line" class="chip-link" title="Yankee (YK) line"><img class="chip-img big" src="/images/bullet-yankee.png" alt="YK" loading="lazy"></a></td><td>[[Yankee (YK) line]]</td><td>Commuter rail</td><td>16</td><td>[[Shmar Union Station]] – [[Seogyeong]]</td></tr>
 </table>
 
 ## Shmar Inner (light rail)
