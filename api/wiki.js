@@ -35,15 +35,30 @@ const TRACK_MAX_BYTES = 4 * 1024 * 1024;
 let trackCache = {sha: null, gz: null, data: null};
 function getTrackData(snapshot) {
 	const gz = snapshot.files.get(TRACK_FILE);
-	if (!gz) return {gz: null, data: null};
-	if (trackCache.gz !== gz) {
+	if (!gz) return {gz: null, data: null, served: null};
+	const renames = snapshot.files.get("pages/data/line-renames.json");
+	if (trackCache.gz !== gz || trackCache.renames !== renames) {
 		let data = null;
 		try {
 			data = JSON.parse(zlib.gunzipSync(gz).toString("utf8"));
 		} catch (e) {
 			console.error("track map data unreadable", e);
 		}
-		trackCache = {gz, data};
+		try {
+			if (data && renames) W.applyLineRenames(data, JSON.parse(renames.toString("utf8")));
+		} catch (e) {
+			console.error("line renames unreadable", e);
+		}
+		// what the track map page downloads: the uploaded file, or the same data with the renames applied
+		let served = gz;
+		if (data && renames) {
+			try {
+				served = zlib.gzipSync(JSON.stringify(data));
+			} catch (e) {
+				served = gz;
+			}
+		}
+		trackCache = {gz, renames, data, served};
 	}
 	return trackCache;
 }
@@ -141,8 +156,9 @@ let mapCache = {at: 0, dims: [], key: "none"};
 async function getMapData(snapshot) {
 	const track = getTrackData(snapshot);
 	if (track.data && Array.isArray(track.data.dims) && track.data.dims.some(d => d.stationsAndRoutes)) {
-		if (mapCache.key !== "game:" + track.data.hash) {
-			mapCache = {at: Date.now(), key: "game:" + track.data.hash, dims: track.data.dims.filter(d => d.stationsAndRoutes).map(d => ({index: d.index, data: d.stationsAndRoutes, accessible: d.accessible, tracks: d.tracks, trackLines: d.lines, freeTrack: d.freeTrack}))};
+		const gameKey = "game:" + track.data.hash + (track.renames ? ":" + crypto.createHash("sha1").update(track.renames).digest("hex") : "");
+		if (mapCache.key !== gameKey) {
+			mapCache = {at: Date.now(), key: gameKey, dims: track.data.dims.filter(d => d.stationsAndRoutes).map(d => ({index: d.index, data: d.stationsAndRoutes, accessible: d.accessible, tracks: d.tracks, trackLines: d.lines, freeTrack: d.freeTrack}))};
 		}
 		return mapCache;
 	}
@@ -657,7 +673,7 @@ module.exports = async (req, res) => {
 		}
 		if (req.query.special === "trackmap") {
 			const snapshot = await store.getSnapshot();
-			const {gz} = getTrackData(snapshot);
+			const {served: gz} = getTrackData(snapshot);
 			if (!gz) return sendJson(res, 404, {error: "No track map yet. Close the world in Minecraft to publish it."});
 			const etag = `"${crypto.createHash("sha1").update(gz).digest("hex")}"`;
 			if (req.headers["if-none-match"] === etag) {

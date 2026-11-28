@@ -703,7 +703,7 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![Seoul Metro 2000 Series (3rd generation)](/images/Transitica_Seoul_Metro_2000_Series_3rd_generation.jpg)
 
-<p class="rs-summary">Seoul Subway Line 2, the city's circular line, has been re-equipped since 2005 with VVVF-controlled 2000-series trains, bought in five batches. Rotem (later Hyundai Rotem) built the first in 2005 and a large second batch in 2007–2008. <a href="/wiki/Zulu_(ZU)_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">Seoul Subway Line 2, the city's circular line, has been re-equipped since 2005 with VVVF-controlled 2000-series trains, bought in five batches. Rotem (later Hyundai Rotem) built the first in 2005 and a large second batch in 2007–2008. <a href="/wiki/Yankee_(YK)_line#Rolling_stock">Read more on the line's page.</a></p>
 
 - Cars: 9
 - Car Length: 19.5 m (64 ft)
@@ -747,11 +747,11 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ### LA Metro (Hyundai Rotem) HR5000
 
-<a href="/wiki/Yankee_%28YK%29_line" class="chip-link" title="Yankee (YK) line"><img class="chip-img" src="/images/bullet-yankee.png" alt="YK" loading="lazy"></a> [[Yankee (YK) line|Yankee line]]
+Planned for the MARTA Yankee line, which was never built. (Since November 2026 the Yankee name belongs to the former Zulu line, which runs Seoul Metro 2000 Series trains.)
 
 ![LA Metro (Hyundai Rotem) HR5000](/images/Transitica_LA_Metro_Hyundai_Rotem_HR5000.jpg)
 
-<p class="rs-summary">The HR5000 is LA Metro's next order of subway cars, from Hyundai Rotem, placed after Metro decided not to buy more HR4000s from CRRC. It covers 182 cars with options for 50 more: 74 will replace the second batch of Breda A650 cars, 108 will serve the D Line subway extension to Westwood (phases 2 and 3), and the options are meant for future subway lines. <a href="/wiki/Yankee_(YK)_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">The HR5000 is LA Metro's next order of subway cars, from Hyundai Rotem, placed after Metro decided not to buy more HR4000s from CRRC. It covers 182 cars with options for 50 more: 74 will replace the second batch of Breda A650 cars, 108 will serve the D Line subway extension to Westwood (phases 2 and 3), and the options are meant for future subway lines.</p>
 
 - Cars: 8
 - Car Length: 22.86 m (75 ft)
