@@ -11,6 +11,23 @@ The '''Greenfield Transit Authority''' ('''GTA''') is a transit agency in [[Tran
 
 See [[Transit agencies]] for every agency.
 
+## History
+
+The GTA grew out of Greenfield's first subway, a short line dug by cut-and-cover under the narrow streets of Downtown. As the city spread out into its suburbs, new lines were added one at a time and threaded above, below and across the old ones, until the core stations became the stacked interchanges they are today: [[Greenfield Union Terminal]] has four levels of platforms and [[Olympia]] six. The commuter rail lines were brought into the same authority so that a single ticket, and a single timetable, would cover the whole metropolitan area.
+
+## Why three-car trains
+
+Every GTA train is three cars long. The subway lines run three-car sets of New York designs on 60 m (197 ft) platforms, and the commuter rail lines run three-car sets of Long Island Rail Road and Metro-North designs on 80 m (262.5 ft) platforms. There are several reasons:
+
+- '''Short platforms in a crowded core.''' The first stations were built for 60 m trains, squeezed between the foundations of Downtown's buildings. Every later line had to meet them at the big interchanges, so it was built to the same length. Lengthening the platforms now would mean rebuilding the busiest stations in the city, with lines running above and below each one.
+- '''Frequency instead of length.''' Greenfield is a sprawling city, and trips are spread across many lines and stations instead of being funnelled into a few trunk routes. So the GTA runs short trains very often. Riders hardly wait, and changing between the many lines in the core is quick.
+- '''Cars bought on New York's orders.''' The GTA has no train works of its own. It adds its cars to the New York MTA's own orders (R143, R160, R179, R188, R211 and others), and the LIRR's and Metro-North's for commuter rail, built as three-car units sized for its platforms. Buying off another city's contract keeps costs down, the same way [[Metropolitan Atlanta Rapid Transit Authority|MARTA]] orders its cars on Boston's and Los Angeles's contracts.
+- '''Commuter rail shares the downtown terminals.''' The commuter lines stop at the big downtown terminals alongside the subway, such as Greenfield Union Terminal, [[Olympia]], [[Tranton Union Terminal]] and [[Grand Central - 42 St]], where there is only room for 80 m platforms. They run more like a city rail service, with frequent short trains, than an outer-suburban railway with a few long ones.
+
+The cost is crowding at rush hour. Planners have looked at four-car trains for the busiest lines, but that would mean rebuilding the core stations, so for now the GTA adds trains instead of cars.
+
+See [[Transitica rolling stock]] for each line's train.
+
 ## GTA Subway
 
 <table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations</th><th>Route</th></tr>
