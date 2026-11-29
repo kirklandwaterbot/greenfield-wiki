@@ -8,7 +8,11 @@ infobox:
 ---
 '''19th Century City''' is a place in [[Transitica]].
 
-West of Sayama Prefecture. A 19th century themed European city with a mix of Portuguese, German, French, and Italian people living in this city. The French are the most dominant especially in this city so French is almost necessary when coming here.
+West of Sayama Prefecture. A European city in the style of the 19th century, home to Portuguese, German, French and Italian communities. The French are the largest group, so visitors will find French almost essential.
+
+## History
+
+The city grew in the 1800s as a free port where emigrants from Portugal, Germany, France and Italy settled in quarters of their own, which is why its streets and stations carry names from Paris, Berlin and Lisbon, such as [[Gare du Nord]] and [[Tour Eiffel]]. A preservation law later froze the city's 19th-century look: new buildings must match the period, and nothing may be demolished to make way for traffic. For that reason [[XIXth Century City Transit]] bored its subway as deep tubes far below the streets, the Deep Tube Lines, and runs its commuter trains on shallow Sub-Surface Lines that follow the old railway cuttings.
 
 ## Transit services
 

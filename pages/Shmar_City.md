@@ -8,7 +8,11 @@ infobox:
 ---
 '''Shmar City''' is a place in [[Transitica]].
 
-West of New Insta City. A city based on Chicago and similar Midwestern cities. The city is very reminiscent of Chicago architecture and urban planning.
+West of New Insta City. A city based on Chicago and similar Midwestern cities. The city is very reminiscent of Chicago architecture and urban planning. Its landmarks include the Capitol Building, [[Shmar Union Station]], a theatre, a fire station, Century Park and other parks, a food truck lot, a museum, a mall, a grocery store, a skate park, a small harbor and a train yard.
+
+## History
+
+Shmar grew as a lakefront trading city in the Midwest, and its builders copied Chicago's grid, its skyscrapers and its railway terminals. The Capitol Building marks the city centre, and [[Shmar Union Station]] gathers its trains. [[ShmarLink]] runs the city's light rail and the <a href="/wiki/Yankee_%28YK%29_line" class="chip-link" title="Yankee (YK) line"><img class="chip-img" src="/images/bullet-yankee.png" alt="YK" loading="lazy"></a> [[Yankee (YK) line]], which runs south through [[Washington DC]] to [[Seogyeong]]; MATRA's <a href="/wiki/Foxtrot_%28FX%29_line" class="chip-link" title="Foxtrot (FX) line"><img class="chip-img" src="/images/bullet-foxtrot.png" alt="FX" loading="lazy"></a> [[Foxtrot (FX) line]] comes up from [[Atlanta]] to [[Shmar Beach]].
 
 ## Transit services
 

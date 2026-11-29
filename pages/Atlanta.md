@@ -7,7 +7,11 @@ infobox:
 ---
 '''Atlanta''' is a place in [[Transitica]].
 
-West of Shmar. Similar to real life counterpart.
+West of Shmar. Similar to its real-life counterpart.
+
+## History
+
+Atlanta began as a railway terminus where lines from the coast met lines from the interior, and it grew into the main rail junction of Transitica's southeast. Its subway came late: the [[Metropolitan Atlanta Transit and Rail Authority]] (MATRA) was set up to build one quickly and cheaply, so it borrowed Boston's and Los Angeles's standards instead of designing its own. Today its three lines meet at [[Five Points]], the centre of the city.
 
 ## Transit services
 

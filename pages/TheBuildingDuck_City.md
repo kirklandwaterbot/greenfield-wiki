@@ -10,6 +10,10 @@ infobox:
 
 West of Mineopolis. A small city whose mayor is a big fan of ducks.
 
+## History
+
+The city is named after its founding mayor, known to everyone as "the Building Duck" for the number of buildings he put up and for his love of ducks. Ducks appear on the city's crest, its street signs and one of its stations, [[Duckville]]. Its railway, [[TBDC Railways]], is built to Washington Metro standards and runs to the airport at [[MIA Terminal 3]] and the [[TBDC Cruise Terminal]].
+
 ## Transit services
 
 - Total Services (6)

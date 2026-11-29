@@ -14,9 +14,13 @@ The Downtown area is mostly based from American architecture however, the suburb
 
 The city and towns have different eras in different areas. Older eras are in the city centre and the buildings get more modern as the city goes out. In Mineopolis, there are 6 metro lines which have different eras in relation to the era and the area they are in.
 
-There are commuter rail lines that take you from Downtown Mineopolis into the suburbs and outside the city including to Ravenstone, Atomster.
+There are commuter rail lines that take you from Downtown Mineopolis into the suburbs and outside the city including Ravenstone and Atomster.
 
-Commuter  lines also connect the Airport into Downtown Mineopolis. The Roads have 5 wide lanes and some roads have bus lanes and also bus stops. Just outside Mineopolis, there is a large International Airport. It is complete with 3 Passenger Terminals and 1 Cargo Terminal.
+Commuter lines also connect the Airport into Downtown Mineopolis. The roads have five wide lanes and some roads have bus lanes and also bus stops. Just outside Mineopolis, there is a large International Airport. It is complete with 3 Passenger Terminals and 1 Cargo Terminal.
+
+## History
+
+Mineopolis began as a mining town, which gave it its name, and its oldest buildings stand in the city centre where the first mines were dug. As it grew outward, each new ring of the city was built in the style of its time, so the buildings get more modern the further you travel from Downtown. American settlers built the Downtown and British settlers the suburbs, which is why the city mixes the two. Its metro lines were built in the same way, one era at a time, and are run with the commuter lines by [[Mineopolis Transport]] (MINEOT).
 
 ## Transit services
 

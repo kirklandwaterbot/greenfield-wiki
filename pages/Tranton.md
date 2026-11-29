@@ -13,6 +13,8 @@ A bustling metropolis located northwest of Greenfield, often compared to New Yor
 
 Tranton was founded in 1683 by English colonists. Thanks to its location on the Atlantic Ocean and its access to major waterways, the city quickly grew into an important trading hub.
 
+The city is mostly based on New York and Chicago, but most of its buildings are its own. It is famous for its architecture and skyscrapers, especially the old art deco ones: in the 1920s Tranton took part in the great skyscraper race, but New York won with the Empire State Building.
+
 During the Industrial Revolution, Tranton became a center of manufacturing and industry, with factories producing everything from textiles to machinery. This period of growth and prosperity was accompanied by an influx of immigrants from all over the world, who helped to make Tranton one of the most diverse cities in the country.
 
 In the 20th century, Tranton continued to thrive, with the development of its financial and business sectors. Today, the city is home to numerous Fortune 500 companies, as well as major financial institutions like the Tranton Stock Exchange.

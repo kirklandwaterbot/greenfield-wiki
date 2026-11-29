@@ -6,21 +6,24 @@ infobox:
 ---
 '''Portville''' is a place in [[Transitica]].
 
-Portville is a small, but detailed city map with working cars, buses and trains The city is close to the sea with a big coral reef and small tropical islands and has over 50 various buildings. Most of them are furnished.
+Portville is a small but detailed city with working cars, buses and trains. The city is close to the sea, with a big coral reef and small tropical islands, and has over 50 buildings, most of them furnished.
 
-Enable the traffic system and let unique vehicles drive through the city or buy and drive your own car. Take the train and travel to the theme park or Birchwood, a cozy village next to the city. There are different jobs, such as farmer or bus driver to earn emeralds and many various shops, where you can buy food stuff, tools and other items.
+The city's traffic system sends its own vehicles through the streets, and residents can buy and drive their own cars. Trains run to the theme park and to Birchwood, a cozy village next to the city. Residents earn emeralds in jobs such as farmer, truck driver or bus driver, and spend them in the city's shops on food, tools and other goods.
 
-FEATURES:
+### Features
 
-- Working cars, busses and traffic lights
+- Working cars, buses and traffic lights
 - Detailed animations
 - Working trains and train stations
-- An own resourcepack with custom vehicle models
-- Economy and jobs (farmer, truck driver,...)
+- Its own vehicle models
+- Economy and jobs (farmer, truck driver and more)
 - Bars, restaurants and shops
-- Theme Park and minigames
+- A theme park and minigames
 - Dangerous thunderstorms
-- and much more...
+
+## History
+
+Portville began as a fishing port, sheltered from the open sea by its coral reef. The railway turned it into a resort: the line to Birchwood brought day-trippers, and the theme park was built at the end of it. The town hall still keeps a settings book in which the city's rules, from its traffic to its weather, are written down.
 
 ## See also
 

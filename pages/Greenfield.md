@@ -13,6 +13,10 @@ infobox:
 
 Capital and largest city of Transitica, heavily inspired by Los Angeles. Located in the northeast region of Transitica. What you will find in Greenfield are the same buildings you would find in a real life city on the west coast. There is a Downtown which has many large skyscrapers, rich suburbs, poor decaying ghettos, and industrial areas, as well as a vast network of roads, interstates, and railways. Greenfield has one prestigious university: Franklin University or FranklinU for short. Reputation is similar like an Ivy League university so much that almost everyone in Transitica knows about it. Their most popular majors are transit-related majors such as urban planning or transportation engineering.
 
+## History
+
+Greenfield began as a farming town among green fields and orchards, which gave it its name. The railway turned it into a city, and it grew outward into its suburbs much as Los Angeles did, until it became Transitica's capital. Its first subway was a short cut-and-cover line under Downtown; the [[Greenfield Transit Authority]] grew from it, adding lines one at a time and bringing the commuter railways into the same authority.
+
 ## Counties
 
 Greenfield is split into seven counties. Each county is also one [[Fares|fare zone]].

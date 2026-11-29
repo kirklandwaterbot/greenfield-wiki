@@ -6,7 +6,11 @@ infobox:
 ---
 '''New Insta City''' is a place in [[Transitica]].
 
-West of Midtown Manhattan. There are a some buildings from shows and games like: Breaking Bad, Money Heist, The Walking Dead, Jericho, and GTA V.
+West of Midtown Manhattan. It has buildings from shows and games such as Breaking Bad, Money Heist, The Walking Dead, Jericho and GTA V.
+
+## History
+
+New Insta City is a studio town. Film and game studios built their sets here because land was cheap and the weather reliable, and when productions finished, the sets were left standing. Over time people moved into them, and the city grew up around the old backlots. Visitors come to walk through buildings they know from the screen. The <a href="/wiki/Green_line" class="chip-link" title="Green line"><img class="chip-img" src="/images/bullet-green.png" alt="GR" loading="lazy"></a> [[Green line]] and <a href="/wiki/Emerald_line" class="chip-link" title="Emerald line"><img class="chip-img" src="/images/bullet-emerald.png" alt="EM" loading="lazy"></a> [[Emerald line]] of the [[Greenfield Transit Authority]] bring them in.
 
 ## Transit services
 

@@ -7,7 +7,11 @@ infobox:
 ---
 '''Midtown Manhattan''' is a place in [[Transitica]].
 
-A short section of midtown Manhattan, New York State from real life. Located west of Greenfield. Includes Times Square and Grand Central.
+A short section of Midtown Manhattan, New York, as in real life. Located west of Greenfield. Includes Times Square and Grand Central.
+
+## History
+
+Midtown is Transitica's piece of New York City, and it keeps close ties with it: when New York retired its R110B subway cars, they came to the [[Greenfield Transit Authority]] and now run on the <a href="/wiki/Blue_line" class="chip-link" title="Blue line"><img class="chip-img" src="/images/bullet-blue.png" alt="BL" loading="lazy"></a> [[Blue line]], which calls at [[42nd Street - PABT]] and [[8 Av - 50th Street]]. Six GTA lines serve Midtown, making it one of the busiest districts outside [[Greenfield]] itself.
 
 ## Transit services
 

@@ -6,7 +6,11 @@ infobox:
 ---
 '''Washington DC''' is a place in [[Transitica]].
 
-South of Shmar. Similar to real life counterpart.
+South of Shmar. Similar to its real-life counterpart.
+
+## History
+
+Washington is Transitica's federal city, laid out around wide avenues and monuments like its real-life counterpart. It never built a metro of its own, and gets its trains from its neighbours instead (see below).
 
 ## Transit services
 

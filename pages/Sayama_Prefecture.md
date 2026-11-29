@@ -11,6 +11,10 @@ infobox:
 
 Southeast of Greenfield. A city inspired by multiple Japanese cities, but not any city in particular.
 
+## History
+
+The prefecture's railways began as three private companies: the Sayama Railway, the Kyōkei Electric Railway and the Matsuhama Line. They merged into the [[Sayama, Kyokei and Matsuhama Railway Company]] (SKMRC), whose name still lists all three. Today it runs commuter, subway and light rail lines from [[Sayama]], including the <a href="/wiki/Tau_%28%CF%84%29_line" class="chip-link" title="Tau (τ) line"><img class="chip-img" src="/images/bullet-tau.png" alt="τ" loading="lazy"></a> [[Tau (τ) line]] to [[Matsuhama]] and the long <a href="/wiki/Phi_%28%CE%A6%29_line" class="chip-link" title="Phi (Φ) line"><img class="chip-img" src="/images/bullet-phi.png" alt="Φ" loading="lazy"></a> [[Phi (Φ) line]] between [[19th Century City]] and [[Boston]].
+
 ## Transit services
 
 - Total Services (7)

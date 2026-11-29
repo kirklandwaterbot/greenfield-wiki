@@ -111,7 +111,7 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![MTA R110B](/images/Transitica_MTA_R110B.jpg)
 
-<p class="rs-summary">The R110B was the B Division's New Technology Test Train, ordered from Bombardier in December 1989 alongside the A Division's R110A. Bombardier built nine cars, three three-car sets, at La Pocatière, Quebec, in 1992. In Transitica all nine, even fire-wrecked car 3006, were sold to the GTA when New York retired them, joining the GTA's own set on the Blue line. <a href="/wiki/Blue_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">The R110B was the B Division's New Technology Test Train, ordered from Bombardier in December 1989 alongside the A Division's R110A. Bombardier built nine cars, three three-car sets, at La Pocatière, Quebec, in 1992. When New York retired them in 2002, all nine, even fire-wrecked car 3006, were sold to the GTA, joining its own set on the Blue line, and in 2004 the GTA ordered two more three-car sets from Bombardier as spares, for eighteen cars in all. <a href="/wiki/Blue_line#Rolling_stock">Read more on the line's page.</a></p>
 
 - Cars: 3
 - Car Length: 20.42 (67 ft)

@@ -8,7 +8,11 @@ infobox:
 ---
 '''Boston''' is a place in [[Transitica]].
 
-South of Sayama Prefecture. Similar to real life counterpart.
+South of Sayama Prefecture. Similar to its real-life counterpart.
+
+## History
+
+Transitica's Boston follows the real city around its harbour, and many of its stations share real Boston names, such as [[Boston South Station]], [[Wonderland]] and [[Bowdoin]]. Its trains are run by the [[Massachusetts Bay Transit Corporation]] (MBTC), a public corporation that buys its trains from around the world; see that page for how it differs from the real MBTA. Boston is also the far end of the <a href="/wiki/Phi_%28%CE%A6%29_line" class="chip-link" title="Phi (Φ) line"><img class="chip-img" src="/images/bullet-phi.png" alt="Φ" loading="lazy"></a> [[Phi (Φ) line]], the 50-station commuter line that runs from [[Gare du Nord]] in [[19th Century City]].
 
 ## Transit services
 

@@ -6,9 +6,13 @@ infobox:
 ---
 '''Berglisades Park''' is a place in [[Transitica]].
 
-West of Bayville. A very small town with 10,500 residents.
+West of Bayville. A very small town in CYL County with 10,500 residents.
 
-The name "Berglisades Park" is a portmanteau of two real-life towns (IRL) in New Jersey: North Bergen in Hudson County and Palisades Park in Bergen County.
+The name "Berglisades Park" is a portmanteau of two towns in New Jersey: North Bergen in Hudson County and Palisades Park in Bergen County.
+
+## History
+
+The town was founded by families from North Bergen and Palisades Park who settled the same stretch of land and could not agree on a name, so they joined the two. It stayed a quiet borough of CYL County, and most of its working residents commute: the <a href="/wiki/Chi_%28%CF%87%29_line" class="chip-link" title="Chi (χ) line"><img class="chip-img" src="/images/bullet-chi.png" alt="χ" loading="lazy"></a> [[Chi (χ) line]] links it to its neighbour [[Bayville (town)|Bayville]] and onward to the larger cities.
 
 ## Transit services
 
