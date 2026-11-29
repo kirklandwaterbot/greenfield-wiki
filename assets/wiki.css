@@ -34,7 +34,7 @@ a.new, a.new:visited { color: var(--new); }
 
 /* layout */
 .wrap { display: flex; max-width: 1400px; margin: 0 auto; }
-.side { width: 176px; flex-shrink: 0; padding: 16px 12px 24px 24px; font-size: .875rem; }
+.side { width: 176px; flex-shrink: 0; padding: 16px 12px 24px 24px; font-size: .875rem; position: sticky; top: 57px; align-self: flex-start; max-height: calc(100vh - 57px); overflow-y: auto; box-sizing: border-box; }
 .side h3 { font-size: .75rem; color: var(--muted); font-weight: 600; margin: 12px 0 4px; padding-bottom: 4px; border-bottom: 1px solid var(--bg-muted); }
 .side ul { list-style: none; margin: 0; padding: 0; }
 .side li { padding: 3px 0; }
