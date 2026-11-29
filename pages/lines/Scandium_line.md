@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MBTA Scandium Line''' (<img class="chip-img" src="/images/bullet-scandium.png" alt="SC" loading="lazy">), a subway line of the [[Massachusetts Bay Transit Corporation]] (MBTC Heavy Rail (subway)) with 6 stations between Boston South Station and Birchwood.
+The line was first planned as the '''MBTC Scandium Line''' (<img class="chip-img" src="/images/bullet-scandium.png" alt="SC" loading="lazy">), a subway line of the [[Massachusetts Bay Transit Corporation]] (MBTC Heavy Rail (subway)) with 6 stations between Boston South Station and Birchwood.
 
 ## Rolling stock
 

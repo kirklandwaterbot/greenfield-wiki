@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MBTA Calcium Line''' (<img class="chip-img" src="/images/bullet-calcium.png" alt="CA" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Corporation]] (MBTC Conventional Rail (commuter rail)) with 6 stations between Boston South Station 🚆 and Pankow Airport Fuel Farm.
+The line was first planned as the '''MBTC Calcium Line''' (<img class="chip-img" src="/images/bullet-calcium.png" alt="CA" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Corporation]] (MBTC Conventional Rail (commuter rail)) with 6 stations between Boston South Station 🚆 and Pankow Airport Fuel Farm.
 
 ## Rolling stock
 

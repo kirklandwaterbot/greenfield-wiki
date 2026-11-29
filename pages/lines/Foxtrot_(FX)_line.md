@@ -7,7 +7,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MARTA Foxtrot Line''' (<img class="chip-img" src="/images/bullet-foxtrot.png" alt="FX" loading="lazy">), a subway line of the [[Metropolitan Atlanta Transit and Rail Authority]] with 21 stations between Shmar Beach and Hartsfield- Jackson Atlanta International Airport ✈.
+The line was first planned as the '''MATRA Foxtrot Line''' (<img class="chip-img" src="/images/bullet-foxtrot.png" alt="FX" loading="lazy">), a subway line of the [[Metropolitan Atlanta Transit and Rail Authority]] with 21 stations between Shmar Beach and Hartsfield- Jackson Atlanta International Airport ✈.
 
 ## Operations
 

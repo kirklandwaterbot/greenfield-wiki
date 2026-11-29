@@ -7,7 +7,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MARTA Sierra Line''' (<img class="chip-img" src="/images/bullet-sierra.png" alt="SR" loading="lazy">), a subway line of the [[Metropolitan Atlanta Transit and Rail Authority]] with 19 stations between North Springs and Hartsfield- Jackson Atlanta International Airport ✈.
+The line was first planned as the '''MATRA Sierra Line''' (<img class="chip-img" src="/images/bullet-sierra.png" alt="SR" loading="lazy">), a subway line of the [[Metropolitan Atlanta Transit and Rail Authority]] with 19 stations between North Springs and Hartsfield- Jackson Atlanta International Airport ✈.
 
 ## Operations
 

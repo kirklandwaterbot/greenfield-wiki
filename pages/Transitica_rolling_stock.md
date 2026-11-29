@@ -111,7 +111,7 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![MTA R110B](/images/Transitica_MTA_R110B.jpg)
 
-<p class="rs-summary">The R110B was the B Division's New Technology Test Train, ordered from Bombardier in December 1989 alongside the A Division's R110A. Bombardier built nine cars, three three-car sets, at La Pocatière, Quebec, in 1992. <a href="/wiki/Blue_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">The R110B was the B Division's New Technology Test Train, ordered from Bombardier in December 1989 alongside the A Division's R110A. Bombardier built nine cars, three three-car sets, at La Pocatière, Quebec, in 1992. In Transitica all nine, even fire-wrecked car 3006, were sold to the GTA when New York retired them, joining the GTA's own set on the Blue line. <a href="/wiki/Blue_line#Rolling_stock">Read more on the line's page.</a></p>
 
 - Cars: 3
 - Car Length: 20.42 (67 ft)
@@ -747,7 +747,7 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ### LA Metro (Hyundai Rotem) HR5000
 
-Planned for Atlanta's Yankee line (the MARTA Yankee Line of the planning documents), which was never built. (Since November 2026 the Yankee name belongs to the former Zulu line, which runs Seoul Metro 2000 Series trains.)
+Planned for MATRA's Yankee line, which was never built. (Since November 2026 the Yankee name belongs to the former Zulu line, which runs Seoul Metro 2000 Series trains.)
 
 ![LA Metro (Hyundai Rotem) HR5000](/images/Transitica_LA_Metro_Hyundai_Rotem_HR5000.jpg)
 

@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MARTA Tango Line''' (<img class="chip-img" src="/images/bullet-tango.png" alt="TG" loading="lazy">), a subway line of the [[Metropolitan Atlanta Transit and Rail Authority]] with 14 stations between Hamilton E. Holmes and Takoma.
+The line was first planned as the '''MATRA Tango Line''' (<img class="chip-img" src="/images/bullet-tango.png" alt="TG" loading="lazy">), a subway line of the [[Metropolitan Atlanta Transit and Rail Authority]] with 14 stations between Hamilton E. Holmes and Takoma.
 
 ## Operations
 

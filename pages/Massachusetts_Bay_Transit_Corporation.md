@@ -13,7 +13,7 @@ See [[Transit agencies]] for every agency.
 
 ## History
 
-The MBTC was set up as a public corporation, not a government authority, so that it could borrow money and sign its own train contracts. It used that freedom to shop around the world: its subway and commuter lines run Japanese trains (JR East's E233-5000 and E231-800, JR West's 323 series, Kintetsu's 8A series and the Nagoya subway's N3000), next to Boston-built Orange Line cars on the Hydrogen line. Its lines are named after the chemical elements (Hydrogen, Helium, Lithium, Beryllium, Calcium, Scandium) instead of colours. The early planning documents called it the MBTA, after the real agency.
+The MBTC was set up as a public corporation, not a government authority, so that it could borrow money and sign its own train contracts. It used that freedom to shop around the world: its subway and commuter lines run Japanese trains (JR East's E233-5000 and E231-800, JR West's 323 series, Kintetsu's 8A series and the Nagoya subway's N3000), next to Boston-built Orange Line cars on the Hydrogen line. Its lines are named after the chemical elements (Hydrogen, Helium, Lithium, Beryllium, Calcium, Scandium) instead of colours.
 
 ## Compared with the real MBTA
 

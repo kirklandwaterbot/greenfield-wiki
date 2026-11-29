@@ -13,7 +13,7 @@ See [[Transit agencies]] for every agency.
 
 ## History
 
-MATRA was set up to give [[Atlanta]] a subway that could be built quickly and cheaply. It had no train factory and no designs of its own, so from the start it built its tunnels to other cities' standards and bought its trains on their contracts: the Foxtrot and Sierra lines are built to the dimensions of Boston's Red Line, and the Tango line to Los Angeles Metro's subway standard. That is why Atlanta's trains look like Boston's and Los Angeles's. The early planning documents called the agency MARTA, after the real one, and the lines still carry the code names they were given then (Foxtrot, Sierra, Tango), from the NATO phonetic alphabet.
+MATRA was set up to give [[Atlanta]] a subway that could be built quickly and cheaply. It had no train factory and no designs of its own, so from the start it built its tunnels to other cities' standards and bought its trains on their contracts: the Foxtrot and Sierra lines are built to the dimensions of Boston's Red Line, and the Tango line to Los Angeles Metro's subway standard. That is why Atlanta's trains look like Boston's and Los Angeles's. Its lines carry code names from the NATO phonetic alphabet (Foxtrot, Sierra, Tango).
 
 ## Compared with the real MARTA
 

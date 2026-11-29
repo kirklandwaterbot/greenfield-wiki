@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MBTA Hydrogen Line''' (<img class="chip-img" src="/images/bullet-hydrogen.png" alt="HY" loading="lazy">), a subway line of the [[Massachusetts Bay Transit Corporation]] (MBTC Heavy Rail (subway)) with 25 stations between Boston South Station 🚆 and Forest Hills West.
+The line was first planned as the '''MBTC Hydrogen Line''' (<img class="chip-img" src="/images/bullet-hydrogen.png" alt="HY" loading="lazy">), a subway line of the [[Massachusetts Bay Transit Corporation]] (MBTC Heavy Rail (subway)) with 25 stations between Boston South Station 🚆 and Forest Hills West.
 
 Sayama South (佐山南) has since been renamed [[Sayama-Minami]].
 

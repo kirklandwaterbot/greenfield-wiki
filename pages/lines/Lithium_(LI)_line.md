@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MBTA Lithium Line''' (<img class="chip-img" src="/images/bullet-lithium.png" alt="LI" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Corporation]] (MBTC Conventional Rail (commuter rail)) with 3 stations between Back Bay West🚆 and Forest Hills West.
+The line was first planned as the '''MBTC Lithium Line''' (<img class="chip-img" src="/images/bullet-lithium.png" alt="LI" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Corporation]] (MBTC Conventional Rail (commuter rail)) with 3 stations between Back Bay West🚆 and Forest Hills West.
 
 ## Operations
 

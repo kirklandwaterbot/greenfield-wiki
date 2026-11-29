@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MBTA Helium Line''' (<img class="chip-img" src="/images/bullet-helium.png" alt="HE" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Corporation]] (MBTC Conventional Rail (commuter rail)) with 10 stations between Oak Grove and Forest Hills West.
+The line was first planned as the '''MBTC Helium Line''' (<img class="chip-img" src="/images/bullet-helium.png" alt="HE" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Corporation]] (MBTC Conventional Rail (commuter rail)) with 10 stations between Oak Grove and Forest Hills West.
 
 ## Operations
 

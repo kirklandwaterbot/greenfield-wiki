@@ -36,8 +36,6 @@ Several of Transitica's agencies serve cities named after real ones, but none of
 - '''Boston''': the [[Massachusetts Bay Transit Corporation]] (MBTC), not the real Massachusetts Bay Transportation Authority (MBTA).
 - '''Washington''': no agency at all, unlike the real Washington Metropolitan Area Transit Authority (WMATA); see <a href="/wiki/Washington_DC#No_Washington_Metro">Washington DC</a>.
 
-The early planning documents used the real agencies' names, which is why some line histories still say MARTA or MBTA.
-
 ## See also
 
 - [[List of lines]]
