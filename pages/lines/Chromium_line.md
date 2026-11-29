@@ -29,7 +29,7 @@ Line 5 trains run as eight-car sets on 1,500 V DC overhead lines. The line has h
 
 ### Specifications
 
-<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Dawonsys (5th batch)</td><td></td></tr><tr><th>Built</th><td>2025–2027 (planned)</td><td></td></tr><tr><th>Number ordered</th><td>26 eight-car trains</td><td></td></tr><tr><th>Formation</th><td>8 cars</td><td></td></tr><tr><th>Cars per train</th><td></td><td>4</td></tr><tr><th>Traction</th><td>VVVF–IGBT</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td><td></td></tr><tr><th>Signalling</th><td>Alstom ATP/ATO, with a driver on board</td><td></td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Car length</th><td></td><td>19.5 m</td></tr><tr><th>Platform length</th><td></td><td>90 m</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Dawonsys (5th batch)</td><td></td></tr><tr><th>Built</th><td>2025–2027 (planned)</td><td></td></tr><tr><th>Number ordered</th><td>26 eight-car trains</td><td></td></tr><tr><th>Formation</th><td>8 cars</td><td></td></tr><tr><th>Cars per train</th><td>8</td><td>4</td></tr><tr><th>Traction</th><td>VVVF–IGBT</td><td></td></tr><tr><th>Electric system</th><td>1,500 V DC overhead line</td><td></td></tr><tr><th>Signalling</th><td>Alstom ATP/ATO, with a driver on board</td><td></td></tr><tr><th>Track gauge</th><td>1,435 mm (4 ft 8½ in)</td><td></td></tr><tr><th>Car length</th><td></td><td>19.5 m</td></tr><tr><th>Platform length</th><td>fits 8-car trains (about 160 m / 525 ft)</td><td>90 m</td></tr></table>
 
 ### In Transitica
 

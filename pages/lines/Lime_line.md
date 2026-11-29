@@ -28,7 +28,7 @@ The cars run as semi-permanently coupled married pairs, usually in four- or six-
 
 ### Specifications
 
-<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Hitachi Rail Italy (formerly AnsaldoBreda), assembled in Medley, Florida</td><td></td></tr><tr><th>Entered service</th><td>December 2017</td><td></td></tr><tr><th>Number built</th><td>136 cars</td><td></td></tr><tr><th>Formation</th><td>married pairs, run as 4 or 6 cars</td><td></td></tr><tr><th>Cars per train</th><td></td><td>2</td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td><td>22.86 m (75 ft)</td></tr><tr><th>Width</th><td>3.05 m (10 ft)</td><td></td></tr><tr><th>Electric system</th><td>750 V DC third rail</td><td></td></tr><tr><th>Platform length</th><td></td><td>60 m (197 ft)</td></tr></table>
+<table class="wikitable rs-specs rs-compare"><tr><th></th><th>Real-world train</th><th>In Transitica</th></tr><tr><th>Manufacturer</th><td>Hitachi Rail Italy (formerly AnsaldoBreda), assembled in Medley, Florida</td><td></td></tr><tr><th>Entered service</th><td>December 2017</td><td></td></tr><tr><th>Number built</th><td>136 cars</td><td></td></tr><tr><th>Formation</th><td>married pairs, run as 4 or 6 cars</td><td></td></tr><tr><th>Cars per train</th><td>4 or 6 (married pairs)</td><td>2</td></tr><tr><th>Car length</th><td>22.86 m (75 ft)</td><td>22.86 m (75 ft)</td></tr><tr><th>Width</th><td>3.05 m (10 ft)</td><td></td></tr><tr><th>Electric system</th><td>750 V DC third rail</td><td></td></tr><tr><th>Platform length</th><td>fits 6-car trains (about 137 m / 450 ft); 8 cars at three stations</td><td>60 m (197 ft)</td></tr></table>
 
 ### In Transitica
 
