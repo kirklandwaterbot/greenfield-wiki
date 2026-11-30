@@ -2,14 +2,21 @@
 categories: [Transitica, Transit agencies]
 infobox:
   title: "Mineopolis Transport"
+  Full name: "Mineopolis Integrated Network of Electric Overground and Tube"
   Abbreviation: "MINEOT"
   Area: "[[Mineopolis]]"
   Divisions: "2"
   Lines: "11"
 ---
-The '''Mineopolis Transport''' ('''MINEOT''') is a transit agency in [[Transitica]], serving [[Mineopolis]]. It runs 11 lines (commuter rail, subway).
+The '''Mineopolis Transport''' (officially the '''Mineopolis Integrated Network of Electric Overground and Tube''', abbreviated '''MINEOT''') is a transit agency in [[Transitica]], serving [[Mineopolis]]. It runs 11 lines (commuter rail, subway).
 
 See [[Transit agencies]] for every agency.
+
+## Name
+
+The agency's official name is the '''Mineopolis Integrated Network of Electric Overground and Tube''', and MINEOT is formed from its initials: '''M'''ineopolis, '''I'''ntegrated, '''N'''etwork, '''E'''lectric, '''O'''verground and '''T'''ube. The name describes what it runs: one network that joins the city's subway and commuter rail, both electrified. Its two divisions are named after the two halves of that name: '''MINEOT Underground''' runs the subway (the "Tube"), and '''MINEOT Overground''' runs the commuter rail.
+
+The full name is mostly used on official documents and signage. In everyday use the agency is called '''Mineopolis Transport''' or simply '''MINEOT'''.
 
 ## MINEOT Underground (subway)
 
