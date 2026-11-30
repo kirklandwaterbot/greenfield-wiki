@@ -1,6 +1,7 @@
 ---
 infobox:
   Operator: "[[Sayama, Kyokei and Matsuhama Railway Company]]"
+  Japanese name: "松浜線 (Matsuhama-sen) · カイ線"
   Rolling stock: "JR East (Kawasaki, Tokyu Car) E231-0 Series"
 ---
 {{route}}

@@ -1,6 +1,7 @@
 ---
 infobox:
   Operator: "[[Sayama, Kyokei and Matsuhama Railway Company]]"
+  Japanese name: "臨海線 (Rinkai-sen) · ファイ線"
   Rolling stock: "JR East (Kawasaki, Tokyu Car, J-TREC) E721-0 Series"
 ---
 {{route}}

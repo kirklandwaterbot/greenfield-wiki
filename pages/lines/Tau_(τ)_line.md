@@ -1,6 +1,7 @@
 ---
 infobox:
   Operator: "[[Sayama, Kyokei and Matsuhama Railway Company]]"
+  Japanese name: "佐松線 (Sashō-sen) · タウ線"
   Rolling stock: "JR East (J-TREC) E233-6000 Series"
 ---
 {{route}}

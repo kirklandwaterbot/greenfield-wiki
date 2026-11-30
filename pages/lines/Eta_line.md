@@ -1,6 +1,7 @@
 ---
 infobox:
   Operator: "[[Sayama, Kyokei and Matsuhama Railway Company]]"
+  Japanese name: "港線 (Minato-sen) · イータ線"
   Rolling stock: "JR East E233-8000 Series"
 ---
 {{route}}

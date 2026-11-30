@@ -1,6 +1,7 @@
 ---
 infobox:
   Operator: "[[Sayama, Kyokei and Matsuhama Railway Company]]"
+  Japanese name: "八景線 (Hakkei-sen) · プサイ線"
   Rolling stock: "JR Central 315 Series"
 ---
 {{route}}

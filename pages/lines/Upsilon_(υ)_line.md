@@ -1,6 +1,7 @@
 ---
 infobox:
   Operator: "[[Sayama, Kyokei and Matsuhama Railway Company]]"
+  Japanese name: "佐山環状線 (Sayama Kanjō-sen) · ユプシロン線"
   Rolling stock: "JR East (Tokyu Car, Kawasaki) E531 Series"
 ---
 {{route}}
