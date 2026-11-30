@@ -2,8 +2,8 @@
 categories: [Transitica, Airports, Places]
 infobox:
   title: "Greenfield International Airport"
-  IATA: "GIA"
-  ICAO: "KGIA"
+  IATA: "GFI"
+  ICAO: "KGFI"
   Serves: "[[Greenfield]]"
   Airline hub: "Diamond Airways (DM)"
   Runways: "3 (9L/27R, 9R/27L, 3/21)"
@@ -11,7 +11,7 @@ infobox:
   Gates: "52"
   Rail stations: "[[GIA Terminal 1]], [[GIA Terminal 2]], [[GIA Terminal 3]]"
 ---
-'''Greenfield International Airport''' (GIA, KGIA) is the main airport of [[Greenfield]] and the hub of Diamond Airways. It has three runways and three passenger terminals, each with its own station. See also [[Transitica airports]].
+'''Greenfield International Airport''' (IATA: GFI, ICAO: KGFI; often called GIA) is the main airport of [[Greenfield]] and the hub of Diamond Airways. It has three runways and three passenger terminals, each with its own station. See also [[Transitica airports]].
 
 ## Runways
 
