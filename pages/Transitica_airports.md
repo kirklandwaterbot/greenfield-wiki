@@ -17,11 +17,13 @@ The airports of [[Transitica]], with their airport codes, the airline based at e
 <tr><td>Boston Logan International Airport</td><td>BOS</td><td>KBOS</td><td>Air Violet (AV)</td><td>[[Boston Logan International Airport]] <a href="/wiki/Beryllium_%28BE%29_line" class="chip-link" title="Beryllium (BE) line"><img class="chip-img" src="/images/bullet-beryllium.png" alt="BE" loading="lazy"></a></td></tr>
 <tr><td>Rhode Island TF Green Airport</td><td>PVD</td><td>KPVD</td><td>Magenta Fly (MF)</td><td>[[TF Green Airport]] <a href="/wiki/Phi_%28%CE%A6%29_line" class="chip-link" title="Phi (Φ) line"><img class="chip-img" src="/images/bullet-phi.png" alt="Φ" loading="lazy"></a></td></tr>
 <tr><td>YMR Airport</td><td>YMR</td><td>CYMR</td><td>Phospro (PR)</td><td>[[YMR Airport]] <a href="/wiki/M1_line" class="chip-link" title="M1 line"><img class="chip-img" src="/images/bullet-m1.png" alt="M1" loading="lazy"></a></td></tr>
-<tr><td>New Insta City Airport</td><td>NSC</td><td>KNSC</td><td>LavenderGo (LG)</td><td>[[New Insta City Airport]] <a href="/wiki/Yellow_line" class="chip-link" title="Yellow line"><img class="chip-img" src="/images/bullet-yellow.png" alt="YL" loading="lazy"></a></td></tr>
+<tr><td>New Insta City Airport<br><small>(dual-use: also a military air base)</small></td><td>NSC</td><td>KNSC</td><td>LavenderGo (LG)</td><td>[[New Insta City Airport]] <a href="/wiki/Yellow_line" class="chip-link" title="Yellow line"><img class="chip-img" src="/images/bullet-yellow.png" alt="YL" loading="lazy"></a></td></tr>
 <tr><td>Pankow Airport</td><td>PKQ</td><td>KPKQ</td><td>Bernstein Air (BN)</td><td>[[Pankow Airport Terminal A]] <a href="/wiki/Calcium_line" class="chip-link" title="Calcium line"><img class="chip-img" src="/images/bullet-calcium.png" alt="CA" loading="lazy"></a><br>[[Pankow Airport Terminal B]] <a href="/wiki/Calcium_line" class="chip-link" title="Calcium line"><img class="chip-img" src="/images/bullet-calcium.png" alt="CA" loading="lazy"></a></td></tr>
 <tr><td>Seogyeong City Airport</td><td>GYC</td><td>RKGY</td><td>Haneul Air (HN)</td><td>[[Seogyeong City Airport]] <a href="/wiki/Vanadium_%28VD%29_line" class="chip-link" title="Vanadium (VD) line"><img class="chip-img" src="/images/bullet-vanadium.png" alt="VD" loading="lazy"></a> <a href="/wiki/Titanium_%28TI%29_line" class="chip-link" title="Titanium (TI) line"><img class="chip-img" src="/images/bullet-titanium.png" alt="TI" loading="lazy"></a></td></tr>
 <tr><td>Waterton Airport</td><td>WTQ</td><td>KWTQ</td><td>Coral Air (CL)</td><td>[[Waterton Airport]] <a href="/wiki/Cyan_line" class="chip-link" title="Cyan line"><img class="chip-img" src="/images/bullet-cyan.png" alt="CY" loading="lazy"></a></td></tr>
 </table>
+
+New Insta City Airport is a '''dual-use airport''': it is both a civilian airport, the hub of LavenderGo, and a military air base, with the two sharing its runways.
 
 ## See also
 
