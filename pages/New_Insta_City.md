@@ -14,7 +14,7 @@ New Insta City is a studio town. Film and game studios built their sets here bec
 
 ## Airport
 
-[[New Insta City Airport]] (IATA: NSC, ICAO: KNSC) is a '''dual-use airport''': a civilian airport, the hub of LavenderGo, that is also a military air base, with civil and military aircraft sharing its runways. It has a station on the [[Yellow line]]. See [[Transitica airports]] for every airport.
+[[New Insta City Airport]] (IATA: NSC, ICAO: KNSC) is a '''dual-use airport''': a civilian airport, the hub of LavenderGo, that is also a military air base, with civil and military aircraft sharing its runways. The city's original civilian airport was destroyed in a bombing by terrorists and later demolished. Rather than rebuild it, it was agreed to convert the city's existing military air base into a dual-use airport, which is today's New Insta City Airport. It has a station on the [[Yellow line]]. See [[Transitica airports]] for every airport.
 
 ## Transit services
 

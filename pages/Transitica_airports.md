@@ -23,7 +23,7 @@ The airports of [[Transitica]], with their airport codes, the airline based at e
 <tr><td>Waterton Airport</td><td>WTQ</td><td>KWTQ</td><td>Coral Air (CL)</td><td>[[Waterton Airport]] <a href="/wiki/Cyan_line" class="chip-link" title="Cyan line"><img class="chip-img" src="/images/bullet-cyan.png" alt="CY" loading="lazy"></a></td></tr>
 </table>
 
-New Insta City Airport is a '''dual-use airport''': it is both a civilian airport, the hub of LavenderGo, and a military air base, with the two sharing its runways.
+New Insta City Airport is a '''dual-use airport''': it is both a civilian airport, the hub of LavenderGo, and a military air base, with the two sharing its runways. The city's original civilian airport was destroyed in a bombing by terrorists and later demolished. Rather than rebuild it, it was agreed to convert the city's existing military air base into a dual-use airport, which is today's New Insta City Airport.
 
 ## See also
 
