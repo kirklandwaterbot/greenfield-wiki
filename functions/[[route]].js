@@ -1,7 +1,7 @@
 // Pages Functions adapter: all ordinary assets bypass this handler.
 import {env as runtimeEnv} from "cloudflare:workers";
 import {Buffer} from "node:buffer";
-import backend from "../api/wiki.js";
+import backend from "../cloudflare/generated/wiki.mjs";
 const noStore={"Cache-Control":"private, no-store"};
 const json=(data,status=200)=>Response.json(data,{status,headers:noStore});
 const state=()=>runtimeEnv.LIVE_STATE.get(runtimeEnv.LIVE_STATE.idFromName("transitica"));
