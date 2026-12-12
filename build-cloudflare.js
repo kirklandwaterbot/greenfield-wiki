@@ -32,6 +32,7 @@ function decorate(html) {
   return html.replace("</body>", banner + script + "</body>");
 }
 async function main() {
+  require("./cloudflare/prepare-backend")();
   await W.loadMarked();
   const snapshot = await new LocalStore({dir:root, canWrite:false}).getSnapshot();
   let track = null;
