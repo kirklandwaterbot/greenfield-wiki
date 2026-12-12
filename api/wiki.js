@@ -7,7 +7,7 @@ const zlib = require("zlib");
 const {GitHubStore, LocalStore} = require("../lib/store");
 const W = require("../lib/wiki");
 const {diffTable} = require("../lib/diff");
-const {getCache} = require("@vercel/functions");
+// Cloudflare Pages supplies the live cache binding via configureLiveCache.
 const config = require("../wiki.config.json");
 
 const REPO = process.env.WIKI_REPO || config.repo;
@@ -308,7 +308,7 @@ async function editPage(req, res, title, user) {
 
 	if (!CAN_EDIT) {
 		return send(res, 200, wiki.layout({title: `Editing ${displayTitle}`, page: pageObj, tab: "edit", body:
-				`<div class="mw-warning"><p><b>Editing isn't switched on yet.</b> Add <code>GITHUB_TOKEN</code> and <code>WIKI_PASSWORD</code> in the Vercel project's Environment Variables, then redeploy. See <a href="${wiki.urlOf("Help:Setup")}">Help:Setup</a>.</p></div>`}));
+				`<div class="mw-warning"><p><b>Editing isn't switched on yet.</b> Add <code>GITHUB_TOKEN</code> and <code>WIKI_PASSWORD</code> in the Cloudflare Pages project's encrypted secrets, then redeploy. See <a href="${wiki.urlOf("Help:Setup")}">Help:Setup</a>.</p></div>`}));
 	}
 	if (!user) {
 		return send(res, 200, wiki.layout({title: `Editing ${displayTitle}`, page: pageObj, tab: "edit", body:
@@ -418,7 +418,7 @@ async function special(req, res, wiki, name, user) {
 		? `<form onsubmit="event.preventDefault();var t=this.t.value.trim();if(t)location.href='/wiki/'+encodeURIComponent(t.replace(/\\s+/g,'_'))+'?action=edit'"><p>Name of the new page:</p><input name="t" class="wide" autofocus> <button class="primary">Create page</button></form>`
 		: `<p>Editing isn't switched on yet.</p>`);
 	if (n === "userlogin") {
-		if (!CAN_EDIT) return L("Log in", `<div class="mw-warning"><p>Logging in isn't switched on yet. Add <code>GITHUB_TOKEN</code> and <code>WIKI_PASSWORD</code> in Vercel (see <a href="${wiki.urlOf("Help:Setup")}">Help:Setup</a>).</p></div>`);
+		if (!CAN_EDIT) return L("Log in", `<div class="mw-warning"><p>Logging in isn't switched on yet. Add <code>GITHUB_TOKEN</code> and <code>WIKI_PASSWORD</code> in Cloudflare (see <a href="${wiki.urlOf("Help:Setup")}">Help:Setup</a>).</p></div>`);
 		return L("Log in", `<form id="loginform" class="login" data-returnto="${esc(req.query.returnto || "")}" data-returnaction="${esc(req.query.returnaction || "")}">
 <label for="wpPassword">Password</label><input type="password" id="wpPassword" autocomplete="current-password" autofocus>
 <label class="minor"><input type="checkbox" checked disabled> Keep me logged in (stays logged in on this browser until you log out)</label>
@@ -599,7 +599,7 @@ const WATCH_KEY = "gf-live-watched";
 const LIVE_FRESH_MS = 20000;
 const LIVE_MAX_BYTES = 1024 * 1024;
 let liveCache = null;
-const cache = () => liveCache || (liveCache = getCache({namespace: "greenfield-wiki"}));
+const cache = () => { if (!liveCache) throw new Error("Live state binding unavailable"); return liveCache; };
 
 function verifySigned(buffer, req) {
 	if (!config.trackMapPublicKey) return false;
@@ -711,3 +711,5 @@ module.exports = async (req, res) => {
 		send(res, 500, `<!DOCTYPE html><meta charset="utf-8"><title>Error</title><link rel="stylesheet" href="/assets/wiki.css"><div style="padding:40px;font-family:sans-serif"><h1>Something went wrong</h1><p>${esc(e.message)}</p><p><a href="/">Main page</a></p></div>`);
 	}
 };
+
+module.exports.configureLiveCache = value => { liveCache = value; };
