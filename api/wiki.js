@@ -1,9 +1,9 @@
 // Transitica Wiki: every page request and every edit goes through here.
 "use strict";
 const simulate = require("../lib/simulate");
-const crypto = require("crypto");
-const path = require("path");
-const zlib = require("zlib");
+const crypto = require("node:crypto");
+const path = require("node:path");
+const zlib = require("node:zlib");
 const {GitHubStore, LocalStore} = require("../lib/store");
 const W = require("../lib/wiki");
 const {diffTable} = require("../lib/diff");
