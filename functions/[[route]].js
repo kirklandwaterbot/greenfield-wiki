@@ -24,7 +24,7 @@ export async function onRequest(context){
   if(!["GET","HEAD","POST"].includes(request.method))return json({error:"Method not allowed"},405);
   if(q.health==="1"&&request.method==="GET")return json({ok:true,githubConfigured:!!env.GITHUB_TOKEN,editingConfigured:!!(env.GITHUB_TOKEN&&env.WIKI_PASSWORD),liveStateConfigured:!!env.LIVE_STATE});
   // Only the signed game upload endpoints and map POSTs may omit browser Origin.
-  if(request.method==="POST"&&!q.upload&&q.special!=="mtrmap"&&request.headers.get("Origin")!==url.origin)return json({error:"Invalid request origin"},403);
+  if(request.method==="POST"&&!["trackmap","live"].includes(q.upload)&&q.special!=="mtrmap"&&request.headers.get("Origin")!==url.origin)return json({error:"Invalid request origin"},403);
   if(q.special==="mtrmap"&&q.name!=="live"){
     // Map read-only requests use the published snapshot, not a GitHub tarball.
     if(request.method==="GET"&&["updated","stations-and-routes","timetable","accessible"].includes(q.name)){
@@ -33,6 +33,10 @@ export async function onRequest(context){
       const a=await env.ASSETS.fetch(new Request(new URL("/map-data/"+file+".json",url),{method:"GET"}));
       if(a.ok)return a;
     }
+  }
+  if(q.special==="mtrmap"&&q.name!=="live"&&q.sim!=="1"){
+    const empty={clients:{clients:[]},arrivals:{currentTime:Date.now(),arrivals:[]},departures:{departures:[],cachedResponseTime:Date.now()},directions:{connections:[]}};
+    if(Object.prototype.hasOwnProperty.call(empty,q.name))return json({code:200,currentTime:Date.now(),text:"OK",version:1,data:empty[q.name]});
   }
   const live=q.special==="mtrmap"&&q.name==="live"||q.upload==="live";
   if(!env.GITHUB_TOKEN&&!live)return json({error:"Wiki backend requires the GitHub secret. Static articles remain available."},503);
