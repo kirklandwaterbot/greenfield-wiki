@@ -1,3 +1,99 @@
+// Article media viewer. A modal dialog provides focus trapping and makes the page behind it inert.
+(() => {
+	const article = document.querySelector(".content > .body");
+	if (!article || typeof HTMLDialogElement === "undefined") return;
+	const images = [...article.querySelectorAll("img")].filter(img => {
+		if (img.matches(".chip-img, .ib-bullet") || img.closest(".bullet-grid, button, [data-no-viewer]")) return false;
+		const link = img.closest("a");
+		return !link || link.href === img.src || /\.(png|jpe?g|gif|webp|svg)(?:[?#]|$)/i.test(link.href);
+	});
+	if (!images.length) return;
+	const viewer = document.createElement("dialog");
+	viewer.className = "media-viewer";
+	viewer.setAttribute("aria-label", "Image viewer");
+	viewer.innerHTML = `<div class="mv-stage">
+		<img class="mv-image" alt="">
+		<p class="mv-error" role="status" hidden>Unable to load this image. Try opening the original below.</p>
+		<div class="mv-tools"><span class="mv-count" aria-live="polite"></span><button type="button" class="mv-close" aria-label="Close image viewer" title="Close (Escape)" autofocus>×</button><button type="button" class="mv-fullscreen" aria-label="Enter fullscreen" title="Fullscreen">⛶</button></div>
+		<button type="button" class="mv-prev" aria-label="Previous image" title="Previous image (Left arrow)">‹</button>
+		<button type="button" class="mv-next" aria-label="Next image" title="Next image (Right arrow)">›</button>
+	</div><div class="mv-footer"><p class="mv-caption"></p><a class="mv-download" download>Download</a><a class="mv-original" target="_blank" rel="noopener">Open original ↗</a></div>`;
+	document.body.append(viewer);
+	const get = name => viewer.querySelector(".mv-" + name);
+	const photo = get("image"), caption = get("caption"), full = get("fullscreen");
+	let current = 0, trigger = null, viewerFullscreen = false;
+	const show = index => {
+		current = (index + images.length) % images.length;
+		const source = images[current];
+		const label = source.closest("figure, td, .thumb")?.querySelector("figcaption, .ib-caption, .thumbcaption")?.textContent.trim()
+			|| source.alt || document.querySelector(".firstHeading")?.textContent || "Image";
+		const link = source.closest("a");
+		const url = link ? link.href : source.currentSrc || source.src;
+		get("error").hidden = true;
+		photo.hidden = false;
+		photo.alt = label;
+		photo.src = url;
+		caption.textContent = label;
+		get("count").textContent = `${current + 1} / ${images.length}`;
+		get("original").href = url;
+		get("download").href = url;
+		get("prev").hidden = get("next").hidden = images.length < 2;
+	};
+	photo.addEventListener("error", () => { photo.hidden = true; get("error").hidden = false; });
+	const open = (index, element) => {
+		trigger = element;
+		show(index);
+		viewer.showModal();
+		document.documentElement.classList.add("media-viewer-open");
+	};
+	images.forEach((img, index) => {
+		const target = img.closest("a") || img;
+		img.classList.add("media-viewable");
+		if (target === img) {
+			img.tabIndex = 0;
+			img.setAttribute("role", "button");
+			img.setAttribute("aria-label", `Enlarge image: ${img.alt || document.querySelector(".firstHeading")?.textContent || "image"}`);
+		}
+		target.setAttribute("aria-haspopup", "dialog");
+		target.addEventListener("click", e => {
+			if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+			e.preventDefault(); open(index, target);
+		});
+		target.addEventListener("keydown", e => {
+			if (e.key === " " || (e.key === "Enter" && target === img)) { e.preventDefault(); open(index, target); }
+		});
+	});
+	get("close").addEventListener("click", () => viewer.close());
+	get("prev").addEventListener("click", () => show(current - 1));
+	get("next").addEventListener("click", () => show(current + 1));
+	viewer.addEventListener("keydown", e => {
+		if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); show(current + (e.key === "ArrowLeft" ? -1 : 1)); }
+		if (e.key === "Tab") {
+			const controls = [...viewer.querySelectorAll("button, a[href]")].filter(el => !el.hidden);
+			const first = controls[0], last = controls[controls.length - 1];
+			if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+			else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+		}
+	});
+	viewer.addEventListener("close", () => {
+		if (viewerFullscreen && document.fullscreenElement) document.exitFullscreen().catch(() => {});
+		document.documentElement.classList.remove("media-viewer-open");
+		trigger?.focus({preventScroll: true});
+	});
+	full.hidden = !document.fullscreenEnabled;
+	full.addEventListener("click", async () => {
+		try {
+			if (document.fullscreenElement) await document.exitFullscreen();
+			else { await document.documentElement.requestFullscreen(); viewerFullscreen = true; }
+		} catch (_) { full.hidden = true; }
+	});
+	document.addEventListener("fullscreenchange", () => {
+		if (!document.fullscreenElement) viewerFullscreen = false;
+		const label = document.fullscreenElement ? "Exit fullscreen" : "Enter fullscreen";
+		full.setAttribute("aria-label", label); full.title = label;
+	});
+})();
+
 // Transitica Wiki: search suggestions, search results, random page, sortable and filterable tables
 (function () {
 	let indexPromise = null;
