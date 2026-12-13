@@ -3,7 +3,7 @@
 	const article = document.querySelector(".content > .body");
 	if (!article || typeof HTMLDialogElement === "undefined") return;
 	const images = [...article.querySelectorAll("img")].filter(img => {
-		if (img.matches(".chip-img, .ib-bullet") || img.closest(".bullet-grid, button, [data-no-viewer]")) return false;
+		if (img.matches(".chip-img") || img.closest(".bullet-grid, button, [data-no-viewer]")) return false;
 		const link = img.closest("a");
 		return !link || link.href === img.src || /\.(png|jpe?g|gif|webp|svg)(?:[?#]|$)/i.test(link.href);
 	});
