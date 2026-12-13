@@ -2,6 +2,8 @@
 categories: [Transitica, Transit agencies]
 infobox:
   title: "Greenfield Transit Authority"
+  image: "gta-logo.jpg"
+  caption: "Greenfield Transit Authority logo"
   Abbreviation: "GTA"
   Area: "[[Greenfield]]"
   Divisions: "2"
