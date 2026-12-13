@@ -12,11 +12,11 @@ The name "Berglisades Park" is a portmanteau of two towns in New Jersey: North B
 
 ## History
 
-The town was founded by families from North Bergen and Palisades Park who settled the same stretch of land and could not agree on a name, so they joined the two. It stayed a quiet borough of CYL County, and most of its working residents commute: the <a href="/wiki/Chi_%28%CF%87%29_line" class="chip-link" title="Chi (χ) line"><img class="chip-img" src="/images/bullet-chi.png" alt="χ" loading="lazy"></a> [[Chi (χ) line]] links it to its neighbour [[Bayville (town)|Bayville]] and onward to the larger cities.
+The town was founded by families from North Bergen and Palisades Park who settled the same stretch of land and could not agree on a name, so they joined the two. It stayed a quiet borough of CYL County, and most of its working residents commute: the <a href="/wiki/Chi_%28%CF%87%29_line" class="chip-link" title="Chi (χ) line"><img class="chip-img" src="/images/bullet-chi.svg" alt="χ" loading="lazy"></a> [[Chi (χ) line]] links it to its neighbour [[Bayville (town)|Bayville]] and onward to the larger cities.
 
 ## Transit services
 
-- Commuter Rail Service (1):  <a href="/wiki/Chi_%28%CF%87%29_line" class="chip-link" title="Chi (χ) line"><img class="chip-img" src="/images/bullet-chi.png" alt="χ" loading="lazy"></a>
+- Commuter Rail Service (1):  <a href="/wiki/Chi_%28%CF%87%29_line" class="chip-link" title="Chi (χ) line"><img class="chip-img" src="/images/bullet-chi.svg" alt="χ" loading="lazy"></a>
 
 ## See also
 

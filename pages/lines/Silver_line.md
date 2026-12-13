@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''GTA Silver Line''' (<img class="chip-img" src="/images/bullet-silver.png" alt="SL" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 19 stations between Tranton Union Terminal and 狩槻 (Kariki).
+The line was first planned as the '''GTA Silver Line''' (<img class="chip-img" src="/images/bullet-silver.svg" alt="SL" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 19 stations between Tranton Union Terminal and 狩槻 (Kariki).
 
 Dunham Mile has since been renamed [[Dunham Mile-Luton Village East]]; 東神居 (East Kamii) has since been renamed [[Higashi-Kamui]]; 意江 (Iegō) has since been renamed [[Ie]]; 都新地前 (Miyako Shinchi) has since been renamed [[Miyako-Shinchimae]]; 京慧中央 (Kyokei Central) has since been renamed [[Kyōkei-Chūō]]; 西国洲 (Nishikokushu) has since been renamed [[Saigokushū]]; 狩槻 (Kariki) has since been renamed [[Karitsuki]].
 

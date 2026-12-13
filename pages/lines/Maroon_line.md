@@ -9,15 +9,15 @@ infobox:
 
 ## History
 
-The line was first planned as the '''GTA Maroon Line''' (<img class="chip-img" src="/images/bullet-maroon.png" alt="MR" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 12 stations between Grand Central - 42 St and Olympia.
+The line was first planned as the '''GTA Maroon Line''' (<img class="chip-img" src="/images/bullet-maroon.svg" alt="MR" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 12 stations between Grand Central - 42 St and Olympia.
 
 8 Ave - 50 St has since been renamed [[8 Av - 50th Street]].
 
-In November 2026 the Maroon line became a full loop: from [[Grand Central - 42 St]] it runs via [[Times Square - 42 St]], [[8 Av - 50th Street]], [[Ashfield River]] and [[Greenfield Union Terminal]] to [[Olympia]] and back to Grand Central - 42 St, in both directions. It took over the Grand Central end of the discontinued <a href="/wiki/Indigo_line" class="chip-link" title="Indigo line"><img class="chip-img" src="/images/bullet-indigo.png" alt="IN" loading="lazy"></a> [[Indigo line]], and its trains moved to a new two-track yard at Grand Central - 42 St.
+In November 2026 the Maroon line became a full loop: from [[Grand Central - 42 St]] it runs via [[Times Square - 42 St]], [[8 Av - 50th Street]], [[Ashfield River]] and [[Greenfield Union Terminal]] to [[Olympia]] and back to Grand Central - 42 St, in both directions. It took over the Grand Central end of the discontinued <a href="/wiki/Indigo_line" class="chip-link" title="Indigo line"><img class="chip-img" src="/images/bullet-indigo.svg" alt="IN" loading="lazy"></a> [[Indigo line]], and its trains moved to a new two-track yard at Grand Central - 42 St.
 
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.png" alt="BR" loading="lazy"></a> [[Brown line]] between Greenfield Union Terminal and Olympia.
+- '''Shared track''' with <a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.svg" alt="BR" loading="lazy"></a> [[Brown line]] between Greenfield Union Terminal and Olympia.
 - Trains are kept at a two-track yard at Grand Central - 42 St, one track for each direction.
 
 ## Rolling stock

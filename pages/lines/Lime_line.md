@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''DWR Lime Line''' (<img class="chip-img" src="/images/bullet-lime.png" alt="LM" loading="lazy">), a subway line of the [[Dustworks Rail]] with 12 stations between Time Tower and Bellingham.
+The line was first planned as the '''DWR Lime Line''' (<img class="chip-img" src="/images/bullet-lime.svg" alt="LM" loading="lazy">), a subway line of the [[Dustworks Rail]] with 12 stations between Time Tower and Bellingham.
 
 Funland has since been renamed [[Funland - Dustworks]].
 

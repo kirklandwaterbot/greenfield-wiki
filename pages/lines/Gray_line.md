@@ -9,11 +9,11 @@ infobox:
 
 ## History
 
-The line was first planned as the '''GTA Gray Line''' (<img class="chip-img" src="/images/bullet-gray.png" alt="GY" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 19 stations between Glenview High and Longport Keys West.
+The line was first planned as the '''GTA Gray Line''' (<img class="chip-img" src="/images/bullet-gray.svg" alt="GY" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 19 stations between Glenview High and Longport Keys West.
 
 ## Operations
 
-- '''Unnamed corridor (along the Gray line):''' runs local, serving all stops; shares the corridor with <a href="/wiki/Azure_line" class="chip-link" title="Azure line"><img class="chip-img" src="/images/bullet-azure.png" alt="AZ" loading="lazy"></a> [[Azure line]] (express) (see [[Express and local sections]]).
+- '''Unnamed corridor (along the Gray line):''' runs local, serving all stops; shares the corridor with <a href="/wiki/Azure_line" class="chip-link" title="Azure line"><img class="chip-img" src="/images/bullet-azure.svg" alt="AZ" loading="lazy"></a> [[Azure line]] (express) (see [[Express and local sections]]).
 
 ## Rolling stock
 

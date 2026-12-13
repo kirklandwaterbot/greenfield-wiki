@@ -8,13 +8,13 @@ infobox:
 
 ## History
 
-The line was first planned as the '''19CT Oxygen Line''' (<img class="chip-img" src="/images/bullet-oxygen.png" alt="OX" loading="lazy">), a subway line of the [[XIXth Century City Transit]] (19CT Deep Tube Lines (subway)) with 19 stations between Schlesisches Tor and Rue de L&#x27;Homme Tourrette.
+The line was first planned as the '''19CT Oxygen Line''' (<img class="chip-img" src="/images/bullet-oxygen.svg" alt="OX" loading="lazy">), a subway line of the [[XIXth Century City Transit]] (19CT Deep Tube Lines (subway)) with 19 stations between Schlesisches Tor and Rue de L&#x27;Homme Tourrette.
 
 Eglise Street - Nizier has since been renamed [[Eglise Stret - Nizier]]; Parc Montmartre has since been renamed [[Pare Montmartre]]; Schlesisches Tor has since been renamed [[Sehlesiches Tor]].
 
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Nitrogen_%28NI%29_line" class="chip-link" title="Nitrogen (NI) line"><img class="chip-img" src="/images/bullet-nitrogen.png" alt="NI" loading="lazy"></a> [[Nitrogen (NI) line]] between Place de l'Opéra and Place de mairie (see [[Interlined lines]]).
+- '''Shared track''' with <a href="/wiki/Nitrogen_%28NI%29_line" class="chip-link" title="Nitrogen (NI) line"><img class="chip-img" src="/images/bullet-nitrogen.svg" alt="NI" loading="lazy"></a> [[Nitrogen (NI) line]] between Place de l'Opéra and Place de mairie (see [[Interlined lines]]).
 
 ## Rolling stock
 

@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-Until November 2026 this line was the '''Zulu line''' (<img class="chip-img" src="/images/bullet-zulu.png" alt="ZU" loading="lazy"> ZU), shown in pink. It was renamed the Yankee line and recoloured green so that [[Shmar Union Station]], where it starts, no longer has two pink lines (the [[Pink line]] and the Zulu line).
+Until November 2026 this line was the '''Zulu line''' (<img class="chip-img" src="/images/bullet-zulu.svg" alt="ZU" loading="lazy"> ZU), shown in pink. It was renamed the Yankee line and recoloured green so that [[Shmar Union Station]], where it starts, no longer has two pink lines (the [[Pink line]] and the Zulu line).
 
 The line was first planned as the '''SML Zulu Line''', a commuter rail line of the [[ShmarLink]] (Shmar Outer (commuter rail)) with 16 stations between Shmar Union Station 🚆 and 서경 (Seogyeong) 🚆. In the same planning document the name Yankee belonged to a different line, a MATRA subway line between Bankhead and Takoma that was never built.
 

@@ -8,13 +8,13 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MINEOT Delta Line''' (<img class="chip-img" src="/images/bullet-delta.png" alt="δ" loading="lazy">), a subway line of the [[Mineopolis Transport]] (MINEOT Underground (subway)) with 8 stations between Western Mineopolis and Omega Stadium 🚆.
+The line was first planned as the '''MINEOT Delta Line''' (<img class="chip-img" src="/images/bullet-delta.svg" alt="δ" loading="lazy">), a subway line of the [[Mineopolis Transport]] (MINEOT Underground (subway)) with 8 stations between Western Mineopolis and Omega Stadium 🚆.
 
 Prospect has since been renamed [[Prospect Passage]]; Astoria has since been renamed [[Mount Street - Astoria]].
 
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Epsilon_%28%CE%B5%29_line" class="chip-link" title="Epsilon (ε) line"><img class="chip-img" src="/images/bullet-epsilon.png" alt="ε" loading="lazy"></a> [[Epsilon (ε) line]] between Highbrook Green and Omega Stadium (see [[Interlined lines]]).
+- '''Shared track''' with <a href="/wiki/Epsilon_%28%CE%B5%29_line" class="chip-link" title="Epsilon (ε) line"><img class="chip-img" src="/images/bullet-epsilon.svg" alt="ε" loading="lazy"></a> [[Epsilon (ε) line]] between Highbrook Green and Omega Stadium (see [[Interlined lines]]).
 
 ## Rolling stock
 

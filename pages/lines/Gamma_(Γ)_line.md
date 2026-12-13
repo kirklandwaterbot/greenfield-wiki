@@ -8,13 +8,13 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MINEOT Gamma Line''' (<img class="chip-img" src="/images/bullet-gamma.png" alt="Γ" loading="lazy">), a subway line of the [[Mineopolis Transport]] (MINEOT Underground (subway)) with 11 stations between Marina and Southern Mineopolis.
+The line was first planned as the '''MINEOT Gamma Line''' (<img class="chip-img" src="/images/bullet-gamma.svg" alt="Γ" loading="lazy">), a subway line of the [[Mineopolis Transport]] (MINEOT Underground (subway)) with 11 stations between Marina and Southern Mineopolis.
 
 Zetafield has since been renamed [[Marlborough Place - Zetafield]]; Komplex has since been renamed [[Komplex - Mineopolis]]; Astoria has since been renamed [[Mount Street - Astoria]].
 
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Beta_%28%CE%B2%29_line" class="chip-link" title="Beta (β) line"><img class="chip-img" src="/images/bullet-beta.png" alt="β" loading="lazy"></a> [[Beta (β) line]] between Regency Park and Marina (see [[Interlined lines]]).
+- '''Shared track''' with <a href="/wiki/Beta_%28%CE%B2%29_line" class="chip-link" title="Beta (β) line"><img class="chip-img" src="/images/bullet-beta.svg" alt="β" loading="lazy"></a> [[Beta (β) line]] between Regency Park and Marina (see [[Interlined lines]]).
 
 ## Rolling stock
 

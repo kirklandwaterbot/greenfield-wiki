@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''19CT Magnesium Line''' (<img class="chip-img" src="/images/bullet-magnesium.png" alt="MG" loading="lazy">), a commuter rail line of the [[XIXth Century City Transit]] (19CT Sub-Surface Lines (commuter rail)) with 3 stations between Anhalter Bahnhof 🚆 and Berlin - Friedenau.
+The line was first planned as the '''19CT Magnesium Line''' (<img class="chip-img" src="/images/bullet-magnesium.svg" alt="MG" loading="lazy">), a commuter rail line of the [[XIXth Century City Transit]] (19CT Sub-Surface Lines (commuter rail)) with 3 stations between Anhalter Bahnhof 🚆 and Berlin - Friedenau.
 
 Anhalter Bahnhof has since been renamed [[Anhalter Bahnof]].
 

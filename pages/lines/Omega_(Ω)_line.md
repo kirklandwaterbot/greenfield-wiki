@@ -7,7 +7,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''WCTS Omega Line''' (<img class="chip-img" src="/images/bullet-omega.png" alt="Ω" loading="lazy">), a subway line of the [[Weston City Transportation System]] with 2 stations between Weston Port and Weston Union Station 🚆.
+The line was first planned as the '''WCTS Omega Line''' (<img class="chip-img" src="/images/bullet-omega.svg" alt="Ω" loading="lazy">), a subway line of the [[Weston City Transportation System]] with 2 stations between Weston Port and Weston Union Station 🚆.
 
 ## Rolling stock
 

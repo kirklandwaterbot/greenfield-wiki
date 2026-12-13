@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''19CT Aluminum Line''' (<img class="chip-img" src="/images/bullet-aluminum.png" alt="AL" loading="lazy">), a commuter rail line of the [[XIXth Century City Transit]] (19CT Sub-Surface Lines (commuter rail)) with 3 stations between Anhalter Bahnhof 🚆 and Avenida da Ponte 🚆.
+The line was first planned as the '''19CT Aluminum Line''' (<img class="chip-img" src="/images/bullet-aluminum.svg" alt="AL" loading="lazy">), a commuter rail line of the [[XIXth Century City Transit]] (19CT Sub-Surface Lines (commuter rail)) with 3 stations between Anhalter Bahnhof 🚆 and Avenida da Ponte 🚆.
 
 Anhalter Bahnhof has since been renamed [[Anhalter Bahnof]].
 

@@ -9,13 +9,13 @@ infobox:
 
 ## History
 
-The line was first planned as the '''GTA Red Line''' (<img class="chip-img" src="/images/bullet-red.png" alt="RD" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 35 stations between Rowan &amp; Monroe and Sailport.
+The line was first planned as the '''GTA Red Line''' (<img class="chip-img" src="/images/bullet-red.svg" alt="RD" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 35 stations between Rowan &amp; Monroe and Sailport.
 
 GIA Short-Term Parking has since been renamed [[Short-Term Parking]]; GIA Long-Term Parking has since been renamed [[Long-Term Parking]]; Grant - Main Streets has since been renamed [[Grant - Main Sts]].
 
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Pink_line" class="chip-link" title="Pink line"><img class="chip-img" src="/images/bullet-pink.png" alt="PK" loading="lazy"></a> [[Pink line]] between Whitestone Park and Sailport (see [[Interlined lines]]).
+- '''Shared track''' with <a href="/wiki/Pink_line" class="chip-link" title="Pink line"><img class="chip-img" src="/images/bullet-pink.svg" alt="PK" loading="lazy"></a> [[Pink line]] between Whitestone Park and Sailport (see [[Interlined lines]]).
 
 ## Rolling stock
 

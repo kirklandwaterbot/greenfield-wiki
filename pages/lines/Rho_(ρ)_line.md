@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''TBDCR Rho Line''' (<img class="chip-img" src="/images/bullet-rho.png" alt="ρ" loading="lazy">), a subway line of the [[TBDC Railways]] (TBDCR Division A (subway)) with 2 stations between TBDC - Industry and TBDC Cruise Terminal.
+The line was first planned as the '''TBDCR Rho Line''' (<img class="chip-img" src="/images/bullet-rho.svg" alt="ρ" loading="lazy">), a subway line of the [[TBDC Railways]] (TBDCR Division A (subway)) with 2 stations between TBDC - Industry and TBDC Cruise Terminal.
 
 TBDC - Industry has since been renamed [[Industry]].
 

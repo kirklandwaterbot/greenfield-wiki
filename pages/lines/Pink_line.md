@@ -8,17 +8,17 @@ infobox:
 
 ## History
 
-The line was first planned as the '''GTA Pink Line''' (<img class="chip-img" src="/images/bullet-pink.png" alt="PK" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 27 stations between 42 St - Bryant Park and Sailport.
+The line was first planned as the '''GTA Pink Line''' (<img class="chip-img" src="/images/bullet-pink.svg" alt="PK" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 27 stations between 42 St - Bryant Park and Sailport.
 
 47-50 Streets - Rockefeller Center has since been renamed [[47-50 Sts - Rockefeller Center]]; Greenfield Courthouse has since been renamed [[Hall Street - Greenfield Courthouse]]; Hunterspoint has since been renamed [[Bridge Street - Hunterspoint]]; Komplex has since been renamed [[Komplex - Greenfield]]; GIA Short-Term Parking has since been renamed [[Short-Term Parking]]; GIA Long-Term Parking has since been renamed [[Long-Term Parking]]; Grant - Main Streets has since been renamed [[Grant - Main Sts]].
 
-In November 2026 the Pink and <a href="/wiki/Green_line" class="chip-link" title="Green line"><img class="chip-img" src="/images/bullet-green.png" alt="GR" loading="lazy"></a> [[Green line|Green]] lines swapped their western branches at [[Gammapier]]. The Pink line now runs from [[Shmar Union Station]] via [[Grand Central - 42 St]] and [[5 Av - 53rd St]], and the Green line took over the branch to [[42 St - Bryant Park]]. The Pink line also gained an express service, the <a href="/wiki/Pink_Express_line" class="chip-link" title="Pink Express line"><img class="chip-img" src="/images/bullet-pink-express.png" alt="&lt;PK&gt;" loading="lazy"></a> [[Pink Express line|Pink Express]].
+In November 2026 the Pink and <a href="/wiki/Green_line" class="chip-link" title="Green line"><img class="chip-img" src="/images/bullet-green.svg" alt="GR" loading="lazy"></a> [[Green line|Green]] lines swapped their western branches at [[Gammapier]]. The Pink line now runs from [[Shmar Union Station]] via [[Grand Central - 42 St]] and [[5 Av - 53rd St]], and the Green line took over the branch to [[42 St - Bryant Park]]. The Pink line also gained an express service, the <a href="/wiki/Pink_Express_line" class="chip-link" title="Pink Express line"><img class="chip-img" src="/images/bullet-pink-express.svg" alt="&lt;PK&gt;" loading="lazy"></a> [[Pink Express line|Pink Express]].
 
 ## Operations
 
-- '''Express service:''' <a href="/wiki/Pink_Express_line" class="chip-link" title="Pink Express line"><img class="chip-img" src="/images/bullet-pink-express.png" alt="&lt;PK&gt;" loading="lazy"></a> [[Pink Express line|Pink Express]] runs express between Shmar Union Station and Grand Central - 42 St, skipping the Park Avenue stations (see [[Express and local sections]]).
-- '''Park Avenue – Georgetown corridor:''' runs express, skipping Veteran Blvd, Eagle Point, Raisewell Plaza and Eagle Island; shares the corridor with <a href="/wiki/Purple_line" class="chip-link" title="Purple line"><img class="chip-img" src="/images/bullet-purple.png" alt="PR" loading="lazy"></a> [[Purple line]] (local) (see [[Express and local sections]]).
-- '''Shared track''' with <a href="/wiki/Red_line" class="chip-link" title="Red line"><img class="chip-img" src="/images/bullet-red.png" alt="RD" loading="lazy"></a> [[Red line]] between Whitestone Park and Sailport (see [[Interlined lines]]).
+- '''Express service:''' <a href="/wiki/Pink_Express_line" class="chip-link" title="Pink Express line"><img class="chip-img" src="/images/bullet-pink-express.svg" alt="&lt;PK&gt;" loading="lazy"></a> [[Pink Express line|Pink Express]] runs express between Shmar Union Station and Grand Central - 42 St, skipping the Park Avenue stations (see [[Express and local sections]]).
+- '''Park Avenue – Georgetown corridor:''' runs express, skipping Veteran Blvd, Eagle Point, Raisewell Plaza and Eagle Island; shares the corridor with <a href="/wiki/Purple_line" class="chip-link" title="Purple line"><img class="chip-img" src="/images/bullet-purple.svg" alt="PR" loading="lazy"></a> [[Purple line]] (local) (see [[Express and local sections]]).
+- '''Shared track''' with <a href="/wiki/Red_line" class="chip-link" title="Red line"><img class="chip-img" src="/images/bullet-red.svg" alt="RD" loading="lazy"></a> [[Red line]] between Whitestone Park and Sailport (see [[Interlined lines]]).
 
 ## Rolling stock
 

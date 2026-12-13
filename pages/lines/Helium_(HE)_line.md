@@ -8,11 +8,11 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MBTC Helium Line''' (<img class="chip-img" src="/images/bullet-helium.png" alt="HE" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Corporation]] (MBTC Conventional Rail (commuter rail)) with 10 stations between Oak Grove and Forest Hills West.
+The line was first planned as the '''MBTC Helium Line''' (<img class="chip-img" src="/images/bullet-helium.svg" alt="HE" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Corporation]] (MBTC Conventional Rail (commuter rail)) with 10 stations between Oak Grove and Forest Hills West.
 
 ## Operations
 
-- '''Oak Grove – Forest Hills West corridor:''' runs express, skipping Assembly, Haymarket, Downtown Crossing, Chinatown, Tufts Medical Center, Roxbury Crossing, Jackson Square, Stony Brook and Green Street; shares the corridor with <a href="/wiki/Lithium_%28LI%29_line" class="chip-link" title="Lithium (LI) line"><img class="chip-img" src="/images/bullet-lithium.png" alt="LI" loading="lazy"></a> [[Lithium (LI) line]] (express), <a href="/wiki/Hydrogen_%28HY%29_line" class="chip-link" title="Hydrogen (HY) line"><img class="chip-img" src="/images/bullet-hydrogen.png" alt="HY" loading="lazy"></a> [[Hydrogen (HY) line]] (local) (see [[Express and local sections]]).
+- '''Oak Grove – Forest Hills West corridor:''' runs express, skipping Assembly, Haymarket, Downtown Crossing, Chinatown, Tufts Medical Center, Roxbury Crossing, Jackson Square, Stony Brook and Green Street; shares the corridor with <a href="/wiki/Lithium_%28LI%29_line" class="chip-link" title="Lithium (LI) line"><img class="chip-img" src="/images/bullet-lithium.svg" alt="LI" loading="lazy"></a> [[Lithium (LI) line]] (express), <a href="/wiki/Hydrogen_%28HY%29_line" class="chip-link" title="Hydrogen (HY) line"><img class="chip-img" src="/images/bullet-hydrogen.svg" alt="HY" loading="lazy"></a> [[Hydrogen (HY) line]] (local) (see [[Express and local sections]]).
 
 ## Rolling stock
 

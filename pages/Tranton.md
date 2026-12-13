@@ -36,8 +36,8 @@ Tranton is a dynamic and exciting city that has something for everyone. With its
 ## Transit services
 
 - Total Services (6)
-- Subway Services (2):  <a href="/wiki/Orange_line" class="chip-link" title="Orange line"><img class="chip-img" src="/images/bullet-orange.png" alt="OR" loading="lazy"></a> <span class="chip" style="background:#61ed1a;color:#fff;border-radius:.8em;min-width:1.6em">α</span>
-- Commuter Rail Services (4):  <a href="/wiki/Cyan_line" class="chip-link" title="Cyan line"><img class="chip-img" src="/images/bullet-cyan.png" alt="CY" loading="lazy"></a> <a href="/wiki/Teal_line" class="chip-link" title="Teal line"><img class="chip-img" src="/images/bullet-teal.png" alt="TL" loading="lazy"></a> <a href="/wiki/Silver_line" class="chip-link" title="Silver line"><img class="chip-img" src="/images/bullet-silver.png" alt="SL" loading="lazy"></a> <a href="/wiki/Azure_line" class="chip-link" title="Azure line"><img class="chip-img" src="/images/bullet-azure.png" alt="AZ" loading="lazy"></a>
+- Subway Services (2):  <a href="/wiki/Orange_line" class="chip-link" title="Orange line"><img class="chip-img" src="/images/bullet-orange.svg" alt="OR" loading="lazy"></a> <span class="chip" style="background:#61ed1a;color:#fff;border-radius:.8em;min-width:1.6em">α</span>
+- Commuter Rail Services (4):  <a href="/wiki/Cyan_line" class="chip-link" title="Cyan line"><img class="chip-img" src="/images/bullet-cyan.svg" alt="CY" loading="lazy"></a> <a href="/wiki/Teal_line" class="chip-link" title="Teal line"><img class="chip-img" src="/images/bullet-teal.svg" alt="TL" loading="lazy"></a> <a href="/wiki/Silver_line" class="chip-link" title="Silver line"><img class="chip-img" src="/images/bullet-silver.svg" alt="SL" loading="lazy"></a> <a href="/wiki/Azure_line" class="chip-link" title="Azure line"><img class="chip-img" src="/images/bullet-azure.svg" alt="AZ" loading="lazy"></a>
 
 ## See also
 

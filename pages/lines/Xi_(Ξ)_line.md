@@ -8,11 +8,11 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MINEOT Xi Line''' (<img class="chip-img" src="/images/bullet-xi.png" alt="Ξ" loading="lazy">), a commuter rail line of the [[Mineopolis Transport]] (MINEOT Overground (commuter rail)) with 5 stations between MIA Terminal 3 ✈ and Farncombe 🚆.
+The line was first planned as the '''MINEOT Xi Line''' (<img class="chip-img" src="/images/bullet-xi.svg" alt="Ξ" loading="lazy">), a commuter rail line of the [[Mineopolis Transport]] (MINEOT Overground (commuter rail)) with 5 stations between MIA Terminal 3 ✈ and Farncombe 🚆.
 
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Nu_%28%CE%BD%29_line" class="chip-link" title="Nu (ν) line"><img class="chip-img" src="/images/bullet-nu.png" alt="ν" loading="lazy"></a> [[Nu (ν) line]] between MIA Terminal 2 and Farncombe (see [[Interlined lines]]).
+- '''Shared track''' with <a href="/wiki/Nu_%28%CE%BD%29_line" class="chip-link" title="Nu (ν) line"><img class="chip-img" src="/images/bullet-nu.svg" alt="ν" loading="lazy"></a> [[Nu (ν) line]] between MIA Terminal 2 and Farncombe (see [[Interlined lines]]).
 
 ## Rolling stock
 

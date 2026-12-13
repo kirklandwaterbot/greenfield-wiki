@@ -8,11 +8,11 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MBTC Lithium Line''' (<img class="chip-img" src="/images/bullet-lithium.png" alt="LI" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Corporation]] (MBTC Conventional Rail (commuter rail)) with 3 stations between Back Bay West🚆 and Forest Hills West.
+The line was first planned as the '''MBTC Lithium Line''' (<img class="chip-img" src="/images/bullet-lithium.svg" alt="LI" loading="lazy">), a commuter rail line of the [[Massachusetts Bay Transit Corporation]] (MBTC Conventional Rail (commuter rail)) with 3 stations between Back Bay West🚆 and Forest Hills West.
 
 ## Operations
 
-- '''Oak Grove – Forest Hills West corridor:''' runs express, skipping Roxbury Crossing, Jackson Square, Stony Brook and Green Street; shares the corridor with <a href="/wiki/Helium_%28HE%29_line" class="chip-link" title="Helium (HE) line"><img class="chip-img" src="/images/bullet-helium.png" alt="HE" loading="lazy"></a> [[Helium (HE) line]] (express), <a href="/wiki/Hydrogen_%28HY%29_line" class="chip-link" title="Hydrogen (HY) line"><img class="chip-img" src="/images/bullet-hydrogen.png" alt="HY" loading="lazy"></a> [[Hydrogen (HY) line]] (local) (see [[Express and local sections]]).
+- '''Oak Grove – Forest Hills West corridor:''' runs express, skipping Roxbury Crossing, Jackson Square, Stony Brook and Green Street; shares the corridor with <a href="/wiki/Helium_%28HE%29_line" class="chip-link" title="Helium (HE) line"><img class="chip-img" src="/images/bullet-helium.svg" alt="HE" loading="lazy"></a> [[Helium (HE) line]] (express), <a href="/wiki/Hydrogen_%28HY%29_line" class="chip-link" title="Hydrogen (HY) line"><img class="chip-img" src="/images/bullet-hydrogen.svg" alt="HY" loading="lazy"></a> [[Hydrogen (HY) line]] (local) (see [[Express and local sections]]).
 
 ## Rolling stock
 

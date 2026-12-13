@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''19CT Carbon Line''' (<img class="chip-img" src="/images/bullet-carbon.png" alt="CB" loading="lazy">), a subway line of the [[XIXth Century City Transit]] (19CT Deep Tube Lines (subway)) with 5 stations between Les Docks and Tour Eiffel.
+The line was first planned as the '''19CT Carbon Line''' (<img class="chip-img" src="/images/bullet-carbon.svg" alt="CB" loading="lazy">), a subway line of the [[XIXth Century City Transit]] (19CT Deep Tube Lines (subway)) with 5 stations between Les Docks and Tour Eiffel.
 
 Admiralty Arch has since been renamed [[Admiraulty Arch]].
 

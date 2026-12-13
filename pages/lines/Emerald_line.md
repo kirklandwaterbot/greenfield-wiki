@@ -8,13 +8,13 @@ infobox:
 
 ## History
 
-The line was first planned as the '''GTA Emerald Line''' (<img class="chip-img" src="/images/bullet-emerald.png" alt="EM" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 13 stations between Times Square - 42 Street 🚆 and Ashfield East Park.
+The line was first planned as the '''GTA Emerald Line''' (<img class="chip-img" src="/images/bullet-emerald.svg" alt="EM" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 13 stations between Times Square - 42 Street 🚆 and Ashfield East Park.
 
 Hall Street has since been renamed [[Hall Street - Greenfield Courthouse]].
 
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Green_line" class="chip-link" title="Green line"><img class="chip-img" src="/images/bullet-green.png" alt="GR" loading="lazy"></a> [[Green line]] between Olympia and Ashfield East Park (see [[Interlined lines]]).
+- '''Shared track''' with <a href="/wiki/Green_line" class="chip-link" title="Green line"><img class="chip-img" src="/images/bullet-green.svg" alt="GR" loading="lazy"></a> [[Green line]] between Olympia and Ashfield East Park (see [[Interlined lines]]).
 
 ## Rolling stock
 

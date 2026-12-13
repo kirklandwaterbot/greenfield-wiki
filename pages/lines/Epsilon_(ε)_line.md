@@ -8,11 +8,11 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MINEOT Epsilon Line''' (<img class="chip-img" src="/images/bullet-epsilon.png" alt="ε" loading="lazy">), a subway line of the [[Mineopolis Transport]] (MINEOT Underground (subway)) with 4 stations between Omega Stadium 🚆 and Farncombe 🚆.
+The line was first planned as the '''MINEOT Epsilon Line''' (<img class="chip-img" src="/images/bullet-epsilon.svg" alt="ε" loading="lazy">), a subway line of the [[Mineopolis Transport]] (MINEOT Underground (subway)) with 4 stations between Omega Stadium 🚆 and Farncombe 🚆.
 
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Delta_%28%CE%B4%29_line" class="chip-link" title="Delta (δ) line"><img class="chip-img" src="/images/bullet-delta.png" alt="δ" loading="lazy"></a> [[Delta (δ) line]] between Highbrook Green and Omega Stadium (see [[Interlined lines]]).
+- '''Shared track''' with <a href="/wiki/Delta_%28%CE%B4%29_line" class="chip-link" title="Delta (δ) line"><img class="chip-img" src="/images/bullet-delta.svg" alt="δ" loading="lazy"></a> [[Delta (δ) line]] between Highbrook Green and Omega Stadium (see [[Interlined lines]]).
 
 ## Rolling stock
 

@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''19CT Silicon Line''' (<img class="chip-img" src="/images/bullet-silicon.png" alt="SI" loading="lazy">), a commuter rail line of the [[XIXth Century City Transit]] (19CT Sub-Surface Lines (commuter rail)) with 3 stations between Gare du Nord 🚆 and Maison de Claude Monet.
+The line was first planned as the '''19CT Silicon Line''' (<img class="chip-img" src="/images/bullet-silicon.svg" alt="SI" loading="lazy">), a commuter rail line of the [[XIXth Century City Transit]] (19CT Sub-Surface Lines (commuter rail)) with 3 stations between Gare du Nord 🚆 and Maison de Claude Monet.
 
 Maison de Claude Monet has since been renamed [[Manison de Claude Monet]].
 

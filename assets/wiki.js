@@ -36,9 +36,58 @@
 		caption.textContent = label;
 		get("count").textContent = `${current + 1} / ${images.length}`;
 		get("original").href = url;
-		get("download").href = url;
+		const dl = get("download");
+		if (/\.svg(?:[?#]|$)/i.test(url)) {
+			const pngName = (url.split(/[?#]/)[0].split("/").pop() || "image").replace(/\.svg$/i, "") + ".png";
+			dl.dataset.svgUrl = url;
+			dl.download = pngName;
+			dl.href = url.replace(/\.svg(?=[?#]|$)/i, ".png");
+		} else {
+			delete dl.dataset.svgUrl;
+			dl.setAttribute("download", "");
+			dl.href = url;
+		}
 		get("prev").hidden = get("next").hidden = images.length < 2;
 	};
+	const triggerDownload = (href, name) => {
+		const a = document.createElement("a");
+		a.href = href;
+		a.download = name;
+		document.body.append(a);
+		a.click();
+		a.remove();
+	};
+	get("download").addEventListener("click", async e => {
+		const dl = e.currentTarget;
+		const svgUrl = dl.dataset.svgUrl;
+		if (!svgUrl || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+		e.preventDefault();
+		const filename = dl.download || "image.png";
+		try {
+			const img = new Image();
+			img.crossOrigin = "anonymous";
+			await new Promise((resolve, reject) => {
+				img.onload = resolve;
+				img.onerror = reject;
+				img.src = svgUrl;
+			});
+			const nw = img.naturalWidth || 300;
+			const nh = img.naturalHeight || 300;
+			const maxDim = 1200;
+			const scale = maxDim / Math.max(nw, nh);
+			const canvas = document.createElement("canvas");
+			canvas.width = Math.max(1, Math.round(nw * scale));
+			canvas.height = Math.max(1, Math.round(nh * scale));
+			canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
+			const blob = await new Promise(resolve => canvas.toBlob(resolve, "image/png"));
+			if (!blob) throw new Error("PNG export failed");
+			const objUrl = URL.createObjectURL(blob);
+			triggerDownload(objUrl, filename);
+			setTimeout(() => URL.revokeObjectURL(objUrl), 4000);
+		} catch (_) {
+			triggerDownload(dl.href, filename);
+		}
+	});
 	photo.addEventListener("error", () => { photo.hidden = true; get("error").hidden = false; });
 	const open = (index, element) => {
 		trigger = element;

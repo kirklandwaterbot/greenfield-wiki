@@ -14,7 +14,7 @@ See [[Transit agencies]] for every agency.
 ## Lines
 
 <table class="wikitable"><tr><th>Bullet</th><th>Line</th><th>Mode</th><th>Stations</th><th>Route</th></tr>
-<tr><td><a href="/wiki/Sulfur_line" class="chip-link" title="Sulfur line"><img class="chip-img big" src="/images/bullet-sulfur.png" alt="SU" loading="lazy"></a></td><td>[[Sulfur line]]</td><td>Light rail</td><td>4</td><td>[[Vaniyskaya]] – [[Rizhevka]]</td></tr>
+<tr><td><a href="/wiki/Sulfur_line" class="chip-link" title="Sulfur line"><img class="chip-img big" src="/images/bullet-sulfur.svg" alt="SU" loading="lazy"></a></td><td>[[Sulfur line]]</td><td>Light rail</td><td>4</td><td>[[Vaniyskaya]] – [[Rizhevka]]</td></tr>
 </table>
 
 ## See also

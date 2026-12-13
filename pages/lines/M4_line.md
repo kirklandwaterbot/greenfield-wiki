@@ -7,7 +7,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MTM Mattupolis 4 Line''' (<img class="chip-img" src="/images/bullet-m4.png" alt="M4" loading="lazy">), a subway line of the [[Mattupolis Metro]] with 6 stations between Mattupolis Pacific Central and Granby.
+The line was first planned as the '''MTM Mattupolis 4 Line''' (<img class="chip-img" src="/images/bullet-m4.svg" alt="M4" loading="lazy">), a subway line of the [[Mattupolis Metro]] with 6 stations between Mattupolis Pacific Central and Granby.
 
 ## Rolling stock
 

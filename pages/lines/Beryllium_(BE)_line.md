@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MBTC Beryllium Line''' (<img class="chip-img" src="/images/bullet-beryllium.png" alt="BE" loading="lazy">), a subway line of the [[Massachusetts Bay Transit Corporation]] (MBTC Heavy Rail (subway)) with 12 stations between Bowdoin and Wonderland.
+The line was first planned as the '''MBTC Beryllium Line''' (<img class="chip-img" src="/images/bullet-beryllium.svg" alt="BE" loading="lazy">), a subway line of the [[Massachusetts Bay Transit Corporation]] (MBTC Heavy Rail (subway)) with 12 stations between Bowdoin and Wonderland.
 
 ## Rolling stock
 

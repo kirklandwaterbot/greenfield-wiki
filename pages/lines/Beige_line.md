@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''GTA Beige Line''' (<img class="chip-img" src="/images/bullet-beige.png" alt="BG" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 11 stations between 七草中央町駅 (Nanakusa Central City) and Melrose East.
+The line was first planned as the '''GTA Beige Line''' (<img class="chip-img" src="/images/bullet-beige.svg" alt="BG" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 11 stations between 七草中央町駅 (Nanakusa Central City) and Melrose East.
 
 七草中央町駅 (Nanakusa Central City) has since been renamed [[Nanakusa-Chūōchō]]; 京慧中央 (Kyokei Central) has since been renamed [[Kyōkei-Chūō]].
 

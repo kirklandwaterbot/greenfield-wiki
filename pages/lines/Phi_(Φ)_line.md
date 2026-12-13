@@ -8,13 +8,13 @@ infobox:
 
 ## History
 
-The line was first planned as the '''SKMRC Phi Line''' (<img class="chip-img" src="/images/bullet-phi.png" alt="Φ" loading="lazy">), a commuter rail line of the [[Sayama, Kyokei and Matsuhama Railway Company]] with 50 stations between Gare du Nord 🚆 and Boston South Station 🚆.
+The line was first planned as the '''SKMRC Phi Line''' (<img class="chip-img" src="/images/bullet-phi.svg" alt="Φ" loading="lazy">), a commuter rail line of the [[Sayama, Kyokei and Matsuhama Railway Company]] with 50 stations between Gare du Nord 🚆 and Boston South Station 🚆.
 
 Sayama South (佐山南) has since been renamed [[Sayama-Minami]]; Wellesley Square has since been renamed [[Wellsley Square]]; Wellesley Hills has since been renamed [[Wellsley Hills]]; Wellesley Farms has since been renamed [[Wellsley Farms]]; Lansdowne has since been renamed [[Landsdowne]].
 
 ## Operations
 
-- '''Sayama South – Boston South Station:''' runs local, serving all stops; shares the corridor with <a href="/wiki/Hydrogen_%28HY%29_line" class="chip-link" title="Hydrogen (HY) line"><img class="chip-img" src="/images/bullet-hydrogen.png" alt="HY" loading="lazy"></a> [[Hydrogen (HY) line]] (express) (see [[Express and local sections]]).
+- '''Sayama South – Boston South Station:''' runs local, serving all stops; shares the corridor with <a href="/wiki/Hydrogen_%28HY%29_line" class="chip-link" title="Hydrogen (HY) line"><img class="chip-img" src="/images/bullet-hydrogen.svg" alt="HY" loading="lazy"></a> [[Hydrogen (HY) line]] (express) (see [[Express and local sections]]).
 
 ## Rolling stock
 

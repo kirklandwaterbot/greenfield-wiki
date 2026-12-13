@@ -8,11 +8,11 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MINEOT Beta Line''' (<img class="chip-img" src="/images/bullet-beta.png" alt="β" loading="lazy">), a subway line of the [[Mineopolis Transport]] (MINEOT Underground (subway)) with 5 stations between Marina and Farncombe.
+The line was first planned as the '''MINEOT Beta Line''' (<img class="chip-img" src="/images/bullet-beta.svg" alt="β" loading="lazy">), a subway line of the [[Mineopolis Transport]] (MINEOT Underground (subway)) with 5 stations between Marina and Farncombe.
 
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Gamma_%28%CE%93%29_line" class="chip-link" title="Gamma (Γ) line"><img class="chip-img" src="/images/bullet-gamma.png" alt="Γ" loading="lazy"></a> [[Gamma (Γ) line]] between Regency Park and Marina (see [[Interlined lines]]).
+- '''Shared track''' with <a href="/wiki/Gamma_%28%CE%93%29_line" class="chip-link" title="Gamma (Γ) line"><img class="chip-img" src="/images/bullet-gamma.svg" alt="Γ" loading="lazy"></a> [[Gamma (Γ) line]] between Regency Park and Marina (see [[Interlined lines]]).
 
 ## Rolling stock
 

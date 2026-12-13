@@ -7,7 +7,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''SMRT Chromium Line''' (<img class="chip-img" src="/images/bullet-chromium.png" alt="CR" loading="lazy">), a subway line of the [[Seogyeong Mass Rapid Transit]] with 4 stations between 지초 (Jicho) and 펀랜드 (Funland).
+The line was first planned as the '''SMRT Chromium Line''' (<img class="chip-img" src="/images/bullet-chromium.svg" alt="CR" loading="lazy">), a subway line of the [[Seogyeong Mass Rapid Transit]] with 4 stations between 지초 (Jicho) and 펀랜드 (Funland).
 
 펀랜드 (Funland) has since been renamed [[Funland - Seogyeong]].
 

@@ -9,13 +9,13 @@ infobox:
 
 ## History
 
-The line was first planned as the '''GTA Yellow Line''' (<img class="chip-img" src="/images/bullet-yellow.png" alt="YL" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 34 stations between World Trade Center and Greenfield Eastern University. It was later extended beyond World Trade Center through [[NASA Town]] to [[NIC Trainway Station]], giving it 36 stations.
+The line was first planned as the '''GTA Yellow Line''' (<img class="chip-img" src="/images/bullet-yellow.svg" alt="YL" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 34 stations between World Trade Center and Greenfield Eastern University. It was later extended beyond World Trade Center through [[NASA Town]] to [[NIC Trainway Station]], giving it 36 stations.
 
 大岳山 (Ōtake Mountain) has since been renamed [[Ōtakesan]]; 意江 (Iegō) has since been renamed [[Ie]]; 城苑川 (Joen River) has since been renamed [[Jōengawa]]; Komplex has since been renamed [[Komplex - Greenfield]]; GIA Short-Term Parking has since been renamed [[Short-Term Parking]].
 
 ## Operations
 
-- '''Sonora River – GIA Short-Term Parking corridor:''' runs express, skipping North Los Llanos and North Rio Pueblo; shares the corridor with <a href="/wiki/Purple_line" class="chip-link" title="Purple line"><img class="chip-img" src="/images/bullet-purple.png" alt="PR" loading="lazy"></a> [[Purple line]] (local) (see [[Express and local sections]]).
+- '''Sonora River – GIA Short-Term Parking corridor:''' runs express, skipping North Los Llanos and North Rio Pueblo; shares the corridor with <a href="/wiki/Purple_line" class="chip-link" title="Purple line"><img class="chip-img" src="/images/bullet-purple.svg" alt="PR" loading="lazy"></a> [[Purple line]] (local) (see [[Express and local sections]]).
 
 ## Rolling stock
 

@@ -16,8 +16,8 @@ The city is named after the volcano that towers over it. An old eruption buried 
 ## Transit services
 
 - Total Services (2)
-- Commuter Rail Service (1):  <a href="/wiki/Cyan_line" class="chip-link" title="Cyan line"><img class="chip-img" src="/images/bullet-cyan.png" alt="CY" loading="lazy"></a>
-- Subway Service (1):  <a href="/wiki/Eta_line" class="chip-link" title="Eta line"><img class="chip-img" src="/images/bullet-eta.png" alt="η" loading="lazy"></a>
+- Commuter Rail Service (1):  <a href="/wiki/Cyan_line" class="chip-link" title="Cyan line"><img class="chip-img" src="/images/bullet-cyan.svg" alt="CY" loading="lazy"></a>
+- Subway Service (1):  <a href="/wiki/Eta_line" class="chip-link" title="Eta line"><img class="chip-img" src="/images/bullet-eta.svg" alt="η" loading="lazy"></a>
 
 ## See also
 

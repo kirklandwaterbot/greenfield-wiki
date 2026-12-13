@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''TBDCR Omicron Line''' (<img class="chip-img" src="/images/bullet-omicron.png" alt="ο" loading="lazy">), a subway line of the [[TBDC Railways]] (TBDCR Division A (subway)) with 5 stations between Duckville and TBDC Aquatics.
+The line was first planned as the '''TBDCR Omicron Line''' (<img class="chip-img" src="/images/bullet-omicron.svg" alt="ο" loading="lazy">), a subway line of the [[TBDC Railways]] (TBDCR Division A (subway)) with 5 stations between Duckville and TBDC Aquatics.
 
 ## Rolling stock
 

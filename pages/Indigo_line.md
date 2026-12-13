@@ -2,7 +2,7 @@
 categories: [Lines, Former lines]
 infobox:
   title: "Indigo line"
-  logo: "bullet-indigo.png"
+  logo: "bullet-indigo.svg"
   color: "#4B0082"
   Status: "Discontinued (November 2026)"
   Operator: "[[Greenfield Transit Authority]]"
@@ -10,18 +10,18 @@ infobox:
   Route: "[[Grand Central - 42 St]] – [[Palma]]"
   Rolling stock: "MNR M8"
 ---
-The '''Indigo line''' (<a href="/wiki/Indigo_line" class="chip-link" title="Indigo line"><img class="chip-img" src="/images/bullet-indigo.png" alt="IN" loading="lazy"></a>) was a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) between [[Grand Central - 42 St]] and [[Palma]]. It was discontinued permanently in November 2026.
+The '''Indigo line''' (<a href="/wiki/Indigo_line" class="chip-link" title="Indigo line"><img class="chip-img" src="/images/bullet-indigo.svg" alt="IN" loading="lazy"></a>) was a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) between [[Grand Central - 42 St]] and [[Palma]]. It was discontinued permanently in November 2026.
 
 ## History
 
 The line was first planned as the '''GTA Indigo Line''', a commuter rail line with 15 stations between Grand Central - 42 St and Palma. 8 Ave - 50 St was later renamed [[8 Av - 50th Street]].
 
-In November 2026 the GTA withdrew the Indigo line for good. Its two halves were taken over by neighbouring lines: the <a href="/wiki/Maroon_line" class="chip-link" title="Maroon line"><img class="chip-img" src="/images/bullet-maroon.png" alt="MR" loading="lazy"></a> [[Maroon line]] became a full loop through Grand Central - 42 St, and the <a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.png" alt="BR" loading="lazy"></a> [[Brown line]] was extended back to Palma via [[GIA Terminal 1]], [[Lannex]] and [[Dawson River]]. Its depot siding at Grand Central - 42 St was removed.
+In November 2026 the GTA withdrew the Indigo line for good. Its two halves were taken over by neighbouring lines: the <a href="/wiki/Maroon_line" class="chip-link" title="Maroon line"><img class="chip-img" src="/images/bullet-maroon.svg" alt="MR" loading="lazy"></a> [[Maroon line]] became a full loop through Grand Central - 42 St, and the <a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.svg" alt="BR" loading="lazy"></a> [[Brown line]] was extended back to Palma via [[GIA Terminal 1]], [[Lannex]] and [[Dawson River]]. Its depot siding at Grand Central - 42 St was removed.
 
 ## Former operations
 
-- '''Shared track''' with <a href="/wiki/Maroon_line" class="chip-link" title="Maroon line"><img class="chip-img" src="/images/bullet-maroon.png" alt="MR" loading="lazy"></a> [[Maroon line]] between Ashfield Park and Grand Central - 42 Street.
-- '''Shared track''' with <a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.png" alt="BR" loading="lazy"></a> [[Brown line]] between Ashfield East and Palma.
+- '''Shared track''' with <a href="/wiki/Maroon_line" class="chip-link" title="Maroon line"><img class="chip-img" src="/images/bullet-maroon.svg" alt="MR" loading="lazy"></a> [[Maroon line]] between Ashfield Park and Grand Central - 42 Street.
+- '''Shared track''' with <a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.svg" alt="BR" loading="lazy"></a> [[Brown line]] between Ashfield East and Palma.
 
 ## Rolling stock
 

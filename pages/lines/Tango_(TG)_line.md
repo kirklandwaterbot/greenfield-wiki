@@ -8,13 +8,13 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MATRA Tango Line''' (<img class="chip-img" src="/images/bullet-tango.png" alt="TG" loading="lazy">), a subway line of the [[Metropolitan Atlanta Transit and Rail Authority]] with 14 stations between Hamilton E. Holmes and Takoma.
+The line was first planned as the '''MATRA Tango Line''' (<img class="chip-img" src="/images/bullet-tango.svg" alt="TG" loading="lazy">), a subway line of the [[Metropolitan Atlanta Transit and Rail Authority]] with 14 stations between Hamilton E. Holmes and Takoma.
 
 ## Operations
 
 The Tango line runs between [[Takoma]] and [[Hamilton E. Holmes]]. At Takoma it uses platforms 3 and 4, rebuilt in November 2026.
 
-- '''Local''' between [[Five Points]] and [[Ashby]], stopping at [[GWCC/CNN Center]] and [[Vine City]], while the <a href="/wiki/Sierra_%28SR%29_line" class="chip-link" title="Sierra (SR) line"><img class="chip-img" src="/images/bullet-sierra.png" alt="SR" loading="lazy"></a> [[Sierra (SR) line]] runs express on its own tracks. Tango uses platforms 3 and 4 at Five Points.
+- '''Local''' between [[Five Points]] and [[Ashby]], stopping at [[GWCC/CNN Center]] and [[Vine City]], while the <a href="/wiki/Sierra_%28SR%29_line" class="chip-link" title="Sierra (SR) line"><img class="chip-img" src="/images/bullet-sierra.svg" alt="SR" loading="lazy"></a> [[Sierra (SR) line]] runs express on its own tracks. Tango uses platforms 3 and 4 at Five Points.
 
 See [[Express and local sections]].
 

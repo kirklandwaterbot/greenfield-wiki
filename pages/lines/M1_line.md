@@ -7,14 +7,14 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MTM Mattupolis 1 Line''' (<img class="chip-img" src="/images/bullet-m1.png" alt="M1" loading="lazy">), a subway line of the [[Mattupolis Metro]] with 11 stations between Northeast Mattupolis and Medford.
+The line was first planned as the '''MTM Mattupolis 1 Line''' (<img class="chip-img" src="/images/bullet-m1.svg" alt="M1" loading="lazy">), a subway line of the [[Mattupolis Metro]] with 11 stations between Northeast Mattupolis and Medford.
 
 Southampton has since been renamed [[Southhampton]].
 
 ## Operations
 
-- '''Hastings Junction – Medford corridor:''' runs express, skipping Hastings, Hastings Riverside and Hastings West; shares the corridor with <a href="/wiki/Teal_line" class="chip-link" title="Teal line"><img class="chip-img" src="/images/bullet-teal.png" alt="TL" loading="lazy"></a> [[Teal line]] (local) (see [[Express and local sections]]).
-- '''Shared track''' with <a href="/wiki/M3_line" class="chip-link" title="M3 line"><img class="chip-img" src="/images/bullet-m3.png" alt="M3" loading="lazy"></a> [[M3 line]] between Mattupolis Pacific Central and North Mattupolis (see [[Interlined lines]]).
+- '''Hastings Junction – Medford corridor:''' runs express, skipping Hastings, Hastings Riverside and Hastings West; shares the corridor with <a href="/wiki/Teal_line" class="chip-link" title="Teal line"><img class="chip-img" src="/images/bullet-teal.svg" alt="TL" loading="lazy"></a> [[Teal line]] (local) (see [[Express and local sections]]).
+- '''Shared track''' with <a href="/wiki/M3_line" class="chip-link" title="M3 line"><img class="chip-img" src="/images/bullet-m3.svg" alt="M3" loading="lazy"></a> [[M3 line]] between Mattupolis Pacific Central and North Mattupolis (see [[Interlined lines]]).
 
 ## Rolling stock
 

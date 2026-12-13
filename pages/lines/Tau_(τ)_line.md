@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''SKMRC Tau Line''' (<img class="chip-img" src="/images/bullet-tau.png" alt="τ" loading="lazy">), a commuter rail line of the [[Sayama, Kyokei and Matsuhama Railway Company]] with 6 stations between Matsuhama (松 浜) and Sayama (佐山) 🚆.
+The line was first planned as the '''SKMRC Tau Line''' (<img class="chip-img" src="/images/bullet-tau.svg" alt="τ" loading="lazy">), a commuter rail line of the [[Sayama, Kyokei and Matsuhama Railway Company]] with 6 stations between Matsuhama (松 浜) and Sayama (佐山) 🚆.
 
 ## Rolling stock
 

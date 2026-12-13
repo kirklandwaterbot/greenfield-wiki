@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MINEOT Zeta Line''' (<img class="chip-img" src="/images/bullet-zeta.png" alt="ζ" loading="lazy">), a subway line of the [[Mineopolis Transport]] (MINEOT Underground (subway)) with 7 stations between TBDC - Downtown and Western Mineopolis.
+The line was first planned as the '''MINEOT Zeta Line''' (<img class="chip-img" src="/images/bullet-zeta.svg" alt="ζ" loading="lazy">), a subway line of the [[Mineopolis Transport]] (MINEOT Underground (subway)) with 7 stations between TBDC - Downtown and Western Mineopolis.
 
 ## Rolling stock
 

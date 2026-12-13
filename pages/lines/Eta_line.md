@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''SKMRC Eta Line''' (<img class="chip-img" src="/images/bullet-eta.png" alt="η" loading="lazy">), a subway line of the [[Sayama, Kyokei and Matsuhama Railway Company]] with 6 stations between Sayama South (佐山南) 🚆 and Porto Industrial.
+The line was first planned as the '''SKMRC Eta Line''' (<img class="chip-img" src="/images/bullet-eta.svg" alt="η" loading="lazy">), a subway line of the [[Sayama, Kyokei and Matsuhama Railway Company]] with 6 stations between Sayama South (佐山南) 🚆 and Porto Industrial.
 
 Sayama South (佐山南) has since been renamed [[Sayama-Minami]].
 

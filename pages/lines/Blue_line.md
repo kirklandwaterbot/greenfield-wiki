@@ -8,13 +8,13 @@ infobox:
 
 ## History
 
-The line was first planned as the '''GTA Blue Line''' (<img class="chip-img" src="/images/bullet-blue.png" alt="BL" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 43 stations between Northern Mineopolis and Lannex.
+The line was first planned as the '''GTA Blue Line''' (<img class="chip-img" src="/images/bullet-blue.svg" alt="BL" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 43 stations between Northern Mineopolis and Lannex.
 
 指ヶ谷シーサイド (Sagayadani Seaside) has since been renamed [[Sashigaya Seaside]]; 国際展示場 (International Exhibition Center) has since been renamed [[Kokusai-Tenjijō]]; 西国洲 (Nishikokushu) has since been renamed [[Saigokushū]]; 京慧西 (Kyokei West) has since been renamed [[Kyōkei-Nishi]]; 大岳山 (Ōtake Mountain) has since been renamed [[Ōtakesan]]; 神居橋 (Kamii Bridge) has since been renamed [[Kamuibashi]]; 42 Street - Port Authority Bus Terminal has since been renamed [[42nd Street - PABT]]; 8 Ave - 50 Street has since been renamed [[8 Av - 50th Street]]; Bridge Street has since been renamed [[Bridge Street - Hunterspoint]]; Hall Street has since been renamed [[Hall Street - Greenfield Courthouse]].
 
 ## Operations
 
-- '''Thomas Collins International Airport – Kalvin Hills corridor:''' runs express, skipping Landport, Prospect Passage, Mount St and Beaver Blvd; shares the corridor with <a href="/wiki/Orange_line" class="chip-link" title="Orange line"><img class="chip-img" src="/images/bullet-orange.png" alt="OR" loading="lazy"></a> [[Orange line]] (local) (see [[Express and local sections]]).
+- '''Thomas Collins International Airport – Kalvin Hills corridor:''' runs express, skipping Landport, Prospect Passage, Mount St and Beaver Blvd; shares the corridor with <a href="/wiki/Orange_line" class="chip-link" title="Orange line"><img class="chip-img" src="/images/bullet-orange.svg" alt="OR" loading="lazy"></a> [[Orange line]] (local) (see [[Express and local sections]]).
 
 ## Rolling stock
 

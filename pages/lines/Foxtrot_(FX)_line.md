@@ -7,13 +7,13 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MATRA Foxtrot Line''' (<img class="chip-img" src="/images/bullet-foxtrot.png" alt="FX" loading="lazy">), a subway line of the [[Metropolitan Atlanta Transit and Rail Authority]] with 21 stations between Shmar Beach and Hartsfield- Jackson Atlanta International Airport ✈.
+The line was first planned as the '''MATRA Foxtrot Line''' (<img class="chip-img" src="/images/bullet-foxtrot.svg" alt="FX" loading="lazy">), a subway line of the [[Metropolitan Atlanta Transit and Rail Authority]] with 21 stations between Shmar Beach and Hartsfield- Jackson Atlanta International Airport ✈.
 
 ## Operations
 
 The Foxtrot line runs between [[Shmar Beach]] and [[College Park]], and is the only line serving the stations south of Five Points to College Park.
 
-- '''Local''' between [[Lindbergh Center]] and [[Five Points]], stopping at every station, while the <a href="/wiki/Sierra_%28SR%29_line" class="chip-link" title="Sierra (SR) line"><img class="chip-img" src="/images/bullet-sierra.png" alt="SR" loading="lazy"></a> [[Sierra (SR) line]] runs express on its own tracks, calling only at [[North Avenue]].
+- '''Local''' between [[Lindbergh Center]] and [[Five Points]], stopping at every station, while the <a href="/wiki/Sierra_%28SR%29_line" class="chip-link" title="Sierra (SR) line"><img class="chip-img" src="/images/bullet-sierra.svg" alt="SR" loading="lazy"></a> [[Sierra (SR) line]] runs express on its own tracks, calling only at [[North Avenue]].
 - Until November 2026 it shared track with the Sierra line between Lindbergh Center and the airport; the two lines now run separately (deinterlined).
 
 See [[Express and local sections]].

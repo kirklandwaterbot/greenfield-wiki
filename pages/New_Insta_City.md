@@ -10,7 +10,7 @@ West of Midtown Manhattan. It has buildings from shows and games such as Breakin
 
 ## History
 
-New Insta City is a studio town. Film and game studios built their sets here because land was cheap and the weather reliable, and when productions finished, the sets were left standing. Over time people moved into them, and the city grew up around the old backlots. Visitors come to walk through buildings they know from the screen. The <a href="/wiki/Green_line" class="chip-link" title="Green line"><img class="chip-img" src="/images/bullet-green.png" alt="GR" loading="lazy"></a> [[Green line]] and <a href="/wiki/Emerald_line" class="chip-link" title="Emerald line"><img class="chip-img" src="/images/bullet-emerald.png" alt="EM" loading="lazy"></a> [[Emerald line]] of the [[Greenfield Transit Authority]] bring them in.
+New Insta City is a studio town. Film and game studios built their sets here because land was cheap and the weather reliable, and when productions finished, the sets were left standing. Over time people moved into them, and the city grew up around the old backlots. Visitors come to walk through buildings they know from the screen. The <a href="/wiki/Green_line" class="chip-link" title="Green line"><img class="chip-img" src="/images/bullet-green.svg" alt="GR" loading="lazy"></a> [[Green line]] and <a href="/wiki/Emerald_line" class="chip-link" title="Emerald line"><img class="chip-img" src="/images/bullet-emerald.svg" alt="EM" loading="lazy"></a> [[Emerald line]] of the [[Greenfield Transit Authority]] bring them in.
 
 ## Airport
 
@@ -18,7 +18,7 @@ New Insta City is a studio town. Film and game studios built their sets here bec
 
 ## Transit services
 
-- Subway Services (3):  <a href="/wiki/Green_line" class="chip-link" title="Green line"><img class="chip-img" src="/images/bullet-green.png" alt="GR" loading="lazy"></a> <a href="/wiki/Emerald_line" class="chip-link" title="Emerald line"><img class="chip-img" src="/images/bullet-emerald.png" alt="EM" loading="lazy"></a> <a href="/wiki/Yellow_line" class="chip-link" title="Yellow line"><img class="chip-img" src="/images/bullet-yellow.png" alt="YL" loading="lazy"></a>
+- Subway Services (3):  <a href="/wiki/Green_line" class="chip-link" title="Green line"><img class="chip-img" src="/images/bullet-green.svg" alt="GR" loading="lazy"></a> <a href="/wiki/Emerald_line" class="chip-link" title="Emerald line"><img class="chip-img" src="/images/bullet-emerald.svg" alt="EM" loading="lazy"></a> <a href="/wiki/Yellow_line" class="chip-link" title="Yellow line"><img class="chip-img" src="/images/bullet-yellow.svg" alt="YL" loading="lazy"></a>
 
 ## See also
 

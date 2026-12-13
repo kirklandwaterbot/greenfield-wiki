@@ -8,11 +8,11 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MINEOT Nu Line''' (<img class="chip-img" src="/images/bullet-nu.png" alt="ν" loading="lazy">), a commuter rail line of the [[Mineopolis Transport]] (MINEOT Overground (commuter rail)) with 13 stations between Rizhevka (Рижевка) and Farncombe 🚆.
+The line was first planned as the '''MINEOT Nu Line''' (<img class="chip-img" src="/images/bullet-nu.svg" alt="ν" loading="lazy">), a commuter rail line of the [[Mineopolis Transport]] (MINEOT Overground (commuter rail)) with 13 stations between Rizhevka (Рижевка) and Farncombe 🚆.
 
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Xi_%28%CE%9E%29_line" class="chip-link" title="Xi (Ξ) line"><img class="chip-img" src="/images/bullet-xi.png" alt="Ξ" loading="lazy"></a> [[Xi (Ξ) line]] between MIA Terminal 2 and Farncombe (see [[Interlined lines]]).
+- '''Shared track''' with <a href="/wiki/Xi_%28%CE%9E%29_line" class="chip-link" title="Xi (Ξ) line"><img class="chip-img" src="/images/bullet-xi.svg" alt="Ξ" loading="lazy"></a> [[Xi (Ξ) line]] between MIA Terminal 2 and Farncombe (see [[Interlined lines]]).
 
 ## Rolling stock
 

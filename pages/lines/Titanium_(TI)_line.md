@@ -7,7 +7,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''SMRT Titanium Line''' (<img class="chip-img" src="/images/bullet-titanium.png" alt="TI" loading="lazy">), a subway line of the [[Seogyeong Mass Rapid Transit]] with 3 stations between 지초 (Jicho) and 서경공항 (Seogyeong City Airport).
+The line was first planned as the '''SMRT Titanium Line''' (<img class="chip-img" src="/images/bullet-titanium.svg" alt="TI" loading="lazy">), a subway line of the [[Seogyeong Mass Rapid Transit]] with 3 stations between 지초 (Jicho) and 서경공항 (Seogyeong City Airport).
 
 ## Rolling stock
 

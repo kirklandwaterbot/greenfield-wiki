@@ -7,7 +7,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''SMRT Vanadium Line''' (<img class="chip-img" src="/images/bullet-vanadium.png" alt="VD" loading="lazy">), a subway line of the [[Seogyeong Mass Rapid Transit]] with 3 stations between 서경서부 (Seogyeong West) and 서경공항 (Seogyeong City Airport).
+The line was first planned as the '''SMRT Vanadium Line''' (<img class="chip-img" src="/images/bullet-vanadium.svg" alt="VD" loading="lazy">), a subway line of the [[Seogyeong Mass Rapid Transit]] with 3 stations between 서경서부 (Seogyeong West) and 서경공항 (Seogyeong City Airport).
 
 ## Rolling stock
 

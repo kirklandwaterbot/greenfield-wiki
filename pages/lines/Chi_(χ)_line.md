@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''SKMRC Chi Line''' (<img class="chip-img" src="/images/bullet-chi.png" alt="χ" loading="lazy">), a commuter rail line of the [[Sayama, Kyokei and Matsuhama Railway Company]] with 10 stations between Union Square and Matsuhama (松 浜).
+The line was first planned as the '''SKMRC Chi Line''' (<img class="chip-img" src="/images/bullet-chi.svg" alt="χ" loading="lazy">), a commuter rail line of the [[Sayama, Kyokei and Matsuhama Railway Company]] with 10 stations between Union Square and Matsuhama (松 浜).
 
 Nagaura (なかうら) has since been renamed [[Nakaura]].
 

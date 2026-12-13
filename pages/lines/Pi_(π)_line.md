@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''TBDCR Pi Line''' (<img class="chip-img" src="/images/bullet-pi.png" alt="π" loading="lazy">), a subway line of the [[TBDC Railways]] (TBDCR Division A (subway)) with 5 stations between MIA Terminal 3 and Independence Square.
+The line was first planned as the '''TBDCR Pi Line''' (<img class="chip-img" src="/images/bullet-pi.svg" alt="π" loading="lazy">), a subway line of the [[TBDC Railways]] (TBDCR Division A (subway)) with 5 stations between MIA Terminal 3 and Independence Square.
 
 ## Rolling stock
 

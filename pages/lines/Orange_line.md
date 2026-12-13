@@ -9,13 +9,13 @@ infobox:
 
 ## History
 
-The line was first planned as the '''GTA Orange Line''' (<img class="chip-img" src="/images/bullet-orange.png" alt="OR" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 43 stations between Northwestern Mineopolis and Ashfield East Park.
+The line was first planned as the '''GTA Orange Line''' (<img class="chip-img" src="/images/bullet-orange.svg" alt="OR" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 43 stations between Northwestern Mineopolis and Ashfield East Park.
 
 Mount Street has since been renamed [[Mount Street - Astoria]]; Dunham Mile has since been renamed [[Dunham Mile-Luton Village East]]; Hedgebury has since been renamed [[Hedgebury-Luton Village West]].
 
 ## Operations
 
-- '''Thomas Collins International Airport – Kalvin Hills corridor:''' runs local, serving all stops; shares the corridor with <a href="/wiki/Blue_line" class="chip-link" title="Blue line"><img class="chip-img" src="/images/bullet-blue.png" alt="BL" loading="lazy"></a> [[Blue line]] (express) (see [[Express and local sections]]).
+- '''Thomas Collins International Airport – Kalvin Hills corridor:''' runs local, serving all stops; shares the corridor with <a href="/wiki/Blue_line" class="chip-link" title="Blue line"><img class="chip-img" src="/images/bullet-blue.svg" alt="BL" loading="lazy"></a> [[Blue line]] (express) (see [[Express and local sections]]).
 
 ## Rolling stock
 

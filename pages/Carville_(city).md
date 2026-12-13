@@ -14,7 +14,7 @@ The town has a railway station, rows of terraced houses, factories and other ind
 
 ## History
 
-Carville was built by an English coal company the way Lota was in Chile: the company sank the pits, laid out the terraced streets for its miners, and built the school, the church and the station itself. French engineers built the shipyard and the harbour, from which coal was shipped out. The railway that carried the coal inland became the <a href="/wiki/Lambda_%28%CE%BB%29_line" class="chip-link" title="Lambda (λ) line"><img class="chip-img" src="/images/bullet-lambda.png" alt="λ" loading="lazy"></a> [[Lambda (λ) line]], which [[Mineopolis Transport]] now runs from Carville to [[TBDC Union Station]].
+Carville was built by an English coal company the way Lota was in Chile: the company sank the pits, laid out the terraced streets for its miners, and built the school, the church and the station itself. French engineers built the shipyard and the harbour, from which coal was shipped out. The railway that carried the coal inland became the <a href="/wiki/Lambda_%28%CE%BB%29_line" class="chip-link" title="Lambda (λ) line"><img class="chip-img" src="/images/bullet-lambda.svg" alt="λ" loading="lazy"></a> [[Lambda (λ) line]], which [[Mineopolis Transport]] now runs from Carville to [[TBDC Union Station]].
 
 ## Transit services
 

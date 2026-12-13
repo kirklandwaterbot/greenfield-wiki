@@ -8,14 +8,14 @@ infobox:
 
 ## History
 
-The line was first planned as the '''GTA Teal Line''' (<img class="chip-img" src="/images/bullet-teal.png" alt="TL" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 31 stations between 新 鶴川 (Shintsurukawa) and Medford.
+The line was first planned as the '''GTA Teal Line''' (<img class="chip-img" src="/images/bullet-teal.svg" alt="TL" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 31 stations between 新 鶴川 (Shintsurukawa) and Medford.
 
 Luton Village West has since been renamed [[Hedgebury-Luton Village West]]; Luton Village East has since been renamed [[Dunham Mile-Luton Village East]]; Oxstead South has since been renamed [[Oxstead]]; Harold Washington Library has since been renamed [[Harold Washington Library & Jackson]].
 
 ## Operations
 
-- '''Hastings Junction – Medford corridor:''' runs local, serving all stops; shares the corridor with <a href="/wiki/M1_line" class="chip-link" title="M1 line"><img class="chip-img" src="/images/bullet-m1.png" alt="M1" loading="lazy"></a> [[M1 line]] (express) (see [[Express and local sections]]).
-- '''Shared track''' with <a href="/wiki/Sapphire_line" class="chip-link" title="Sapphire line"><img class="chip-img" src="/images/bullet-sapphire.png" alt="SA" loading="lazy"></a> [[Sapphire line]] between Washington & Wells and Harold Washington Library (see [[Interlined lines]]).
+- '''Hastings Junction – Medford corridor:''' runs local, serving all stops; shares the corridor with <a href="/wiki/M1_line" class="chip-link" title="M1 line"><img class="chip-img" src="/images/bullet-m1.svg" alt="M1" loading="lazy"></a> [[M1 line]] (express) (see [[Express and local sections]]).
+- '''Shared track''' with <a href="/wiki/Sapphire_line" class="chip-link" title="Sapphire line"><img class="chip-img" src="/images/bullet-sapphire.svg" alt="SA" loading="lazy"></a> [[Sapphire line]] between Washington & Wells and Harold Washington Library (see [[Interlined lines]]).
 
 ## Rolling stock
 

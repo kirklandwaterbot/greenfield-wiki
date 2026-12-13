@@ -9,7 +9,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MINEOT Kappa Line''' (<img class="chip-img" src="/images/bullet-kappa.png" alt="κ" loading="lazy">), a commuter rail line of the [[Mineopolis Transport]] (MINEOT Overground (commuter rail)) with 3 stations between Mineopolis Grand Central 🚆 and East End.
+The line was first planned as the '''MINEOT Kappa Line''' (<img class="chip-img" src="/images/bullet-kappa.svg" alt="κ" loading="lazy">), a commuter rail line of the [[Mineopolis Transport]] (MINEOT Overground (commuter rail)) with 3 stations between Mineopolis Grand Central 🚆 and East End.
 
 ## Rolling stock
 

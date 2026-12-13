@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MINEOT Mu Line''' (<img class="chip-img" src="/images/bullet-mu.png" alt="μ" loading="lazy">), a commuter rail line of the [[Mineopolis Transport]] (MINEOT Overground (commuter rail)) with 9 stations between Ravenstone and Farncombe 🚆.
+The line was first planned as the '''MINEOT Mu Line''' (<img class="chip-img" src="/images/bullet-mu.svg" alt="μ" loading="lazy">), a commuter rail line of the [[Mineopolis Transport]] (MINEOT Overground (commuter rail)) with 9 stations between Ravenstone and Farncombe 🚆.
 
 ## Rolling stock
 

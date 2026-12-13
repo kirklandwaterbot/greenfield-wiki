@@ -7,11 +7,11 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MTM Mattupolis 3 Line''' (<img class="chip-img" src="/images/bullet-m3.png" alt="M3" loading="lazy">), a subway line of the [[Mattupolis Metro]] with 9 stations between Northwest Mattupolis and Pacific Heights.
+The line was first planned as the '''MTM Mattupolis 3 Line''' (<img class="chip-img" src="/images/bullet-m3.svg" alt="M3" loading="lazy">), a subway line of the [[Mattupolis Metro]] with 9 stations between Northwest Mattupolis and Pacific Heights.
 
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/M1_line" class="chip-link" title="M1 line"><img class="chip-img" src="/images/bullet-m1.png" alt="M1" loading="lazy"></a> [[M1 line]] between Mattupolis Pacific Central and North Mattupolis (see [[Interlined lines]]).
+- '''Shared track''' with <a href="/wiki/M1_line" class="chip-link" title="M1 line"><img class="chip-img" src="/images/bullet-m1.svg" alt="M1" loading="lazy"></a> [[M1 line]] between Mattupolis Pacific Central and North Mattupolis (see [[Interlined lines]]).
 
 ## Rolling stock
 

@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MINEOT Lambda Line''' (<img class="chip-img" src="/images/bullet-lambda.png" alt="λ" loading="lazy">), a commuter rail line of the [[Mineopolis Transport]] (MINEOT Overground (commuter rail)) with 11 stations between TBDC Union Station 🚆 and Carville.
+The line was first planned as the '''MINEOT Lambda Line''' (<img class="chip-img" src="/images/bullet-lambda.svg" alt="λ" loading="lazy">), a commuter rail line of the [[Mineopolis Transport]] (MINEOT Overground (commuter rail)) with 11 stations between TBDC Union Station 🚆 and Carville.
 
 TBDC - Industry has since been renamed [[Industry]]; Marlborough Place has since been renamed [[Marlborough Place - Zetafield]].
 

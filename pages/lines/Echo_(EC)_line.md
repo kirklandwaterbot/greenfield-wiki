@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''SML Echo Line''' (<img class="chip-img" src="/images/bullet-echo.png" alt="EC" loading="lazy">), a light rail line of the [[ShmarLink]] (Shmar Inner (light rail)) with 4 stations between Shmar Hills and Rowan &amp; Davis.
+The line was first planned as the '''SML Echo Line''' (<img class="chip-img" src="/images/bullet-echo.svg" alt="EC" loading="lazy">), a light rail line of the [[ShmarLink]] (Shmar Inner (light rail)) with 4 stations between Shmar Hills and Rowan &amp; Davis.
 
 ## Rolling stock
 

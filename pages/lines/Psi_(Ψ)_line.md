@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''SKMRC Psi Line''' (<img class="chip-img" src="/images/bullet-psi.png" alt="Ψ" loading="lazy">), a light rail line of the [[Sayama, Kyokei and Matsuhama Railway Company]] with 5 stations between Hakkei (八景) and Sayama South (佐山南) 🚆.
+The line was first planned as the '''SKMRC Psi Line''' (<img class="chip-img" src="/images/bullet-psi.svg" alt="Ψ" loading="lazy">), a light rail line of the [[Sayama, Kyokei and Matsuhama Railway Company]] with 5 stations between Hakkei (八景) and Sayama South (佐山南) 🚆.
 
 Sayama South (佐山南) has since been renamed [[Sayama-Minami]].
 

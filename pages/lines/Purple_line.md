@@ -9,14 +9,14 @@ infobox:
 
 ## History
 
-The line was first planned as the '''GTA Purple Line''' (<img class="chip-img" src="/images/bullet-purple.png" alt="PR" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 35 stations between Tranton Union Terminal and Sea Beach.
+The line was first planned as the '''GTA Purple Line''' (<img class="chip-img" src="/images/bullet-purple.svg" alt="PR" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 35 stations between Tranton Union Terminal and Sea Beach.
 
 旧南鶴川駅 (Kyū Minami-Tsurukawa Eki) has since been renamed [[Kyū-Minami-Tsurukawa]]; Bridge Street has since been renamed [[Bridge Street - Hunterspoint]]; GIA Short-Term Parking has since been renamed [[Short-Term Parking]]; GIA Long-Term Parking has since been renamed [[Long-Term Parking]]; Grant - Main Streets has since been renamed [[Grant - Main Sts]].
 
 ## Operations
 
-- '''Park Avenue – Georgetown corridor:''' runs local, serving all stops; shares the corridor with <a href="/wiki/Pink_line" class="chip-link" title="Pink line"><img class="chip-img" src="/images/bullet-pink.png" alt="PK" loading="lazy"></a> [[Pink line]] (express) (see [[Express and local sections]]).
-- '''Sonora River – GIA Short-Term Parking corridor:''' runs local, serving all stops; shares the corridor with <a href="/wiki/Yellow_line" class="chip-link" title="Yellow line"><img class="chip-img" src="/images/bullet-yellow.png" alt="YL" loading="lazy"></a> [[Yellow line]] (express) (see [[Express and local sections]]).
+- '''Park Avenue – Georgetown corridor:''' runs local, serving all stops; shares the corridor with <a href="/wiki/Pink_line" class="chip-link" title="Pink line"><img class="chip-img" src="/images/bullet-pink.svg" alt="PK" loading="lazy"></a> [[Pink line]] (express) (see [[Express and local sections]]).
+- '''Sonora River – GIA Short-Term Parking corridor:''' runs local, serving all stops; shares the corridor with <a href="/wiki/Yellow_line" class="chip-link" title="Yellow line"><img class="chip-img" src="/images/bullet-yellow.svg" alt="YL" loading="lazy"></a> [[Yellow line]] (express) (see [[Express and local sections]]).
 
 ## Rolling stock
 

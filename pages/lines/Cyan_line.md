@@ -8,13 +8,13 @@ infobox:
 
 ## History
 
-The line was first planned as the '''GTA Cyan Line''' (<img class="chip-img" src="/images/bullet-cyan.png" alt="CY" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 40 stations between Waterton South and Porto Industrial.
+The line was first planned as the '''GTA Cyan Line''' (<img class="chip-img" src="/images/bullet-cyan.svg" alt="CY" loading="lazy">), a commuter rail line of the [[Greenfield Transit Authority]] (GTA Commuter Rail) with 40 stations between Waterton South and Porto Industrial.
 
 Oxstead South has since been renamed [[Oxstead]]; Sayama South (佐山南) has since been renamed [[Sayama-Minami]].
 
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Sapphire_line" class="chip-link" title="Sapphire line"><img class="chip-img" src="/images/bullet-sapphire.png" alt="SA" loading="lazy"></a> [[Sapphire line]] between Clark & Lake and Adams & Wabash (see [[Interlined lines]]).
+- '''Shared track''' with <a href="/wiki/Sapphire_line" class="chip-link" title="Sapphire line"><img class="chip-img" src="/images/bullet-sapphire.svg" alt="SA" loading="lazy"></a> [[Sapphire line]] between Clark & Lake and Adams & Wabash (see [[Interlined lines]]).
 
 ## Rolling stock
 

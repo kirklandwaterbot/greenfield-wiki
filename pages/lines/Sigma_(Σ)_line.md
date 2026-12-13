@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''TBDCR Sigma Line''' (<img class="chip-img" src="/images/bullet-sigma.png" alt="Σ" loading="lazy">), a commuter rail line of the [[TBDC Railways]] (TBDCR Division B (commuter rail)) with 5 stations between MIA Terminal 3 and TBDC Union Station 🚆.
+The line was first planned as the '''TBDCR Sigma Line''' (<img class="chip-img" src="/images/bullet-sigma.svg" alt="Σ" loading="lazy">), a commuter rail line of the [[TBDC Railways]] (TBDCR Division B (commuter rail)) with 5 stations between MIA Terminal 3 and TBDC Union Station 🚆.
 
 ## Rolling stock
 

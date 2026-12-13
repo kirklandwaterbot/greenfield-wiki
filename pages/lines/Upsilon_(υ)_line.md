@@ -8,7 +8,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''SKMRC Upsilon Line''' (<img class="chip-img" src="/images/bullet-upsilon.png" alt="υ" loading="lazy">), a commuter rail line of the [[Sayama, Kyokei and Matsuhama Railway Company]] with 11 stations between Tamayura (珠響) and Kujiragawa (鯨川).
+The line was first planned as the '''SKMRC Upsilon Line''' (<img class="chip-img" src="/images/bullet-upsilon.svg" alt="υ" loading="lazy">), a commuter rail line of the [[Sayama, Kyokei and Matsuhama Railway Company]] with 11 stations between Tamayura (珠響) and Kujiragawa (鯨川).
 
 Sayama South (佐山南) has since been renamed [[Sayama-Minami]].
 

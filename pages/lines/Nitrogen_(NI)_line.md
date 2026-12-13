@@ -9,13 +9,13 @@ infobox:
 
 ## History
 
-The line was first planned as the '''19CT Nitrogen Line''' (<img class="chip-img" src="/images/bullet-nitrogen.png" alt="NI" loading="lazy">), a subway line of the [[XIXth Century City Transit]] (19CT Deep Tube Lines (subway)) with 18 stations between Senat de Russie and Anhalter Bahnhof 🚆.
+The line was first planned as the '''19CT Nitrogen Line''' (<img class="chip-img" src="/images/bullet-nitrogen.svg" alt="NI" loading="lazy">), a subway line of the [[XIXth Century City Transit]] (19CT Deep Tube Lines (subway)) with 18 stations between Senat de Russie and Anhalter Bahnhof 🚆.
 
 Eglise Street - Nizier has since been renamed [[Eglise Stret - Nizier]]; Parc Montmartre has since been renamed [[Pare Montmartre]]; Anhalter Bahnhof has since been renamed [[Anhalter Bahnof]].
 
 ## Operations
 
-- '''Shared track''' with <a href="/wiki/Oxygen_%28OX%29_line" class="chip-link" title="Oxygen (OX) line"><img class="chip-img" src="/images/bullet-oxygen.png" alt="OX" loading="lazy"></a> [[Oxygen (OX) line]] between Place de l'Opéra and Place de mairie (see [[Interlined lines]]).
+- '''Shared track''' with <a href="/wiki/Oxygen_%28OX%29_line" class="chip-link" title="Oxygen (OX) line"><img class="chip-img" src="/images/bullet-oxygen.svg" alt="OX" loading="lazy"></a> [[Oxygen (OX) line]] between Place de l'Opéra and Place de mairie (see [[Interlined lines]]).
 
 ## Rolling stock
 

@@ -9,13 +9,13 @@ infobox:
 
 ## History
 
-The line was first planned as the '''GTA Azure Line''' (<img class="chip-img" src="/images/bullet-azure.png" alt="AZ" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 8 stations between 新鶴川 (Shintsurukawa) and Longport Keys West.
+The line was first planned as the '''GTA Azure Line''' (<img class="chip-img" src="/images/bullet-azure.svg" alt="AZ" loading="lazy">), a subway line of the [[Greenfield Transit Authority]] (GTA Subway) with 8 stations between 新鶴川 (Shintsurukawa) and Longport Keys West.
 
 京慧中央 (Kyokei Central) has since been renamed [[Kyōkei-Chūō]]; 京慧西 (Kyokei West) has since been renamed [[Kyōkei-Nishi]]; 京慧道 (Kyokei Road) has since been renamed [[Kyōkeidō]].
 
 ## Operations
 
-- '''Unnamed corridor (along the Gray line):''' runs express, skipping Lincoln Port, Greenfield Bus Terminal, Market Street, Park Avenue, Ashfield Park, Genmar Stadium, Clinton and Melrose West; shares the corridor with <a href="/wiki/Gray_line" class="chip-link" title="Gray line"><img class="chip-img" src="/images/bullet-gray.png" alt="GY" loading="lazy"></a> [[Gray line]] (local) (see [[Express and local sections]]).
+- '''Unnamed corridor (along the Gray line):''' runs express, skipping Lincoln Port, Greenfield Bus Terminal, Market Street, Park Avenue, Ashfield Park, Genmar Stadium, Clinton and Melrose West; shares the corridor with <a href="/wiki/Gray_line" class="chip-link" title="Gray line"><img class="chip-img" src="/images/bullet-gray.svg" alt="GY" loading="lazy"></a> [[Gray line]] (local) (see [[Express and local sections]]).
 
 ## Rolling stock
 

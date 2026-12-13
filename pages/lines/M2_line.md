@@ -7,7 +7,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MTM Mattupolis 2 Line''' (<img class="chip-img" src="/images/bullet-m2.png" alt="M2" loading="lazy">), a subway line of the [[Mattupolis Metro]] with 10 stations between West End and South Mattupolis.
+The line was first planned as the '''MTM Mattupolis 2 Line''' (<img class="chip-img" src="/images/bullet-m2.svg" alt="M2" loading="lazy">), a subway line of the [[Mattupolis Metro]] with 10 stations between West End and South Mattupolis.
 
 Commercial - Highland has since been renamed [[Commerical - Highland]]; Southampton has since been renamed [[Southhampton]].
 

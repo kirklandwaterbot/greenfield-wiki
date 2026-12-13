@@ -8,14 +8,14 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MBTC Hydrogen Line''' (<img class="chip-img" src="/images/bullet-hydrogen.png" alt="HY" loading="lazy">), a subway line of the [[Massachusetts Bay Transit Corporation]] (MBTC Heavy Rail (subway)) with 25 stations between Boston South Station 🚆 and Forest Hills West.
+The line was first planned as the '''MBTC Hydrogen Line''' (<img class="chip-img" src="/images/bullet-hydrogen.svg" alt="HY" loading="lazy">), a subway line of the [[Massachusetts Bay Transit Corporation]] (MBTC Heavy Rail (subway)) with 25 stations between Boston South Station 🚆 and Forest Hills West.
 
 Sayama South (佐山南) has since been renamed [[Sayama-Minami]].
 
 ## Operations
 
-- '''Oak Grove – Forest Hills West corridor:''' runs local, serving all stops; shares the corridor with <a href="/wiki/Helium_%28HE%29_line" class="chip-link" title="Helium (HE) line"><img class="chip-img" src="/images/bullet-helium.png" alt="HE" loading="lazy"></a> [[Helium (HE) line]] (express), <a href="/wiki/Lithium_%28LI%29_line" class="chip-link" title="Lithium (LI) line"><img class="chip-img" src="/images/bullet-lithium.png" alt="LI" loading="lazy"></a> [[Lithium (LI) line]] (express) (see [[Express and local sections]]).
-- '''Sayama South – Boston South Station:''' runs express, skipping Seishin (星心), Wickford Junction, TF Green Airport, South Attleboro, Attleboro, Mansfield, Sharon, Readville Junction, Hyde Park, Ruggles East, Framingham, West Natick, Natick Center, Wellesley Square, Wellesley Hills, Wellesley Farms, Auburndale, West Newton, Newtonville, Lansdowne, Boston Landing, Canton Junction, Canton Center, Stoughton, Needham Heights, Needham Center, Needham Junction, Hersey, West Roxbury, Highland, Bellevue, Roslindale Square, Fairmount, Blue Hill Avenue, Morton Street, Talbot Avenue, Four Corners/Geneva Avenue, Uphams Corner and Newmarket; shares the corridor with <a href="/wiki/Phi_%28%CE%A6%29_line" class="chip-link" title="Phi (Φ) line"><img class="chip-img" src="/images/bullet-phi.png" alt="Φ" loading="lazy"></a> [[Phi (Φ) line]] (local) (see [[Express and local sections]]).
+- '''Oak Grove – Forest Hills West corridor:''' runs local, serving all stops; shares the corridor with <a href="/wiki/Helium_%28HE%29_line" class="chip-link" title="Helium (HE) line"><img class="chip-img" src="/images/bullet-helium.svg" alt="HE" loading="lazy"></a> [[Helium (HE) line]] (express), <a href="/wiki/Lithium_%28LI%29_line" class="chip-link" title="Lithium (LI) line"><img class="chip-img" src="/images/bullet-lithium.svg" alt="LI" loading="lazy"></a> [[Lithium (LI) line]] (express) (see [[Express and local sections]]).
+- '''Sayama South – Boston South Station:''' runs express, skipping Seishin (星心), Wickford Junction, TF Green Airport, South Attleboro, Attleboro, Mansfield, Sharon, Readville Junction, Hyde Park, Ruggles East, Framingham, West Natick, Natick Center, Wellesley Square, Wellesley Hills, Wellesley Farms, Auburndale, West Newton, Newtonville, Lansdowne, Boston Landing, Canton Junction, Canton Center, Stoughton, Needham Heights, Needham Center, Needham Junction, Hersey, West Roxbury, Highland, Bellevue, Roslindale Square, Fairmount, Blue Hill Avenue, Morton Street, Talbot Avenue, Four Corners/Geneva Avenue, Uphams Corner and Newmarket; shares the corridor with <a href="/wiki/Phi_%28%CE%A6%29_line" class="chip-link" title="Phi (Φ) line"><img class="chip-img" src="/images/bullet-phi.svg" alt="Φ" loading="lazy"></a> [[Phi (Φ) line]] (local) (see [[Express and local sections]]).
 
 ## Rolling stock
 

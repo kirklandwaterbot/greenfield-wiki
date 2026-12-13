@@ -7,7 +7,7 @@ infobox:
 
 ## History
 
-The line was first planned as the '''MLR Sulfur Line''' (<img class="chip-img" src="/images/bullet-sulfur.png" alt="SU" loading="lazy">), a light rail line of the [[Manisyk Light Rail]] with 4 stations between Vaniyskaya (Ванийская) and Rizhevka (Рижевка).
+The line was first planned as the '''MLR Sulfur Line''' (<img class="chip-img" src="/images/bullet-sulfur.svg" alt="SU" loading="lazy">), a light rail line of the [[Manisyk Light Rail]] with 4 stations between Vaniyskaya (Ванийская) and Rizhevka (Рижевка).
 
 ## Rolling stock
 

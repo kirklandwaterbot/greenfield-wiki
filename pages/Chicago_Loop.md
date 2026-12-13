@@ -12,13 +12,13 @@ Southeast of Tranton. The thirty-five block expanse of the Chicago Loop is compl
 
 ## History
 
-The district takes its name from the ring of elevated track that circles it. Trains have run around the Loop for over a century, and the [[Chicago Transit Authority]] still runs the <a href="/wiki/Sapphire_line" class="chip-link" title="Sapphire line"><img class="chip-img" src="/images/bullet-sapphire.png" alt="SA" loading="lazy"></a> [[Sapphire line]] as a loop of eight stations, with [[Washington & Wells]] as its starting point.
+The district takes its name from the ring of elevated track that circles it. Trains have run around the Loop for over a century, and the [[Chicago Transit Authority]] still runs the <a href="/wiki/Sapphire_line" class="chip-link" title="Sapphire line"><img class="chip-img" src="/images/bullet-sapphire.svg" alt="SA" loading="lazy"></a> [[Sapphire line]] as a loop of eight stations, with [[Washington & Wells]] as its starting point.
 
 ## Transit services
 
 - Total Services (3)
-- Subway Service (1):  <a href="/wiki/Orange_line" class="chip-link" title="Orange line"><img class="chip-img" src="/images/bullet-orange.png" alt="OR" loading="lazy"></a>
-- Commuter Rail Services (2):  <a href="/wiki/Cyan_line" class="chip-link" title="Cyan line"><img class="chip-img" src="/images/bullet-cyan.png" alt="CY" loading="lazy"></a> <a href="/wiki/Teal_line" class="chip-link" title="Teal line"><img class="chip-img" src="/images/bullet-teal.png" alt="TL" loading="lazy"></a>
+- Subway Service (1):  <a href="/wiki/Orange_line" class="chip-link" title="Orange line"><img class="chip-img" src="/images/bullet-orange.svg" alt="OR" loading="lazy"></a>
+- Commuter Rail Services (2):  <a href="/wiki/Cyan_line" class="chip-link" title="Cyan line"><img class="chip-img" src="/images/bullet-cyan.svg" alt="CY" loading="lazy"></a> <a href="/wiki/Teal_line" class="chip-link" title="Teal line"><img class="chip-img" src="/images/bullet-teal.svg" alt="TL" loading="lazy"></a>
 
 ## See also
 
