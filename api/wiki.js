@@ -113,7 +113,9 @@ async function stationsApi(req, res, user) {
 	const {wiki, snapshot} = await getWiki({user});
 	const {data} = getTrackData(snapshot);
 	const generated = data && Number(data.generated) || null;
-	const etag = `"stations-${generated}-${wiki.net.stations.size}"`;
+	const meta = (data && data.stationMeta && typeof data.stationMeta === "object") ? data.stationMeta : {};
+	const metaHash = crypto.createHash("sha1").update(JSON.stringify(meta)).digest("hex").slice(0, 8);
+	const etag = `"stations-${generated}-${wiki.net.stations.size}-${metaHash}"`;
 	if (req.headers["if-none-match"] === etag) {
 		res.statusCode = 304;
 		return res.end();
@@ -123,15 +125,19 @@ async function stationsApi(req, res, user) {
 		if (Array.isArray(d.accessible)) acc.set(d.index, new Set(d.accessible.map(id => String(id).toUpperCase())));
 	}
 	const stations = [...wiki.net.stations.values()].map(st => {
+		const id = String(st.id).toUpperCase();
 		const lifts = acc.get(st.dim);
+		const m = meta[id] || {};
 		return {
-			id: String(st.id).toUpperCase(),
+			id,
 			dimension: st.dimName,
 			name: W.mainTitle(st.name),
 			other: W.otherNames(st.name).join(" / "),
 			lines: [...st.lines].map(k => wiki.net.lines.get(k).page.title.replace(/ line/g, "")).sort().join(", "),
 			x: st.x, y: st.y, z: st.z,
-			lift: lifts ? lifts.has(String(st.id).toUpperCase()) : null,
+			lift: lifts ? lifts.has(id) : null,
+			lastWorkedOn: typeof m.lastWorkedOn === "string" ? m.lastWorkedOn : "",
+			note: typeof m.note === "string" ? m.note : "",
 			wiki: wiki.urlOf(st.page.title),
 		};
 	});
