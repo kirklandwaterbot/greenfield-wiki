@@ -121,7 +121,7 @@
 			all[1] = Math.min(all[1], minZ);
 			all[2] = Math.max(all[2], maxX);
 			all[3] = Math.max(all[3], maxZ);
-			for (const li of [...regular, ...free]) {
+			for (const li of regular) {
 				const L = lines[li];
 				if (!L) continue;
 				L.tracks++;
