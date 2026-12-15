@@ -52,6 +52,7 @@
 		try { localStorage.setItem("gf-theme", themeName); } catch (e) { /* storage off */ }
 	}
 	const links = new Map((window.GF_LINKS || []).map(([d, n, u]) => [`${d}|${n}`, u]));
+	const stationLinesFallback = new Map((window.GF_STATION_LINES || []).map(([d, n, ls]) => [`${d}|${n}`, ls]));
 
 	let data = null; // whole upload
 	let dim = null; // current dimension, decoded
@@ -102,16 +103,18 @@
 				nrm[i * 2 + 1] = dx / l;
 			}
 			// side-by-side lines keep the same side on every piece of track whichever way the piece was built: normals point
-			// to the same side for every track running the same general way (otherwise short pieces drawn the other way round
-			// swap the colours over and the line looks like a chequerboard)
+			// to the same side for every track running the same general way; cut away from N-S, E-W and 45° axes so slight
+			// bends along cardinal or diagonal tracks never flip stripe order
 			{
 				const ddx = pts[c.length - 2] - pts[0], ddz = pts[c.length - 1] - pts[1];
-				if (ddx < -1e-6 || (Math.abs(ddx) <= 1e-6 && ddz < 0)) for (let i = 0; i < nrm.length; i++) nrm[i] = -nrm[i];
+				const ang = Math.atan2(ddz, ddx);
+				if (ang < -Math.PI * 0.375 || ang >= Math.PI * 0.625) for (let i = 0; i < nrm.length; i++) nrm[i] = -nrm[i];
 			}
 			// line indices; a negative one, -(i + 1), is a line that only sometimes runs here (a free track at a station)
-			// free tracks are drawn like any other track: in the colours of every line that uses them
-			const regular = [...new Set(lineIdx.map(i => i < 0 ? -i - 1 : i))], free = [];
-			const t = {id: tracks.length, platform: !!(flags & 1), siding: !!(flags & 2), dir: flags & 12, sidingLines: (sidingIdx || []).filter(i => i >= 0), sidingNamed: (sidingIdx || []).filter(i => i < 0).map(i => -i - 1), depot: depotIdx != null && d.depots ? d.depots[depotIdx] : null, y, lines: regular, free, pts, nrm, bbox: [minX, minZ, maxX, maxZ], len: 0};
+			// sort stably so shared tracks always draw their stripes in the same order on every piece
+			const regular = [...new Set(lineIdx.map(i => i < 0 ? -i - 1 : i))].sort((a, b) => a - b);
+			const freeOnly = [...new Set(lineIdx.filter(i => i < 0).map(i => -i - 1))].sort((a, b) => a - b);
+			const t = {id: tracks.length, platform: !!(flags & 1), siding: !!(flags & 2), dir: flags & 12, sidingLines: (sidingIdx || []).filter(i => i >= 0), sidingNamed: (sidingIdx || []).filter(i => i < 0).map(i => -i - 1), depot: depotIdx != null && d.depots ? d.depots[depotIdx] : null, y, lines: regular, free: [], freeInfo: freeOnly, pts, nrm, bbox: [minX, minZ, maxX, maxZ], len: 0};
 			for (let i = 2; i < pts.length; i += 2) t.len += Math.hypot(pts[i] - pts[i - 2], pts[i + 1] - pts[i - 1]);
 			tracks.push(t);
 			all[0] = Math.min(all[0], minX);
@@ -135,19 +138,43 @@
 		const stations = d.stations.map(([name, x0, z0, x1, z1, color]) => ({name, x0, z0, x1, z1, cx: (x0 + x1) / 2, cz: (z0 + z1) / 2, color: hex(color), size: (x1 - x0) * (z1 - z0)}))
 			.filter(s => s.x1 > s.x0 && s.z1 > s.z0 && (s.x1 - s.x0) < 5000 && (s.z1 - s.z0) < 5000);
 		// how many lines stop at each station (for label priority)
+		const lineIndexByName = new Map(lines.map(L => [L.name, L.i]));
 		for (const s of stations) {
 			const set = new Set();
 			for (const id of near(grid, CELL, s.x0, s.z0, s.x1, s.z1)) {
 				const t = tracks[id];
 				if (t.platform && t.bbox[2] >= s.x0 && t.bbox[0] <= s.x1 && t.bbox[3] >= s.z0 && t.bbox[1] <= s.z1) t.lines.forEach(l => set.add(l));
 			}
-			s.lines = [...set];
+			if (!set.size) {
+				for (const ln of stationLinesFallback.get(`${d.index}|${s.name}`) || []) {
+					if (lineIndexByName.has(ln)) set.add(lineIndexByName.get(ln));
+				}
+			}
+			s.lines = [...set].sort((a, b) => a - b);
 		}
 		stations.sort((a, b) => b.lines.length - a.lines.length || b.size - a.size);
-		// colour order per track: draw lines in a stable order so shared tracks look the same everywhere
-		// every platform with its name (4 numbers: x, y, z, name), free-track platforms included
-		const platforms = (d.platforms || []).map(([x, y, z, name]) => ({x, y, z, name: String(name || "").trim()})).filter(p => p.name);
-		return {index: d.index, name: d.dimension, lines, tracks, grid, CELL, stations, platforms, bbox: all};
+		// precompute platform colour lookup and grouped platform badges (merges stacked multi-level badges at the same x,z)
+		const platColorAt = new Map();
+		for (const [di, x, z, name, color] of platList) if (di === d.index) platColorAt.set(`${x},${z}`, color);
+		const rawPlatforms = (d.platforms || []).map(([x, y, z, name]) => ({x, y, z, name: String(name || "").trim()})).filter(p => p.name);
+		const srcSpots = rawPlatforms.length ? rawPlatforms.map(p => [p.x, p.z, p.name]) : platList.filter(e => e[0] === d.index).map(e => [e[1], e[2], e[3]]);
+		const platBadges = [];
+		for (const [x, z, name] of srcSpots) {
+			let color = platColorAt.get(`${x},${z}`);
+			if (!color) for (let dx = -2; dx <= 2 && !color; dx++) for (let dz = -2; dz <= 2 && !color; dz++) color = platColorAt.get(`${x + dx},${z + dz}`);
+			const existing = platBadges.find(b => Math.abs(b.x - x) <= 1.5 && Math.abs(b.z - z) <= 1.5);
+			if (existing) {
+				if (!existing.names.includes(name)) existing.names.push(name);
+				if (!existing.color && color) existing.color = color;
+			} else {
+				platBadges.push({x, z, names: [name], color: color || null});
+			}
+		}
+		for (const b of platBadges) {
+			b.names.sort((a, c) => String(a).localeCompare(String(c), "en", {numeric: true, sensitivity: "base"}));
+			b.label = b.names.join("/");
+		}
+		return {index: d.index, name: d.dimension, lines, tracks, grid, CELL, stations, platforms: rawPlatforms, platBadges, bbox: all};
 	}
 
 	function near(grid, CELL, x0, z0, x1, z1) {
@@ -224,10 +251,10 @@
 		return out;
 	}
 
-	// fare zone fills and outlines, built once in world coordinates from the zone rectangles (all on a grid of fz.cell blocks)
-	let zoneShapesCache = null;
-	function zoneShapes() {
-		if (zoneShapesCache) return zoneShapesCache;
+	// fare zone fills and outlines, built once per dimension in world coordinates from the zone rectangles
+	const zoneShapesCache = new Map();
+	function zoneShapes(dimIndex) {
+		if (zoneShapesCache.has(dimIndex)) return zoneShapesCache.get(dimIndex);
 		const C = fz.cell || 64, cellZone = new Map(), fill = new Map(), edge = new Map();
 		for (const [x1, z1, x2, z2, zi] of fz.rects) {
 			if (!fill.has(zi)) fill.set(zi, new Path2D());
@@ -244,7 +271,9 @@
 			if (cellZone.get((x - C) + "," + z) !== zi) { p.moveTo(x + inset, z); p.lineTo(x + inset, z + C); }
 			if (cellZone.get((x + C) + "," + z) !== zi) { p.moveTo(x + C - inset, z); p.lineTo(x + C - inset, z + C); }
 		}
-		return (zoneShapesCache = {fill, edge});
+		const shaped = {fill, edge};
+		zoneShapesCache.set(dimIndex, shaped);
+		return shaped;
 	}
 
 	function trackPath(path, t, offset) {
@@ -257,7 +286,6 @@
 			else path.lineTo(x, y);
 			if (j === p.length - 2) break;
 		}
-		if (step > 2) path.lineTo(p[p.length - 2] * s + ox + nr[p.length - 2] * offset, p[p.length - 1] * s + oz + nr[p.length - 1] * offset);
 	}
 
 	function render() {
@@ -272,7 +300,7 @@
 
 		// fare zones: the ground near each zone's tracks, tinted in the zone's colour, with a line where zones meet
 		if (opts.zones && fz.dims.includes(dim.index)) {
-			const z = zoneShapes();
+			const z = zoneShapes(dim.index);
 			ctx.save();
 			ctx.setTransform(dpr * s, 0, 0, dpr * s, dpr * (W / 2 - view.x * s), dpr * (H / 2 - view.z * s));
 			ctx.globalAlpha = themeName === "dark" ? 0.2 : 0.16;
@@ -300,7 +328,7 @@
 				const [x0, y0] = toScreen(st.x0, st.z0), [x1, y1] = toScreen(st.x1, st.z1);
 				ctx.fillStyle = st === hover ? T.stHoverFill : T.stFill;
 				ctx.strokeStyle = st === hover ? T.stHoverStroke : T.stStroke;
-				roundRect(x0, y0, x1 - x0, y1 - y0, Math.min(8, (x1 - x0) / 4));
+				roundRect(x0, y0, x1 - x0, y1 - y0, Math.min(8, (x1 - x0) / 4, (y1 - y0) / 4));
 				ctx.fill();
 				ctx.stroke();
 			}
@@ -507,19 +535,14 @@
 		if (opts.platforms && s > 0.9) {
 			ctx.font = `700 ${Math.min(13, 8 + s * 1.2)}px system-ui, sans-serif`;
 			ctx.textAlign = "center"; ctx.textBaseline = "middle";
-			const colourAt = new Map();
-			for (const [d, x, z, name, color] of platList) if (d === dim.index) colourAt.set(`${x},${z}`, color);
-			const spots = dim.platforms.length ? dim.platforms.map(p => [p.x, p.z, p.name]) : platList.filter(e => e[0] === dim.index).map(e => [e[1], e[2], e[3]]);
-			for (const [x, z, name] of spots) {
-				if (x < vx0 || x > vx1 || z < vz0 || z > vz1) continue;
-				let color = colourAt.get(`${x},${z}`);
-				if (!color) for (let dx = -2; dx <= 2 && !color; dx++) for (let dz = -2; dz <= 2 && !color; dz++) color = colourAt.get(`${x + dx},${z + dz}`);
-				const [px, py] = toScreen(x + 0.5, z + 0.5);
-				const tw = ctx.measureText(name).width + 6, th = Math.min(16, 11 + s);
-				ctx.fillStyle = T.bg; ctx.strokeStyle = color || (themeName === "dark" ? "#a2a9b1" : "#72777d"); ctx.lineWidth = 1.5;
+			for (const b of dim.platBadges) {
+				if (b.x < vx0 || b.x > vx1 || b.z < vz0 || b.z > vz1) continue;
+				const [px, py] = toScreen(b.x + 0.5, b.z + 0.5);
+				const tw = ctx.measureText(b.label).width + 6, th = Math.min(16, 11 + s);
+				ctx.fillStyle = T.bg; ctx.strokeStyle = b.color || (themeName === "dark" ? "#a2a9b1" : "#72777d"); ctx.lineWidth = 1.5;
 				ctx.beginPath(); ctx.roundRect ? ctx.roundRect(px - tw / 2, py - th / 2, tw, th, 3) : ctx.rect(px - tw / 2, py - th / 2, tw, th); ctx.fill(); ctx.stroke();
 				ctx.fillStyle = T.text || (themeName === "dark" ? "#eaecf0" : "#202122");
-				ctx.fillText(name, px, py + 0.5);
+				ctx.fillText(b.label, px, py + 0.5);
 			}
 		}
 		// fare zone names: once per zone, near the middle of its stations
@@ -688,9 +711,11 @@
 		let html;
 		if (obj.pts) {
 			const kind = obj.platform ? "Platform track" : obj.siding ? "Siding" : "Track";
+			const fixedLines = obj.freeInfo && obj.freeInfo.length ? obj.lines.filter(i => !obj.freeInfo.includes(i)) : obj.lines;
+			const freeLines = obj.freeInfo || [];
 			html = `<b>${kind}</b> <small>Y ${obj.y} · ${Math.round(obj.len)} blocks</small>` +
-				(obj.lines.length ? `<div class="tip-lines">${obj.lines.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
-				(obj.free.length ? `<div class="tip-lines"><div class="muted">Free track, used by:</div>${obj.free.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
+				(fixedLines.length ? `<div class="tip-lines">${fixedLines.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
+				(freeLines.length ? `<div class="tip-lines"><div class="muted">Free track, used by:</div>${freeLines.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
 				(obj.siding && obj.depot ? `<div class="muted">Yard: ${esc(obj.depot)}</div>` : "") +
 				(obj.siding && obj.sidingLines.length ? `<div class="tip-lines"><div class="muted">Keeps trains for:</div>${obj.sidingLines.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
 				(obj.siding && !obj.sidingLines.length && obj.sidingNamed.length ? `<div class="tip-lines"><div class="muted">Named for (no trains assigned yet):</div>${obj.sidingNamed.map(i => `<div>${lineChip(dim.lines[i])}</div>`).join("")}</div>` : "") +
@@ -704,8 +729,8 @@
 		tip.innerHTML = html;
 		tip.hidden = false;
 		const r = tip.getBoundingClientRect();
-		tip.style.left = Math.min(W - r.width - 8, px + 14) + "px";
-		tip.style.top = Math.min(H - r.height - 8, py + 14) + "px";
+		tip.style.left = Math.max(8, Math.min(W - r.width - 8, px + 14)) + "px";
+		tip.style.top = Math.max(8, Math.min(H - r.height - 8, py + 14)) + "px";
 	}
 
 	// ------------------------------------------------------------------ input
@@ -804,8 +829,10 @@
 				location.href = url;
 				return;
 			}
-		} else if (obj.lines.length === 1 || (!obj.lines.length && obj.siding && (obj.sidingLines.length || obj.sidingNamed.length))) {
-			{ const li = obj.lines.length ? obj.lines[0] : obj.free.length ? obj.free[0] : obj.sidingLines.length ? obj.sidingLines[0] : obj.sidingNamed[0]; setHighlight(highlight === li ? null : li); }
+		} else if (obj.lines.length || (obj.siding && (obj.sidingLines.length || obj.sidingNamed.length))) {
+			const pool = obj.lines.length ? obj.lines : obj.sidingLines.length ? obj.sidingLines : obj.sidingNamed;
+			const cur = pool.indexOf(highlight);
+			setHighlight(cur < 0 ? pool[0] : cur + 1 < pool.length ? pool[cur + 1] : null);
 		}
 		hover = obj;
 		showTip(obj, px, py);
@@ -912,6 +939,9 @@
 		dim = decode(d);
 		highlight = null;
 		hover = null;
+		document.body.classList.remove("has-highlight");
+		const chip = $(".tm-highlight");
+		if (chip) chip.remove();
 	}
 
 	function fromHash() {
@@ -924,7 +954,8 @@
 		}
 		view = {x: +x || 0, z: +z || 0, s: clampScale(+s || 1)};
 		if (line) {
-			const name = decodeURIComponent(line);
+			let name = line;
+			try { name = decodeURIComponent(line); } catch (e) { /* malformed hash */ }
 			const L = dim.lines.find(l => l.name === name);
 			if (L) setHighlight(L.i);
 		}

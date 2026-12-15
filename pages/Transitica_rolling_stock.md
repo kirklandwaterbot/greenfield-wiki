@@ -19,22 +19,23 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 <table class="wikitable"><tr><th>Line</th><th>Rolling stock</th><th>Cars</th><th>Car length</th><th>Platform length</th></tr>
 <tr><td><a href="/wiki/Red_line" class="chip-link" title="Red line"><img class="chip-img" src="/images/bullet-red.svg" alt="RD" loading="lazy"></a> [[Red line|Red line]]</td><td>MTA (Kawasaki) R211T</td><td>3</td><td>18.3 m (60 ft)</td><td>60 m (197 ft)</td></tr>
-<tr><td><a href="/wiki/Blue_line" class="chip-link" title="Blue line"><img class="chip-img" src="/images/bullet-blue.svg" alt="BL" loading="lazy"></a> [[Blue line|Blue line]]</td><td>MTA R110B</td><td>3</td><td>20.42 (67 ft)</td><td>60 m (197 ft)</td></tr>
+<tr><td><a href="/wiki/Blue_line" class="chip-link" title="Blue line"><img class="chip-img" src="/images/bullet-blue.svg" alt="BL" loading="lazy"></a> [[Blue line|Blue line]]</td><td>MTA R110B</td><td>3</td><td>20.0 m (65.6 ft)</td><td>60 m (197 ft)</td></tr>
 <tr><td><a href="/wiki/Yellow_line" class="chip-link" title="Yellow line"><img class="chip-img" src="/images/bullet-yellow.svg" alt="YL" loading="lazy"></a> [[Yellow line|Yellow line]]</td><td>MTA R179</td><td>3</td><td>18.3 m (60 ft)</td><td>60 m (197 ft)</td></tr>
 <tr><td><a href="/wiki/Green_line" class="chip-link" title="Green line"><img class="chip-img" src="/images/bullet-green.svg" alt="GR" loading="lazy"></a> [[Green line|Green line]]</td><td>MTA R160A</td><td>3</td><td>18.3 m (60 ft)</td><td>60 m (197 ft)</td></tr>
 <tr><td><a href="/wiki/Emerald_line" class="chip-link" title="Emerald line"><img class="chip-img" src="/images/bullet-emerald.svg" alt="EM" loading="lazy"></a> [[Emerald line|Emerald line]]</td><td>MTA R160B</td><td>3</td><td>18.3 m (60 ft)</td><td>60 m (197 ft)</td></tr>
-<tr><td><a href="/wiki/Orange_line" class="chip-link" title="Orange line"><img class="chip-img" src="/images/bullet-orange.svg" alt="OR" loading="lazy"></a> [[Orange line|Orange line]]</td><td>MTA R211S</td><td>3</td><td>15.5 m (51 ft)</td><td>60 m (197 ft)</td></tr>
+<tr><td><a href="/wiki/Orange_line" class="chip-link" title="Orange line"><img class="chip-img" src="/images/bullet-orange.svg" alt="OR" loading="lazy"></a> [[Orange line|Orange line]] / <a href="/wiki/Orange_Express_line" class="chip-link" title="Orange Express line"><img class="chip-img" src="/images/bullet-orange-express.svg" alt="&lt;OR&gt;" loading="lazy"></a> [[Orange Express line|Orange Express]]</td><td>MTA R211S</td><td>3</td><td>18.3 m (60 ft)</td><td>60 m (197 ft)</td></tr>
 <tr><td><a href="/wiki/Purple_line" class="chip-link" title="Purple line"><img class="chip-img" src="/images/bullet-purple.svg" alt="PR" loading="lazy"></a> [[Purple line|Purple line]]</td><td>MTA R143</td><td>3</td><td>18.3 m (60 ft)</td><td>60 m (197 ft)</td></tr>
-<tr><td><a href="/wiki/Pink_line" class="chip-link" title="Pink line"><img class="chip-img" src="/images/bullet-pink.svg" alt="PK" loading="lazy"></a> [[Pink line|Pink line]]</td><td>MTA R211A</td><td>3</td><td>18.3 m (60 ft)</td><td>60 m (197 ft)</td></tr>
-<tr><td><a href="/wiki/Gray_line" class="chip-link" title="Gray line"><img class="chip-img" src="/images/bullet-gray.svg" alt="GY" loading="lazy"></a> [[Gray line|Gray line]]</td><td>MTA R262</td><td>3</td><td>15.5 m (51 ft)</td><td>60 m (197 ft)</td></tr>
+<tr><td><a href="/wiki/Pink_line" class="chip-link" title="Pink line"><img class="chip-img" src="/images/bullet-pink.svg" alt="PK" loading="lazy"></a> [[Pink line|Pink line]] / <a href="/wiki/Pink_Express_line" class="chip-link" title="Pink Express line"><img class="chip-img" src="/images/bullet-pink-express.svg" alt="&lt;PK&gt;" loading="lazy"></a> [[Pink Express line|Pink Express]]</td><td>MTA R211A</td><td>3</td><td>18.3 m (60 ft)</td><td>60 m (197 ft)</td></tr>
+<tr><td><a href="/wiki/Gray_line" class="chip-link" title="Gray line"><img class="chip-img" src="/images/bullet-gray.svg" alt="GY" loading="lazy"></a> [[Gray line|Gray line]]</td><td>MTA R262</td><td>3</td><td>15.65 m (51 ft 4 in)</td><td>60 m (197 ft)</td></tr>
 <tr><td><a href="/wiki/Beige_line" class="chip-link" title="Beige line"><img class="chip-img" src="/images/bullet-beige.svg" alt="BG" loading="lazy"></a> [[Beige line|Beige line]]</td><td>MTA R188</td><td>3</td><td>15.65 m (51 ft 4 in)</td><td>60 m (197 ft)</td></tr>
 <tr><td><a href="/wiki/Azure_line" class="chip-link" title="Azure line"><img class="chip-img" src="/images/bullet-azure.svg" alt="AZ" loading="lazy"></a> [[Azure line|Azure line]]</td><td>MTA R110A</td><td>3</td><td>15.65 m (51 ft 4 in)</td><td>60 m (197 ft)</td></tr>
-<tr><td><a href="/wiki/Cyan_line" class="chip-link" title="Cyan line"><img class="chip-img" src="/images/bullet-cyan.svg" alt="CY" loading="lazy"></a> [[Cyan line|Cyan line]]</td><td>LIRR M9</td><td>4</td><td>25.9 m (85 ft)</td><td>80 m (262.5 ft)</td></tr>
-<tr><td><a href="/wiki/Teal_line" class="chip-link" title="Teal line"><img class="chip-img" src="/images/bullet-teal.svg" alt="TL" loading="lazy"></a> [[Teal line|Teal line]]</td><td>MNR M9A</td><td>4</td><td>25.9 m (85 ft)</td><td>80 m (262.5 ft)</td></tr>
-<tr><td><a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.svg" alt="BR" loading="lazy"></a> [[Brown line|Brown line]]</td><td>LIRR (Bombardier) M7</td><td>4</td><td>25.9 m (85 ft)</td><td>80 m (262.5 ft)</td></tr>
-<tr><td><a href="/wiki/Maroon_line" class="chip-link" title="Maroon line"><img class="chip-img" src="/images/bullet-maroon.svg" alt="MR" loading="lazy"></a> [[Maroon line|Maroon line]]</td><td>MNR (Bombardier) M7A</td><td>4</td><td>25.9 m (85 ft)</td><td>80 m (262.5 ft)</td></tr>
-<tr><td><a href="/wiki/Silver_line" class="chip-link" title="Silver line"><img class="chip-img" src="/images/bullet-silver.svg" alt="SL" loading="lazy"></a> [[Silver line|Silver line]]</td><td>LIRR M3</td><td>4</td><td>25.9 m (85 ft)</td><td>80 m (262.5 ft)</td></tr>
-<tr><td><a href="/wiki/Indigo_line" class="chip-link" title="Indigo line"><img class="chip-img" src="/images/bullet-indigo.svg" alt="IN" loading="lazy"></a> [[Indigo line|Indigo line]] (discontinued)</td><td>MNR M8</td><td>3</td><td>25.9 m (85 ft)</td><td>80 m (262.5 ft)</td></tr>
+<tr><td><a href="/wiki/Gold_line" class="chip-link" title="Gold line"><img class="chip-img" src="/images/bullet-gold.svg" alt="GD" loading="lazy"></a> [[Gold line|Gold line]]</td><td>MTA R142 / R142A</td><td>3</td><td>15.65 m (51 ft 4 in)</td><td>60 m (197 ft)</td></tr>
+<tr><td><a href="/wiki/Cyan_line" class="chip-link" title="Cyan line"><img class="chip-img" src="/images/bullet-cyan.svg" alt="CY" loading="lazy"></a> [[Cyan line|Cyan line]]</td><td>LIRR M9</td><td>4</td><td>20.0 m (65.6 ft)</td><td>80 m (262.5 ft)</td></tr>
+<tr><td><a href="/wiki/Teal_line" class="chip-link" title="Teal line"><img class="chip-img" src="/images/bullet-teal.svg" alt="TL" loading="lazy"></a> [[Teal line|Teal line]]</td><td>MNR M9A</td><td>4</td><td>20.0 m (65.6 ft)</td><td>80 m (262.5 ft)</td></tr>
+<tr><td><a href="/wiki/Brown_line" class="chip-link" title="Brown line"><img class="chip-img" src="/images/bullet-brown.svg" alt="BR" loading="lazy"></a> [[Brown line|Brown line]]</td><td>LIRR (Bombardier) M7</td><td>4</td><td>20.0 m (65.6 ft)</td><td>80 m (262.5 ft)</td></tr>
+<tr><td><a href="/wiki/Maroon_line" class="chip-link" title="Maroon line"><img class="chip-img" src="/images/bullet-maroon.svg" alt="MR" loading="lazy"></a> [[Maroon line|Maroon line]]</td><td>MNR (Bombardier) M7A</td><td>4</td><td>20.0 m (65.6 ft)</td><td>80 m (262.5 ft)</td></tr>
+<tr><td><a href="/wiki/Silver_line" class="chip-link" title="Silver line"><img class="chip-img" src="/images/bullet-silver.svg" alt="SL" loading="lazy"></a> [[Silver line|Silver line]]</td><td>LIRR M3</td><td>4</td><td>20.0 m (65.6 ft)</td><td>80 m (262.5 ft)</td></tr>
+<tr><td><a href="/wiki/Indigo_line" class="chip-link" title="Indigo line"><img class="chip-img" src="/images/bullet-indigo.svg" alt="IN" loading="lazy"></a> [[Indigo line|Indigo line]] (discontinued)</td><td>MNR M8</td><td>4</td><td>20.0 m (65.6 ft)</td><td>80 m (262.5 ft)</td></tr>
 <tr><td><a href="/wiki/Beta_%28%CE%B2%29_line" class="chip-link" title="Beta (β) line"><img class="chip-img" src="/images/bullet-beta.svg" alt="β" loading="lazy"></a> [[Beta (β) line|Beta line]]</td><td>CTA 2600 Series</td><td>4</td><td>14.6 m (48 ft)</td><td>60 m (197 ft)</td></tr>
 <tr><td><a href="/wiki/Gamma_%28%CE%93%29_line" class="chip-link" title="Gamma (Γ) line"><img class="chip-img" src="/images/bullet-gamma.svg" alt="Γ" loading="lazy"></a> [[Gamma (Γ) line|Gamma line]]</td><td>CTA 7000 Series</td><td>4</td><td>14.6 m (48 ft)</td><td>60 m (197 ft)</td></tr>
 <tr><td><a href="/wiki/Delta_%28%CE%B4%29_line" class="chip-link" title="Delta (δ) line"><img class="chip-img" src="/images/bullet-delta.svg" alt="δ" loading="lazy"></a> [[Delta (δ) line|Delta line]]</td><td>CTA (Morrison-Knudsen) 3200 Series</td><td>4</td><td>14.6 m (48 ft)</td><td>60 m (197 ft)</td></tr>
@@ -100,10 +101,10 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 - Platform Length: 60 m (197 ft)
 - Manufacturer: KW
 - Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Acceleration: 1.1 m/s² (2.5 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 600 V DC
-- Other Features: FCSD, CBTC, flip seats, security cameras, digital ads, digital customer info displays, USB ports, FDD, full-open gangways,
+- Other Features: FCSD, CBTC, flip seats, security cameras, digital ads, digital customer info displays, USB ports, FDD, full-open gangways
 
 ### MTA R110B
 
@@ -111,15 +112,15 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![MTA R110B](/images/Transitica_MTA_R110B.jpg)
 
-<p class="rs-summary">The R110B was the B Division's New Technology Test Train, ordered from Bombardier in December 1989 alongside the A Division's R110A. Bombardier built nine cars, three three-car sets, at La Pocatière, Quebec, in 1992. When New York retired them in 2002, all nine, even fire-wrecked car 3006, were sold to the GTA, joining its own set on the Blue line, and in 2004 the GTA ordered two more three-car sets from Bombardier as spares, for eighteen cars in all. <a href="/wiki/Blue_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">The R110B was New York's B Division New Technology Test Train, built by Bombardier at La Pocatière, Quebec in 1992. After New York retired its nine prototype cars in 2002, the GTA acquired the surviving usable cars as pilot units and commissioned Bombardier to build a full production run of 20 m GTA-spec three-car sets with upgraded IGBT propulsion, FIND displays and CBTC for the 43-station Blue line. <a href="/wiki/Blue_line#Rolling_stock">Read more on the line's page.</a></p>
 
 - Cars: 3
-- Car Length: 20.42 (67 ft)
+- Car Length: 20.0 m (65.6 ft)
 - Platform Length: 60 m (197 ft)
 - Manufacturer: BM
 - Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Acceleration: 1.1 m/s² (2.5 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 600 V DC
 - Other Features: FIND, CBTC
 
@@ -136,8 +137,8 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 - Platform Length: 60 m (197 ft)
 - Manufacturer: BM
 - Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Acceleration: 1.1 m/s² (2.5 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 600 V DC
 - Other Features: FIND, CBTC
 
@@ -154,8 +155,8 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 - Platform Length: 60 m (197 ft)
 - Manufacturer: AL
 - Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Acceleration: 1.1 m/s² (2.5 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 600 V DC
 - Other Features: FIND, Wifi, CBTC
 
@@ -172,28 +173,28 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 - Platform Length: 60 m (197 ft)
 - Manufacturer: KW
 - Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Acceleration: 1.1 m/s² (2.5 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 600 V DC
 - Other Features: FIND, Wifi, CBTC
 
 ### MTA R211S
 
-<a href="/wiki/Orange_line" class="chip-link" title="Orange line"><img class="chip-img" src="/images/bullet-orange.svg" alt="OR" loading="lazy"></a> [[Orange line|Orange line]]
+<a href="/wiki/Orange_line" class="chip-link" title="Orange line"><img class="chip-img" src="/images/bullet-orange.svg" alt="OR" loading="lazy"></a> [[Orange line|Orange line]] · <a href="/wiki/Orange_Express_line" class="chip-link" title="Orange Express line"><img class="chip-img" src="/images/bullet-orange-express.svg" alt="&lt;OR&gt;" loading="lazy"></a> [[Orange Express line|Orange Express]]
 
 ![MTA R211S](/images/Transitica_MTA_R211S.jpg)
 
-<p class="rs-summary">The R211S is the Staten Island Railway's version, assembled in Yonkers. The first set was delivered in May 2023 and it entered service on 8 October 2024. <a href="/wiki/Orange_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">The R211S is the Staten Island Railway's 60-foot B Division version of the R211, assembled in Yonkers with pulse-code cab signalling. The first set was delivered in May 2023 and it entered service on 8 October 2024. <a href="/wiki/Orange_line#Rolling_stock">Read more on the line's page.</a></p>
 
 - Cars: 3
-- Car Length: 15.5 m (51 ft)
+- Car Length: 18.3 m (60 ft)
 - Platform Length: 60 m (197 ft)
 - Manufacturer: KW
 - Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Acceleration: 1.1 m/s² (2.5 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 600 V DC
-- Other Features: FCSD, flip seats, security cameras, digital ads, digital customer info displays, USB ports, FDD, and cab signaling
+- Other Features: FCSD, flip seats, security cameras, digital ads, digital customer info displays, USB ports, FDD, cab signalling (CBTC-ready)
 
 ### MTA R143
 
@@ -208,14 +209,14 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 - Platform Length: 60 m (197 ft)
 - Manufacturer: KW
 - Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Acceleration: 1.1 m/s² (2.5 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 600 V DC
 - Other Features: FIND, CBTC
 
 ### MTA R211A
 
-<a href="/wiki/Pink_line" class="chip-link" title="Pink line"><img class="chip-img" src="/images/bullet-pink.svg" alt="PK" loading="lazy"></a> [[Pink line|Pink line]]
+<a href="/wiki/Pink_line" class="chip-link" title="Pink line"><img class="chip-img" src="/images/bullet-pink.svg" alt="PK" loading="lazy"></a> [[Pink line|Pink line]] · <a href="/wiki/Pink_Express_line" class="chip-link" title="Pink Express line"><img class="chip-img" src="/images/bullet-pink-express.svg" alt="&lt;PK&gt;" loading="lazy"></a> [[Pink Express line|Pink Express]]
 
 ![MTA R211A](/images/Transitica_MTA_R211A.jpg)
 
@@ -226,8 +227,8 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 - Platform Length: 60 m (197 ft)
 - Manufacturer: KW
 - Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Acceleration: 1.1 m/s² (2.5 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 600 V DC
 - Other Features: FCSD, CBTC, flip seats, security cameras, digital ads, digital customer info displays, USB ports, FDD
 
@@ -237,17 +238,17 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![MTA R262](/images/Transitica_MTA_R262.jpg)
 
-<p class="rs-summary">The R262 is the planned next generation of subway cars for the numbered A Division lines, and it would be the largest subway car order in New York's history. The base order of 1,140 cars, funded in the MTA's 2025–2029 capital programme, will replace the R62 and R62A, and an option for 1,250 more would replace the R142 and R142A, for up to 2,390 cars. <a href="/wiki/Gray_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">The R262 is the planned next generation of subway cars for New York's numbered A Division lines, funded in the MTA's 2025–2029 capital programme to replace the R62/R62A and R142/R142A fleets. The GTA plans to join the procurement when awarded in the late 2020s, operating interim A Division stock on the Gray line in the meantime. <a href="/wiki/Gray_line#Rolling_stock">Read more on the line's page.</a></p>
 
 - Cars: 3
-- Car Length: 15.5 m (51 ft)
+- Car Length: 15.65 m (51 ft 4 in)
 - Platform Length: 60 m (197 ft)
-- Manufacturer: ?
+- Manufacturer: TBA
 - Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/(h*s) (2.5 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Acceleration: 1.1 m/s² (2.5 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 600 V DC
-- Other Features: FCSD, CBTC, flip seats, security cameras, digital ads, digital customer info displays, USB ports, FDD, full-open gangways (?), Ethernet network, audio induction loops,
+- Other Features: FCSD, CBTC, flip seats, security cameras, digital ads, digital customer info displays, USB ports, FDD, open gangways (planned), Ethernet network, audio induction loops
 
 ### MTA R188
 
@@ -260,12 +261,12 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 - Cars: 3
 - Car Length: 15.65 m (51 ft 4 in)
 - Platform Length: 60 m (197 ft)
-- Manufacturer: Kawasaki
-- Maximum Speed: 55 mph (89 km/h)
-- Acceleration: 1.1 m/s²
-- Deceleration: 3.0 mph/s (full service), 3.2 mph/s (emergency)
-- Electric system(s): Third rail, 625 V DC
-- Other Features:
+- Manufacturer: KW
+- Maximum Speed: 89 km/h (55 mph)
+- Acceleration: 1.1 m/s² (2.5 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s) service; 1.4 m/s² (3.2 mph/s) emergency
+- Electric system(s): TR, 600 V DC
+- Other Features: FIND, CBTC
 
 ### MTA R110A
 
@@ -273,44 +274,53 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![MTA R110A](/images/Transitica_MTA_R110A.jpg)
 
-<p class="rs-summary">In 1989 the MTA ordered two prototype New Technology Test Trains to try out ideas for its next generation of subway cars: the R110A for the numbered A Division lines and the R110B for the lettered B Division. Kawasaki built the ten R110A cars in Kobe in 1992, as two permanently coupled five-car sets, at about $2.2 million per car. <a href="/wiki/Azure_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">In 1989 the MTA ordered two prototype New Technology Test Trains to try out ideas for its next generation of subway cars: the R110A for the numbered A Division lines and the R110B for the lettered B Division. Kawasaki built the ten R110A cars in Kobe in 1992, and the GTA later ordered a small A Division fleet of three-car sets based on the design for the Azure line. <a href="/wiki/Azure_line#Rolling_stock">Read more on the line's page.</a></p>
 
 - Cars: 3
-- Car length: 15.65 m (51 ft 4 in)
-- Platform length: 60 m (197 ft)
-- Manufacturer: Kawasaki
-- Maximum speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/s²
-- Deceleration: 1.3 m/s².
-- Electric system(s): TR, 625 V DC
+- Car Length: 15.65 m (51 ft 4 in)
+- Platform Length: 60 m (197 ft)
+- Manufacturer: KW
+- Maximum Speed: 89 km/h (55 mph)
+- Acceleration: 1.1 m/s² (2.5 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
+- Electric system(s): TR, 600 V DC
+- Other Features: Wide doors, automated announcements, CBTC (retrofitted)
 
 ### MTA R142
 
+<a href="/wiki/Gold_line" class="chip-link" title="Gold line"><img class="chip-img" src="/images/bullet-gold.svg" alt="GD" loading="lazy"></a> [[Gold line|Gold line]] (clockwise loop)
 
 ![MTA R142](/images/Transitica_MTA_R142.jpg)
 
+<p class="rs-summary">The Bombardier-built R142 was New York's first production A Division New Technology Train, delivered from 1999 to 2003. In Greenfield, three-car R142 sets operate the clockwise service of the Gold line loop alongside Kawasaki-built R142A sets. <a href="/wiki/Gold_line#Rolling_stock">Read more on the line's page.</a></p>
+
 - Cars: 3
 - Car Length: 15.65 m (51 ft 4 in)
 - Platform Length: 60 m (197 ft)
-- Manufacturer: Bombardier
+- Manufacturer: BM
 - Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/s²
-- Deceleration: 1.3 m/s²
-- Electric system(s): Third rail, 625 V DC
+- Acceleration: 1.1 m/s² (2.5 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
+- Electric system(s): TR, 600 V DC
+- Other Features: LED strip maps, automated announcements
 
 ### MTA R142A
 
+<a href="/wiki/Gold_line" class="chip-link" title="Gold line"><img class="chip-img" src="/images/bullet-gold.svg" alt="GD" loading="lazy"></a> [[Gold line|Gold line]] (counterclockwise loop)
 
 ![MTA R142A](/images/Transitica_MTA_R142A.jpg)
+
+<p class="rs-summary">The Kawasaki-built R142A is the sister order to the R142 for New York's A Division, delivered between 1999 and 2004. In Greenfield, three-car R142A sets operate the counterclockwise service of the Gold line loop alongside the Bombardier R142s. <a href="/wiki/Gold_line#Rolling_stock">Read more on the line's page.</a></p>
 
 - Cars: 3
 - Car Length: 15.65 m (51 ft 4 in)
 - Platform Length: 60 m (197 ft)
-- Manufacturer: Kawasaki
+- Manufacturer: KW
 - Maximum Speed: 89 km/h (55 mph)
-- Acceleration: 1.1 m/s²
-- Deceleration: 1.3 m/s²
-- Electric system(s): Third rail, 625 V DC
+- Acceleration: 1.1 m/s² (2.5 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
+- Electric system(s): TR, 600 V DC
+- Other Features: LED strip maps, automated announcements
 
 ### LIRR M9
 
@@ -318,17 +328,17 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![LIRR M9](/images/Transitica_LIRR_M9.jpg)
 
-<p class="rs-summary">In 2012 the MTA asked for bids for up to 676 M9 cars for the Long Island Rail Road and Metro-North, and in September 2013 Kawasaki won a contract worth nearly $1.8 billion for a base order of 92 LIRR cars plus options. The cars were built at Yonkers, New York, Lincoln, Nebraska and Kobe, Japan, but defects found in testing and later the COVID-19 pandemic pushed the schedule back by years. <a href="/wiki/Cyan_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">In September 2013 Kawasaki won the MTA's M9 commuter rail contract for the Long Island Rail Road. Testing defects pushed entry into service to 2019, and the 2020 COVID-19 pandemic then slowed remaining deliveries. The GTA ordered 20 m short-body four-car sets for the Cyan line's 80 m platforms. <a href="/wiki/Cyan_line#Rolling_stock">Read more on the line's page.</a></p>
 
-- Cars: 3
-- Car Length: 25.9 m (85 ft)
+- Cars: 4
+- Car Length: 20.0 m (65.6 ft) (GTA short-body; 25.9 m / 85 ft real-world)
 - Platform Length: 80 m (262.5 ft)
 - Manufacturer: KW
-- Maximum Speed: 129 km/h (100 mph)
-- Acceleration: 1.1 m/(h*s) (2 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Maximum Speed: 129 km/h (80 mph)
+- Acceleration: 0.9 m/s² (2.0 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 750 V DC
-- Other Features:
+- Other Features: Power outlets, exterior destination signs, automated announcements
 
 ### MNR M9A
 
@@ -336,17 +346,17 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![MNR M9A](/images/Transitica_MNR_M9A.jpg)
 
-<p class="rs-summary">Metro-North chose in 2018 not to take up its options on the LIRR's Kawasaki M9 order, and overhauled its M3A cars instead while it worked with the LIRR on a new order. In June 2025 the MTA approved about $2.3 billion for 316 M9A cars, 156 for Metro-North and 160 for the LIRR, and the contract went to Alstom on 23 June 2025. <a href="/wiki/Teal_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">In June 2025 the MTA awarded Alstom a $2.3 billion contract for 316 M9A cars for Metro-North and the LIRR. The GTA joined the order for 20 m short-body four-car sets fitted with GTA-standard over-running third-rail shoes for the Teal line. <a href="/wiki/Teal_line#Rolling_stock">Read more on the line's page.</a></p>
 
-- Cars: 3
-- Car Length: 25.9 m (85 ft)
+- Cars: 4
+- Car Length: 20.0 m (65.6 ft) (GTA short-body; 25.9 m / 85 ft real-world)
 - Platform Length: 80 m (262.5 ft)
-- Manufacturer: ?
-- Maximum Speed: 129 km/h (100 mph)
-- Acceleration: 1.1 m/(h*s) (2 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Manufacturer: AL
+- Maximum Speed: 129 km/h (80 mph)
+- Acceleration: 0.9 m/s² (2.0 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 750 V DC
-- Other Features:
+- Other Features: USB ports at seats, Gorilla Glass windows
 
 ### LIRR (Bombardier) M7
 
@@ -354,17 +364,17 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![LIRR (Bombardier) M7](/images/Transitica_LIRR_Bombardier_M7.jpg)
 
-<p class="rs-summary">The cars use Mitsubishi IGBT–VVVF drives with eight 200 kW AC motors per pair and regenerative braking. The LIRR's M7 has a black front with a yellow stripe and lit number boards, and its third-rail shoes are made for the LIRR's over-running third rail, so it cannot run on Metro-North. <a href="/wiki/Brown_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">The Bombardier M7 uses Mitsubishi IGBT–VVVF drives with AC traction motors and regenerative braking. The GTA ordered 20 m short-body four-car M7 sets in the LIRR's black-and-yellow front for the Brown line's 80 m platforms; they share the GTA's unified 750 V DC over-running third rail with the Maroon line's M7As. <a href="/wiki/Brown_line#Rolling_stock">Read more on the line's page.</a></p>
 
-- Cars: 3
-- Car Length: 25.9 m (85 ft)
+- Cars: 4
+- Car Length: 20.0 m (65.6 ft) (GTA short-body; 25.9 m / 85 ft real-world)
 - Platform Length: 80 m (262.5 ft)
 - Manufacturer: BM
-- Maximum Speed: 129 km/h (100 mph)
-- Acceleration: 1.1 m/(h*s) (2 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Maximum Speed: 129 km/h (80 mph)
+- Acceleration: 0.9 m/s² (2.0 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 750 V DC
-- Other Features:
+- Other Features: Automated announcements, LED destination signs
 
 ### MNR (Bombardier) M7A
 
@@ -372,17 +382,17 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![MNR (Bombardier) M7A](/images/Transitica_MNR_Bombardier_M7A.jpg)
 
-<p class="rs-summary">Metro-North's M7A has a blue front with white stripes and no lit number boards, and its shoes are made for the under-running third rail on the Hudson and Harlem lines, so it cannot run on the LIRR. One M7A was destroyed in the 2015 Valhalla crash. <a href="/wiki/Maroon_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">Metro-North's M7A carries a blue-and-white front livery. For the Maroon line, the GTA ordered 20 m short-body four-car M7A sets fitted with GTA-standard over-running third-rail shoes (instead of Metro-North's under-running shoes), allowing them to share tracks and platforms A and H at Greenfield Union Terminal with the Brown line's M7s. <a href="/wiki/Maroon_line#Rolling_stock">Read more on the line's page.</a></p>
 
-- Cars: 3
-- Car Length: 25.9 m (85 ft)
+- Cars: 4
+- Car Length: 20.0 m (65.6 ft) (GTA short-body; 25.9 m / 85 ft real-world)
 - Platform Length: 80 m (262.5 ft)
 - Manufacturer: BM
-- Maximum Speed: 129 km/h (100 mph)
-- Acceleration: 1.1 m/(h*s) (2 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Maximum Speed: 129 km/h (80 mph)
+- Acceleration: 0.9 m/s² (2.0 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 750 V DC
-- Other Features:
+- Other Features: Automated announcements, LED destination signs
 
 ### LIRR M3
 
@@ -390,15 +400,15 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 ![LIRR M3](/images/Transitica_LIRR_M3.jpg)
 
-<p class="rs-summary">The M3 is the last of the Budd Company's Metropolitan family of electric commuter cars, built at Budd's Red Lion plant near Philadelphia with General Electric traction equipment. The Long Island Rail Road received 174 M3s between 1984 and 1986, and Metro-North 142 of its own version, the M3A, in 1984–1985; both entered service in 1984. <a href="/wiki/Silver_line#Rolling_stock">Read more on the line's page.</a></p>
+<p class="rs-summary">The M3 is the last of the Budd Company's Metropolitan family of electric commuter cars, built in 1984–1986 with General Electric DC traction motors. The GTA ordered 20 m short-body four-car sets for the Silver line's 80 m platforms, and from 2018 bought retired LIRR M3s for spare parts to keep the fleet overhauled and running. <a href="/wiki/Silver_line#Rolling_stock">Read more on the line's page.</a></p>
 
-- Cars: 3
-- Car Length: 25.9 m (85 ft)
+- Cars: 4
+- Car Length: 20.0 m (65.6 ft) (GTA short-body; 25.9 m / 85 ft real-world)
 - Platform Length: 80 m (262.5 ft)
 - Manufacturer: Budd
-- Maximum Speed: 129 km/h (100 mph)
-- Acceleration: 1.1 m/(h*s) (2 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Maximum Speed: 129 km/h (80 mph)
+- Acceleration: 0.9 m/s² (2.0 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 750 V DC
 - Other Features:
 
@@ -410,15 +420,15 @@ Every line of the [[Transitica Railway Network]] has a '''rolling stock''': the 
 
 <p class="rs-summary">The M8 was built by Kawasaki for Metro-North's New Haven Line, which runs from Grand Central into Connecticut, and is jointly funded with the Connecticut Department of Transportation. The contract was signed in August 2006 and the cars were built at Yonkers, Lincoln (Nebraska) and Kobe. <a href="/wiki/Indigo_line#Rolling_stock">Read more on the line's page.</a></p>
 
-- Cars: 3
-- Car Length: 25.9 m (85 ft)
+- Cars: 4
+- Car Length: 20.0 m (65.6 ft) (GTA short-body; 25.9 m / 85 ft real-world)
 - Platform Length: 80 m (262.5 ft)
 - Manufacturer: KW
-- Maximum Speed: 129 km/h (100 mph)
-- Acceleration: 1.1 m/(h*s) (2 mph/s)
-- Deceleration: 1.3 m/(h*s) (3 mph/s)
+- Maximum Speed: 129 km/h (80 mph)
+- Acceleration: 0.9 m/s² (2.0 mph/s)
+- Deceleration: 1.3 m/s² (3.0 mph/s)
 - Electric system(s): TR, 750 V DC; OW
-- Other Features:
+- Other Features: Dual-mode third rail / overhead pantographs, power outlets, LED signs
 
 ### CTA 2600 Series
 

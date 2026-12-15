@@ -3,6 +3,7 @@ infobox:
   Operator: "[[Greenfield Transit Authority]]"
   Division: "GTA Subway"
   Service: "Express service of the [[Pink line]]"
+  Rolling stock: "MTA R211A"
 ---
 {{route}}
 
@@ -16,3 +17,7 @@ The '''Pink Express''' (<a href="/wiki/Pink_Express_line" class="chip-link" titl
 - East of Grand Central - 42 St it calls at every Pink line station to [[Sailport]].
 - '''Shared track''' with <a href="/wiki/Red_line" class="chip-link" title="Red line"><img class="chip-img" src="/images/bullet-red.svg" alt="RD" loading="lazy"></a> [[Red line]] between Georgetown and Sailport (see [[Interlined lines]]).
 - Trains are kept at a depot siding at Shmar Union Station.
+
+## Rolling stock
+
+The Pink Express shares the [[Pink line]]'s fleet of three-car '''MTA R211A''' trains (see [[Pink line#Rolling_stock|Pink line]] and [[Transitica rolling stock]]).
